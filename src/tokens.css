@@ -1,0 +1,173 @@
+/* ======================================================================
+   EPOCH UI COLOR SYSTEM — shared by Help Center and Support Desk
+   Brand ramps → semantic tokens → component aliases.
+   Ramps are provisional: drawn from Epoch's outdoor photography
+   (pine, lake, open water) plus an electric "charge" accent. To apply
+   official brand hex values, change only the ramp lines below.
+   ====================================================================== */
+:root{
+  /* --- Brand ramps --- */
+  --pine-950:#08160F; --pine-900:#0C2017; --pine-800:#112D20; --pine-700:#163E2C; --pine-600:#1B5539;
+  --pine-500:#1F6E48; --pine-400:#2F8C5E; --pine-300:#5DB083; --pine-200:#A6D7B8; --pine-100:#D9EFE0; --pine-50:#EEF7F1;
+  --volt-600:#86A80F; --volt-500:#A8CF1E; --volt-400:#C3E83A; --volt-300:#D8F27A; --volt-100:#F1FAD0;
+  --lake-700:#164A6E; --lake-600:#1D5F8C; --lake-400:#4E94C4; --lake-100:#E2EEF7;
+  --amber-700:#8C5300; --amber-600:#B26B00; --amber-300:#F0B656; --amber-100:#FCEFD6;
+  --ember-700:#9E330A; --ember-600:#C2410C; --ember-300:#F59A72; --ember-100:#FDE6DA;
+  --stone-0:#FFFFFF; --stone-50:#F7F6F2; --stone-100:#EFEDE6; --stone-150:#E8E5DC; --stone-200:#DEDACF;
+  --stone-300:#C7C2B5; --stone-400:#9F9A8D; --stone-500:#7A7568; --stone-600:#5C584E; --stone-800:#2A2924; --stone-900:#161614;
+
+  /* --- Semantic tokens (light) --- */
+  --bg:var(--stone-50);
+  --surface:var(--stone-0);            /* interactive cards sit here: raised */
+  --surface-sunk:var(--stone-100);     /* read-only data panels: recessed */
+  --surface-hover:var(--pine-50);
+  --line:var(--stone-200); --line-strong:var(--stone-300);
+  --ink:var(--stone-900); --ink-2:var(--stone-600); --ink-3:var(--stone-500);
+  --primary:var(--pine-500); --primary-hover:var(--pine-600); --primary-press:var(--pine-700); --primary-ink:#FFFFFF;
+  --primary-soft:var(--pine-100); --primary-tint:var(--pine-50);
+  --charge:var(--volt-400); --charge-ink:var(--pine-950);
+  --focus:var(--volt-500);
+  --info:var(--lake-600); --info-soft:var(--lake-100);
+  --warn:var(--amber-600); --warn-soft:var(--amber-100);
+  --bad:var(--ember-600); --bad-soft:var(--ember-100);
+  --chrome:var(--pine-900); --chrome-2:var(--pine-800); --chrome-ink:#E9F2EC; --chrome-ink-2:#9FB8A9; --chrome-line:rgba(255,255,255,.09);
+  --note:#FFF4BF; --note-ink:#4F4100; --note-edge:#D9B200;
+
+  /* elevation */
+  --shadow-1:0 1px 2px rgba(22,22,20,.06),0 1px 1px rgba(22,22,20,.04);
+  --shadow-2:0 2px 4px rgba(22,22,20,.05),0 8px 24px -6px rgba(22,62,44,.14);
+  --shadow-3:0 4px 10px rgba(22,22,20,.06),0 18px 40px -10px rgba(22,62,44,.26);
+  --ring:0 0 0 3px color-mix(in srgb,var(--focus) 55%,transparent);
+
+  /* type, shape, motion */
+  --font-ui:"Outfit",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-display:"Crete Round",Georgia,"Times New Roman",serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --r-sm:8px; --r-md:12px; --r-lg:18px; --r-pill:999px;
+  --ease:cubic-bezier(.2,.7,.2,1); --t-fast:.14s; --t-med:.24s;
+
+  /* component aliases (used by both apps) */
+  --panel:var(--surface); --panel-2:var(--surface-sunk);
+  --accent:var(--primary); --accent-ink:var(--primary-ink); --accent-soft:var(--primary-soft);
+  --nav:var(--chrome); --nav-ink:var(--chrome-ink-2); --nav-active:var(--chrome-2);
+  --hero:var(--chrome); --hero-ink:var(--chrome-ink);
+  --radius:var(--r-md);
+  /* series colors */
+  --s-eco:#6E8F5E; --s-ess:var(--pine-500); --s-pro:var(--lake-600); --s-elite:var(--pine-900); --s-golf:var(--amber-600); --s-rack:#6A5CA8;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D1310; --surface:#162019; --surface-sunk:#101814; --surface-hover:#1B2A21;
+    --line:#26342C; --line-strong:#34463B;
+    --ink:#ECF2EE; --ink-2:#AEBDB3; --ink-3:#7F9086;
+    --primary:#3FB878; --primary-hover:#55C98B; --primary-press:#2FA266; --primary-ink:#05130B;
+    --primary-soft:#173526; --primary-tint:#12251B;
+    --info:#7DB4E3; --info-soft:#13263A; --warn:#EDB35A; --warn-soft:#2E2312; --bad:#F59A72; --bad-soft:#341B10;
+    --chrome:#09110D; --chrome-2:#14231B; --note:#3A3410; --note-ink:#F3E79C; --note-edge:#B39500;
+    --shadow-1:0 1px 2px rgba(0,0,0,.4); --shadow-2:0 2px 6px rgba(0,0,0,.35),0 10px 24px -8px rgba(0,0,0,.5); --shadow-3:0 6px 16px rgba(0,0,0,.45),0 20px 44px -12px rgba(0,0,0,.6);
+    --s-elite:#D7E3DB; --s-ess:#3FB878; --s-pro:#7DB4E3;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0D1310; --surface:#162019; --surface-sunk:#101814; --surface-hover:#1B2A21;
+  --line:#26342C; --line-strong:#34463B;
+  --ink:#ECF2EE; --ink-2:#AEBDB3; --ink-3:#7F9086;
+  --primary:#3FB878; --primary-hover:#55C98B; --primary-press:#2FA266; --primary-ink:#05130B;
+  --primary-soft:#173526; --primary-tint:#12251B;
+  --info:#7DB4E3; --info-soft:#13263A; --warn:#EDB35A; --warn-soft:#2E2312; --bad:#F59A72; --bad-soft:#341B10;
+  --chrome:#09110D; --chrome-2:#14231B; --note:#3A3410; --note-ink:#F3E79C; --note-edge:#B39500;
+  --shadow-1:0 1px 2px rgba(0,0,0,.4); --shadow-2:0 2px 6px rgba(0,0,0,.35),0 10px 24px -8px rgba(0,0,0,.5); --shadow-3:0 6px 16px rgba(0,0,0,.45),0 20px 44px -12px rgba(0,0,0,.6);
+  --s-elite:#D7E3DB; --s-ess:#3FB878; --s-pro:#7DB4E3;
+}
+
+/* ======================================================================
+   SHARED COMPONENT GRAMMAR
+   1. Data panels (read-only): recessed, flat, no shadow, no hover.
+   2. Interactive cards: raised, shadow, lift + border glow + arrow on hover.
+   3. Buttons: filled primary / outline secondary / quiet tertiary, all with
+      hover, press and focus-visible states.
+   4. Tags (static) are square-ish and borderless; filter pills are rounded
+      and outlined, with hover.
+   ====================================================================== */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font-ui);font-weight:400;letter-spacing:.005em;-webkit-font-smoothing:antialiased;background:var(--bg);color:var(--ink)}
+h1,h2,.display{font-family:var(--font-display);font-weight:400;letter-spacing:0}
+h3{font-family:var(--font-ui);font-weight:600}
+a{color:var(--info);text-decoration-thickness:1px;text-underline-offset:2px;transition:color var(--t-fast)}
+a:hover{color:var(--primary)}
+:focus-visible{outline:none;box-shadow:var(--ring)!important;border-radius:var(--r-sm)}
+::selection{background:var(--volt-300);color:var(--pine-950)}
+
+/* 1. data panels */
+.panel,.fact,.stat:not([data-go]){background:var(--surface-sunk);border:1px solid transparent;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--line) 70%,transparent);border-radius:var(--r-md)}
+.eyebrow{font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.09em;color:var(--ink-3)}
+
+/* 2. interactive cards: anything clickable that looks like a card */
+.tile,.prod,.card[data-go],.card[data-flow],.card[data-prod],.stat[data-go]{
+  position:relative;cursor:pointer;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-1);
+  transition:transform var(--t-med) var(--ease),box-shadow var(--t-med) var(--ease),border-color var(--t-fast),background var(--t-fast)}
+.tile:hover,.prod:hover,.card[data-go]:hover,.card[data-flow]:hover,.card[data-prod]:hover,.stat[data-go]:hover{
+  transform:translateY(-3px);box-shadow:var(--shadow-3);border-color:color-mix(in srgb,var(--primary) 45%,var(--line))}
+.tile:active,.prod:active,.card[data-go]:active,.card[data-flow]:active,.card[data-prod]:active{transform:translateY(-1px);box-shadow:var(--shadow-2)}
+.tile::after,.prod::after,.card[data-flow]::after,.card[data-prod]::after,.stat[data-go]::after{
+  content:"";position:absolute;right:16px;top:18px;width:9px;height:9px;border-right:2px solid var(--ink-3);border-top:2px solid var(--ink-3);
+  transform:rotate(45deg);opacity:.45;transition:transform var(--t-med) var(--ease),opacity var(--t-fast),border-color var(--t-fast)}
+.tile:hover::after,.prod:hover::after,.card[data-flow]:hover::after,.card[data-prod]:hover::after,.stat[data-go]:hover::after{transform:translate(4px,0) rotate(45deg);opacity:1;border-color:var(--primary)}
+
+/* 3. buttons */
+.btn{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--font-ui);font-weight:600;font-size:14.5px;
+  line-height:1;padding:11px 18px;border-radius:var(--r-pill);background:var(--primary);color:var(--primary-ink);box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 2px 6px -2px color-mix(in srgb,var(--primary) 60%,transparent);
+  transition:background var(--t-fast),transform var(--t-fast),box-shadow var(--t-fast),border-color var(--t-fast),color var(--t-fast)}
+.btn:hover{background:var(--primary-hover);transform:translateY(-1px);box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 6px 14px -4px color-mix(in srgb,var(--primary) 70%,transparent)}
+.btn:active{background:var(--primary-press);transform:translateY(0)}
+.btn.ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line-strong);box-shadow:none;padding:9.5px 16.5px}
+.btn.ghost:hover{border-color:var(--primary);color:var(--primary);background:var(--primary-tint)}
+.btn.charge{background:var(--charge);color:var(--charge-ink)}
+.btn.charge:hover{background:var(--volt-300)}
+
+/* 4. tags vs pills */
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:500;padding:3px 8px;border-radius:6px;background:var(--surface-sunk);color:var(--ink-2);border:0;white-space:nowrap;cursor:default}
+.chip.on{background:var(--primary-soft);color:var(--primary)}
+.chip.info{background:var(--info-soft);color:var(--info)}
+.chip.warn{background:var(--warn-soft);color:var(--warn)}
+.chip.bad{background:var(--bad-soft);color:var(--bad)}
+.pill,.filters button,.seg button{all:unset;box-sizing:border-box;cursor:pointer;font-size:14px;font-weight:500;padding:7px 14px;border-radius:var(--r-pill);border:1.5px solid var(--line);background:var(--surface);color:var(--ink-2);
+  transition:border-color var(--t-fast),color var(--t-fast),background var(--t-fast)}
+.pill:hover,.filters button:hover,.seg button:hover{border-color:var(--primary);color:var(--primary)}
+.pill[aria-pressed="true"],.filters button[aria-pressed="true"],.seg button[aria-pressed="true"]{background:var(--pine-800);border-color:var(--pine-800);color:#fff}
+.pill[aria-pressed="true"]::before,.filters button[aria-pressed="true"]::before,.seg button[aria-pressed="true"]::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--charge);margin-right:7px;vertical-align:2px}
+:root[data-theme="dark"] .filters button[aria-pressed="true"],:root[data-theme="dark"] .seg button[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:var(--primary-ink)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .filters button[aria-pressed="true"],:root:not([data-theme="light"]) .seg button[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:var(--primary-ink)}}
+
+/* form fields */
+label.f{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500;color:var(--ink-2);min-width:0}
+label.f input,label.f select,label.f textarea,.field{width:100%;min-width:0;font:inherit;font-size:15px;color:var(--ink);padding:11px 13px;border:1.5px solid var(--line);border-radius:var(--r-sm);background:var(--surface);
+  transition:border-color var(--t-fast),box-shadow var(--t-fast)}
+label.f input:hover,label.f select:hover,label.f textarea:hover,.field:hover{border-color:var(--line-strong)}
+label.f input:focus,label.f select:focus,label.f textarea:focus,.field:focus{outline:none;border-color:var(--primary);box-shadow:var(--ring)}
+
+/* callouts (status, not interactive) */
+.callout{border-radius:var(--r-md);padding:14px 16px;display:flex;gap:12px;align-items:flex-start;border:0;position:relative}
+.callout>span:first-child{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;background:var(--surface);color:var(--ink-2)}
+.callout.ok{background:var(--primary-soft)}.callout.ok>span:first-child{color:var(--primary)}
+.callout.warn{background:var(--warn-soft)}.callout.warn>span:first-child{color:var(--warn)}
+.callout.bad{background:var(--bad-soft)}.callout.bad>span:first-child{color:var(--bad)}
+.callout.info{background:var(--info-soft)}.callout.info>span:first-child{color:var(--info)}
+.callout b{display:block;font-weight:600;margin-bottom:2px}
+
+/* source / verified links */
+.src{font:500 11.5px/1.4 var(--font-ui);color:var(--ink-3);text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:6px;border:1px dashed var(--line-strong);transition:all var(--t-fast);white-space:nowrap}
+a.src:hover{color:var(--primary);border-color:var(--primary);border-style:solid;background:var(--primary-tint)}
+
+/* keyboard hint */
+kbd{font:600 11px var(--mono);border:1px solid var(--line-strong);border-bottom-width:2px;border-radius:5px;padding:1px 6px;color:var(--ink-3);background:var(--surface)}
+
+/* meters */
+.meter{height:10px;border-radius:99px;background:var(--surface-sunk);overflow:hidden;display:flex;box-shadow:inset 0 0 0 1px var(--line)}
+.meter i{display:block;height:100%}
+
+/* data tables inside panels */
+table.spec,table.kv{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
