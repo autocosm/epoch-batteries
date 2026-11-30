@@ -2,6 +2,9 @@
 
 Sandbox for developing a support tool and knowledgebase for Epoch Batteries.
 
+- [https://autocosm.github.io/epoch-batteries/epoch-help-center.html](https://autocosm.github.io/epoch-batteries/epoch-help-center.html)
+- [https://autocosm.github.io/epoch-batteries/epoch-support-desk.html](https://autocosm.github.io/epoch-batteries/epoch-support-desk.html)
+
 ## Purpose
 
 Epoch's product knowledge is spread across PDFs, FAQ pages, blog articles and the experience of a few senior support reps. Newer reps and customers can't quickly get a correct, model-specific answer. Common examples are which charger settings to use, why a bank shuts off when the inverter connects, how many batteries can go in parallel, and whether a battery is still under warranty. Some of Epoch's published documents also contradict each other.
