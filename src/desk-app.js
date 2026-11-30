@@ -12,7 +12,7 @@ const seriesColor = s=>({Eco:"var(--s-eco)",Essential:"var(--s-ess)",Pro:"var(--
 function battSVG(p,size=56){
   const c=seriesColor(p.series), w=size, h=Math.round(size*.78);
   const fill = Math.min(1,p.kwh/6.4);
-  return `<svg width="${w}" height="${h}" viewBox="0 0 64 50" aria-hidden="true">
+  return `<svg style="flex:none" width="${w}" height="${h}" viewBox="0 0 64 50" aria-hidden="true">
     <rect x="12" y="2" width="9" height="6" rx="1.5" fill="${c}"/><rect x="43" y="2" width="9" height="6" rx="1.5" fill="${c}"/>
     <rect x="3" y="7" width="58" height="40" rx="6" fill="none" stroke="${c}" stroke-width="3"/>
     <rect x="8" y="${12+ (30*(1-fill))}" width="48" height="${30*fill}" rx="3" fill="${c}" opacity=".18"/>
@@ -72,7 +72,7 @@ function prodCard(p){
 
 let filt = {volt:"all", series:"all", feat:new Set()};
 V.catalog = ()=>{
-  const volts=["all","12","24","36","48"], series=["all","Eco","Essential","Pro","Elite","Golf","Rack"], feats=[["heat","Heated"],["bt","Bluetooth"],["victron","Victron"],["crank","Cranking"]];
+  const volts=["all","12","24","36","48","72"], series=["all","Eco","Essential","Pro","Elite","Golf","Rack","Recertified","Other"], feats=[["heat","Heated"],["bt","Bluetooth"],["victron","Victron"],["crank","Cranking"]];
   const list = PRODUCTS.filter(p=>(filt.volt==="all"||Math.round(p.v/12.8)*12==+filt.volt)&&(filt.series==="all"||p.series===filt.series)&&[...filt.feat].every(f=>p[f]));
   return `<h1>Products</h1><p class="sub">${PRODUCTS.length} batteries structured into one schema. Fields not yet extracted are marked <span class="pending">pending audit</span>. That gap list is part of the proposed audit.</p>
   <div class="filters">${volts.map(v=>`<button data-f="volt:${v}" aria-pressed="${filt.volt===v}">${v==="all"?"All voltages":v+"V"}</button>`).join("")}<span class="sep"></span>
@@ -131,7 +131,7 @@ V.product = (sku)=>{
       <tr><td>Safety data sheet</td><td><a href="${CDN}Epoch_Safety_Data_Sheet_LiFePO4.pdf" target="_blank" rel="noopener">Shared generic SDS ↗</a> <span class="chip warn">not model-specific</span></td></tr></table>`;
   }
   return `<button class="back" data-go="catalog">← All products</button>
-  <div class="detail-hd">${battSVG(p,84)}<div><div class="sku-line">${p.sku} · ${p.series} Series</div><h1>${esc(p.name)}</h1>
+  <div class="detail-hd">${battSVG(p,84)}<div><div class="sku-line">${p.sku} · ${["Golf","Rack","Recertified","Other"].includes(p.series)?p.series:p.series+" Series"}</div><h1>${esc(p.name)}</h1>
   <div class="chips">${p.heat?'<span class="chip on">Heated</span>':""}${p.bt?'<span class="chip info">Bluetooth</span>':""}${p.victron?'<span class="chip">Victron CAN</span>':""}${p.crank?'<span class="chip warn">Cranking</span>':""}${p.reviews?`<span class="chip">${p.reviews} reviews</span>`:""}</div></div><span style="flex:1"></span><div class="row"><a class="btn ghost" href="${HELP}#product/${p.sku}" target="_blank" rel="noopener">Customer view ↗</a><button class="btn ghost" data-copylink="product/${p.sku}">Copy customer link</button></div></div>
   ${related.length?`<div class="callout bad" style="margin-top:14px"><span>⚠</span><div><b>${related.length} known doc conflict${related.length>1?"s":""} affect this product</b>${related.map(i=>esc(i.title)).join(" · ")}</div></div>`:""}
   <div class="tabs" role="tablist">${tabs.map(([k,l])=>`<button role="tab" data-ptab="${k}" aria-selected="${ptab===k}">${l}</button>`).join("")}</div>

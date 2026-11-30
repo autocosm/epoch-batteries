@@ -26,7 +26,7 @@ This project explores a fix: **one structured, verified knowledgebase, presented
 
 ## Status
 
-This is a **prototype for discussion**, built from Epoch's publicly published product information, read Nov 30, 2026. It includes 21 products, 31 verified FAQs, 6 guided troubleshooting flows and 12 documented conflicts in Epoch's published documents.
+This is a **prototype for discussion**, built from Epoch's publicly published product information, read Nov 30, 2026. It includes 39 products (12V to 72V, including golf cart kits, GC2 modules, a recertified battery and one discontinued model kept for existing owners), 31 verified FAQs, 6 guided troubleshooting flows and 16 documented conflicts in Epoch's published documents. Each product links to the Epoch product page or datasheet its values came from.
 
 It is not affiliated with or endorsed by Epoch Batteries. Product names and specifications belong to Epoch Batteries.
 
