@@ -6,6 +6,7 @@
 const $=(s,el=document)=>el.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const volt=p=>Math.round(p.v/12.8)*12;
+const seriesLabel=s=>["Golf","Rack","Recertified","Other"].includes(s)?(s==="Other"?"Epoch":s):s+" Series";
 const fmt$=n=>n==null?null:"$"+n.toLocaleString();
 const seriesColor=s=>({Eco:"var(--s-eco)",Essential:"var(--s-ess)",Pro:"var(--s-pro)",Elite:"var(--s-elite)",Golf:"var(--s-golf)",Rack:"var(--s-rack)"}[s]||"var(--ink-3)");
 const verified=(k,also)=>{const a=SOURCES[k],b=also&&SOURCES[also];return `<div class="verified">Verified from <a href="${a.url}" target="_blank" rel="noopener">${esc(a.label)}</a>${b?` and <a href="${b.url}" target="_blank" rel="noopener">${esc(b.label)}</a>`:""}</div>`;};
@@ -42,14 +43,14 @@ const icon=(n,s=20)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="
 
 /* What each battery is for (customer language) */
 const USES={
- marine:{short:"boats",label:"Boat & marine", ic:"anchor", skus:["C12460A","C12460A-A","DP12300H","12172A-DP","12105A-H","1250A-ES","C24230A","C24230A-A","C48100A-A"]},
- trolling:{short:"trolling motors",label:"Trolling motor", ic:"fish", skus:["1250A-ES","12105A-H","DP2460H","3650A-H","B36100A-A"]},
- rv:{short:"RVs and vans",label:"RV, van & camper", ic:"van", skus:["C12460A","C12460A-A","12460A-H","12300A-H","12334A-MC","12105A-H","12314-ECO","12100-ECO","C24230A","C24230A-A"]},
- golf:{short:"golf carts",label:"Golf cart", ic:"flag", skus:["BB51105A-Kit"]},
- home:{short:"home and off-grid solar",label:"Solar & home backup", ic:"home", skus:["SR48100H","48125A-COMM","C48100A","C48100A-A","C24230A"]}
+ marine:{short:"boats",label:"Boat & marine", ic:"anchor", skus:["C12460A","C12460A-A","DP12300H","12172A-DP","12105A-H","1250A-ES","C24230A","C24230A-A","C48100A-A","B24100A-C","DP12120H","24230A-H","B24100H-R"]},
+ trolling:{short:"trolling motors",label:"Trolling motor", ic:"fish", skus:["1250A-ES","12105A-H","DP2460H","3650A-H","B36100A-A","B1250B","B24100A-C","B24100H-R","DP12120H"]},
+ rv:{short:"RVs and vans",label:"RV, van & camper", ic:"van", skus:["C12460A","C12460A-A","12460A-H","12300A-H","12334A-MC","12105A-H","12314-ECO","12100-ECO","C24230A","C24230A-A","12334A-H","24230A-H","B24100H-R"]},
+ golf:{short:"golf carts",label:"Golf cart", ic:"flag", skus:["BB51105A-Kit","BB5165A-Kit-1","BB51150A-Kit-1","BB51230A-Kit-1","BB51105A_MINI-kit-1","BB51160A-Kit","BB51105A","BB38100A-Kit","BB72105A-Kit","GC2-R-B4830","48V-60Ah-GC2-Kit","48V-90Ah-GC2-Kit","48V-120Ah-GC2-Kit"]},
+ home:{short:"home and off-grid solar",label:"Solar & home backup", ic:"home", skus:["SR48100H","48125A-COMM","C48100A","C48100A-A","C24230A","24230A-H","12334A-H"]}
 };
 function purpose(p){
-  if(p.series==="Golf") return "A complete lithium conversion kit for 48V golf carts.";
+  if(p.series==="Golf") return /kit/i.test(p.sku)?`A complete lithium conversion kit for ${volt(p)}V golf carts.`:`A ${volt(p)}V lithium golf cart battery${p.sku.startsWith("GC2")?" module":""}, sold without a charger.`;
   if(p.series==="Rack") return "An indoor, stackable server-rack battery for home and off-grid solar systems.";
   const u=Object.entries(USES).filter(([k,x])=>x.skus.includes(p.sku)).map(([k,x])=>x.short);
   let s=`A ${volt(p)}V deep-cycle battery${u.length?" for "+u.join(", ").replace(/, ([^,]*)$/," and $1"):""}.`;
@@ -79,7 +80,7 @@ function search(q){
   const words=[...new Set(l.split(/\s+/).filter(w=>w.length>1&&!["my","the","is","it","a","an","do","i","to","for","of","and","can","how","what","why","does","with","on","in"].includes(w)))];
   const score=h=>words.reduce((s,w)=>s+(h.includes(w)?1:0),0);
   const out=[];
-  PRODUCTS.forEach(p=>{const h=(p.sku+" "+p.name+" "+p.series+" "+volt(p)+"v "+p.ah+"ah "+(p.heat?"heated":"")+" "+(p.crank?"cranking start":"")).toLowerCase();let s=score(h);if(l.includes(p.sku.toLowerCase()))s+=5;if(s)out.push({g:"Batteries",s,t:p.name,d:`${p.sku} · ${p.kwh} kWh · ${p.series} Series`,go:["product",p.sku]});});
+  PRODUCTS.forEach(p=>{const h=(p.sku+" "+p.name+" "+p.series+" "+volt(p)+"v "+p.ah+"ah "+(p.heat?"heated":"")+" "+(p.crank?"cranking start":"")).toLowerCase();let s=score(h);if(l.includes(p.sku.toLowerCase()))s+=5;if(s)out.push({g:"Batteries",s,t:p.name,d:`${p.sku} · ${p.kwh} kWh · ${seriesLabel(p.series)}`,go:["product",p.sku]});});
   FAQS.forEach(f=>{const s=score((f.q+" "+f.tags.join(" ")).toLowerCase())*1.3+score(f.a.toLowerCase())*.3;if(s>=1)out.push({g:"Answers",s,t:f.q,d:f.a.slice(0,96)+"…",go:["faq",f.id]});});
   Object.entries(FLOWS).forEach(([k,f])=>{const s=score((f.title+" "+f.tags.join(" ")).toLowerCase());if(s)out.push({g:"Step-by-step fixes",s:s+.4,t:f.title,d:f.blurb,go:["fix",k]});});
   return out.sort((a,b)=>b.s-a.s).slice(0,10);
@@ -117,7 +118,7 @@ V.find=(arg)=>{ if(arg&&USES[arg]) use=arg;
   return `<h1 class="page">Find my battery</h1><p class="lead">Type the model number from your battery's label, or narrow it down by what you're powering.</p>
   <div style="max-width:520px;margin-bottom:22px">${searchBox(false,"Model number, e.g. 12105A-H")}</div>
   <div class="seg"><button data-use="all" aria-pressed="${use==="all"}">Everything</button>${Object.entries(USES).map(([k,u])=>`<button data-use="${k}" aria-pressed="${use===k}">${u.label}</button>`).join("")}</div>
-  <div class="seg">${["all","12","24","36","48"].map(v=>`<button data-volt="${v}" aria-pressed="${vfilter===v}">${v==="all"?"Any voltage":v+"V"}</button>`).join("")}</div>
+  <div class="seg">${["all","12","24","36","48","72"].map(v=>`<button data-volt="${v}" aria-pressed="${vfilter===v}">${v==="all"?"Any voltage":v+"V"}</button>`).join("")}</div>
   <div class="grid g2">${list.map(p=>`<button class="prod" data-prod="${p.sku}">${battSVG(p)}<div style="min-width:0"><div class="nm">${esc(p.name)}</div><div class="meta">${p.sku} · ${p.kwh} kWh${p.lb?` · ${p.lb} lb`:""}</div><div class="chips" style="margin-top:6px">${p.heat?'<span class="chip on">Heated</span>':""}${p.bt?'<span class="chip info">App</span>':""}${p.crank?'<span class="chip warn">Starts engines</span>':""}</div></div></button>`).join("")||'<p class="muted">No batteries match. Try "Everything".</p>'}</div>
   ${pnote("Only "+PRODUCTS.length+" of Epoch's ~130 products are loaded in this prototype. The full build would load the whole catalog from the same data file the support team uses.")}`;
 };
@@ -133,7 +134,7 @@ V.product=(sku)=>{
   const maxP=p.maxP==null?null:`Up to ${p.maxP} (makes ${(p.ah*p.maxP).toLocaleString()} Ah)`;
   const appLine = p.series==="Elite"?`Use the <b>Epoch Cloud</b> app. Some V2 units connect through the included battery gauge with <b>Epoch Li-Ion</b> instead.`:p.app==="None"?"This model has no Bluetooth app.":p.app.startsWith("None")?"No phone app. It talks to your inverter over CAN or RS485.":`Use the <b>${esc(p.app.replace(/\s*\(.*\)/,"").split(" · ")[0].replace(" / "," or "))}</b> app.`;
   return `<button class="back" data-go="find">← All batteries</button>
-  <div class="phead"><div class="art">${battSVG(p,80)}</div><div style="min-width:0"><div class="sku">${p.sku} · ${p.series}${p.series==="Golf"||p.series==="Rack"?"":" Series"}</div><h1>${esc(p.name)}</h1><div class="muted">${esc(purpose(p))}</div>
+  <div class="phead"><div class="art">${battSVG(p,80)}</div><div style="min-width:0"><div class="sku">${p.sku} · ${seriesLabel(p.series)}</div><h1>${esc(p.name)}</h1><div class="muted">${esc(purpose(p))}</div>
   <div class="chips" style="margin-top:8px">${p.heat?'<span class="chip on">Self-heating</span>':p.heat===false?'<span class="chip">Not heated</span>':""}${p.bt?'<span class="chip info">Bluetooth app</span>':""}${p.victron?'<span class="chip">Victron compatible</span>':""}${p.crank?'<span class="chip warn">Starts engines</span>':""}</div></div></div>
   <div class="facts">${facts.map(([v,l])=>`<div class="fact"><div class="v">${esc(v)}</div><div class="l">${esc(l)}</div></div>`).join("")}</div>
   ${verified(p.src)}

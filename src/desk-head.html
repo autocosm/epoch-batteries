@@ -66,6 +66,8 @@ h3{font-size:15.5px;margin:0 0 6px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-1)}
 .pad{padding:20px}
 .grid{display:grid;gap:14px}
+.grid>*{min-width:0}
+.card,.callout{overflow-wrap:anywhere}
 .g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px;align-items:center}
 .filters .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
@@ -148,8 +150,12 @@ table.spec td.val{font-weight:600}
   .view{padding:20px 16px 50px}
   h1{font-size:27px}
   .g2,.g3,.g4{grid-template-columns:1fr}
-  .vs{grid-template-columns:1fr}
+  .vs{grid-template-columns:minmax(0,1fr)}
+  .vs>*{min-width:0}
+  a.src{white-space:normal;max-width:100%}
   .issue{grid-template-columns:1fr}
+  .issue>*{min-width:0}
+  .grid[style*="grid-template-columns:minmax"]{grid-template-columns:minmax(0,1fr)!important}
   .search kbd{display:none}
 }
 @media (min-width:901px) and (max-width:1200px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
