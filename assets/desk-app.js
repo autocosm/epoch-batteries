@@ -392,6 +392,3 @@ document.addEventListener("keydown",e=>{
 try{const th=localStorage.getItem("esd-theme");if(th)document.documentElement.dataset.theme=th;}catch(_){}
 function fromHash(){const h=(location.hash||"").slice(1);if(h){const [v,a]=h.split("/");if(V[v]){route={view:v,arg:a?decodeURIComponent(a):null};if(v==="troubleshoot"&&a&&FLOWS[a])flowState={id:a,node:"start",trail:[]};}}render();}
 window.addEventListener("hashchange",fromHash);fromHash();
-</script>
-</body>
-</html>

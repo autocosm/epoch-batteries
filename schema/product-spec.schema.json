@@ -1,0 +1,1715 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://autocosm.github.io/epoch-batteries/schema/product-spec.schema.json",
+  "title": "Epoch standardized product spec",
+  "description": "One record per battery model. Every measured value is a Quantity that carries its unit, the conditions it applies under, and the Epoch document (and page) it was read from. Records move draft -> extracted -> reviewed -> approved; only approved records are published to customers.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "sku",
+    "identity",
+    "electrical",
+    "review"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "sku": {
+      "$ref": "#/$defs/Sku"
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "name",
+        "series",
+        "lifecycle"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Customer-facing name, e.g. '12V 460Ah V2 Elite'."
+        },
+        "series": {
+          "enum": [
+            "Eco",
+            "Essential",
+            "Pro",
+            "Elite",
+            "Golf",
+            "Rack",
+            "Other"
+          ]
+        },
+        "family": {
+          "type": "string",
+          "description": "Sub-line within a series, e.g. 'V2', 'V2-T', 'Big Box', 'GC2', 'MINI', 'MC'."
+        },
+        "lifecycle": {
+          "enum": [
+            "active",
+            "discontinued",
+            "recertified"
+          ]
+        },
+        "recertifiedFrom": {
+          "$ref": "#/$defs/Sku",
+          "description": "For recertified units: the new-product SKU whose specs this unit shares."
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Other SKUs or spellings seen in Epoch documents, e.g. 'B12460A' for 'C12460A'."
+        },
+        "variants": {
+          "type": "array",
+          "description": "Orderable configurations that share these specs, e.g. golf kits per cart.",
+          "items": {
+            "type": "object",
+            "required": [
+              "sku",
+              "label"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "sku": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "productPage": {
+          "type": "string",
+          "format": "uri"
+        },
+        "supersedes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Sku"
+          }
+        },
+        "supersededBy": {
+          "$ref": "#/$defs/Sku"
+        }
+      }
+    },
+    "chemistry": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "LiFePO4"
+          ]
+        },
+        "cellConfiguration": {
+          "type": "string",
+          "pattern": "^[0-9]+S[0-9]+P$",
+          "description": "Internal cell arrangement, e.g. '4S2P'."
+        },
+        "cellVoltageNominal": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        }
+      }
+    },
+    "electrical": {
+      "type": "object",
+      "required": [
+        "nominalVoltage",
+        "capacity"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "nominalVoltage": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "capacity": {
+          "$ref": "#/$defs/Quantity",
+          "description": "Rated capacity in Ah, with test conditions (C-rate, temperature) when stated."
+        },
+        "energy": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "operatingVoltage": {
+          "$ref": "#/$defs/Quantity",
+          "description": "Range: use min and max."
+        },
+        "internalResistance": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "selfDischarge": {
+          "$ref": "#/$defs/Quantity",
+          "description": "Unit %/month."
+        },
+        "maxChargeVoltage": {
+          "$ref": "#/$defs/Quantity",
+          "description": "Absolute maximum, as printed in the electrical table (charger never-exceed lives in charge.profile.maxVoltage)."
+        },
+        "minimumVoltage": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "continuousPower": {
+          "$ref": "#/$defs/Quantity",
+          "description": "DC watts at nominal voltage and max continuous current."
+        },
+        "selfConsumption": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Quantity"
+          },
+          "description": "Quiescent draw; put 'powered on' / 'powered off' in conditions.text."
+        },
+        "powerDownState": {
+          "type": "string",
+          "description": "When the battery shuts itself down, as printed (e.g. 'any cell < 2.2 V or pack ≈ 38 V')."
+        },
+        "currentMeasurement": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "method": {
+              "type": "string"
+            },
+            "accuracy": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "source": {
+              "$ref": "#/$defs/SourceRef"
+            }
+          }
+        }
+      }
+    },
+    "discharge": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "continuousCurrent": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "recommendedCurrent": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "peakCurrents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Quantity"
+          },
+          "description": "One entry per rating; put the duration in conditions.durationS."
+        },
+        "cutoffVoltage": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "cranking": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "rated": {
+              "type": "boolean"
+            },
+            "cca": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "maxEngine": {
+              "type": "string",
+              "description": "As printed, e.g. 'outboards up to 250 hp'."
+            },
+            "source": {
+              "$ref": "#/$defs/SourceRef"
+            }
+          }
+        }
+      }
+    },
+    "charge": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "maxCurrent": {
+          "$ref": "#/$defs/Quantity",
+          "description": "Continuous, from all charge sources combined."
+        },
+        "recommendedCurrent": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "peakCurrents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Quantity"
+          },
+          "description": "Short-duration charge or regen acceptance."
+        },
+        "profile": {
+          "$ref": "#/$defs/ChargeProfile"
+        },
+        "minChargerCurrentForHeater": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "includedCharger": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "outputVoltage": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "outputCurrent": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "fullChargeTime": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "source": {
+              "$ref": "#/$defs/SourceRef"
+            }
+          }
+        },
+        "prohibitedModes": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "equalize",
+              "desulfate",
+              "repair",
+              "lead-acid profile",
+              "temperature compensation"
+            ]
+          }
+        },
+        "chargerType": {
+          "type": "string",
+          "description": "e.g. 'LiFePO4-compatible CC/CV'."
+        },
+        "restartRule": {
+          "type": "string",
+          "description": "When a charger restarts, as printed (e.g. 'lowest cell < 3.34 V, ≈95% SOC')."
+        }
+      }
+    },
+    "bms": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "protections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Protection"
+          }
+        },
+        "balancing": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "method": {
+              "enum": [
+                "passive",
+                "active"
+              ]
+            },
+            "current": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "source": {
+              "$ref": "#/$defs/SourceRef"
+            },
+            "threshold": {
+              "$ref": "#/$defs/Quantity",
+              "description": "Cell-voltage difference that starts balancing."
+            }
+          }
+        },
+        "fuse": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "integrated": {
+              "type": "boolean"
+            },
+            "rating": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "type": {
+              "type": "string",
+              "description": "e.g. 'Eaton JJN-400 Class T'."
+            },
+            "userServiceable": {
+              "type": "boolean"
+            },
+            "externalRequired": {
+              "type": "boolean"
+            },
+            "source": {
+              "$ref": "#/$defs/SourceRef"
+            }
+          }
+        },
+        "alarmCodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "code",
+              "meaning"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "As shown on gauge or app, e.g. 'WARNING5', 'Cell Unbalance'."
+              },
+              "display": {
+                "enum": [
+                  "gauge",
+                  "app",
+                  "buzzer"
+                ]
+              },
+              "meaning": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              },
+              "source": {
+                "$ref": "#/$defs/SourceRef"
+              }
+            }
+          }
+        }
+      }
+    },
+    "thermal": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "charge": {
+          "$ref": "#/$defs/Quantity",
+          "description": "Cell-temperature range for charging (min/max, °C)."
+        },
+        "discharge": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "storage": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Quantity"
+          },
+          "description": "One window per printed limit; the allowed duration goes in conditions.text (e.g. 'up to 1 month')."
+        },
+        "heating": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "present"
+          ],
+          "properties": {
+            "present": {
+              "type": "boolean"
+            },
+            "lowestAmbientForCharging": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "chargeBlockedBelow": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "chargeResumesAt": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "heaterOffAt": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "power": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "poweredBy": {
+              "enum": [
+                "charger",
+                "battery",
+                "either"
+              ]
+            },
+            "source": {
+              "$ref": "#/$defs/SourceRef"
+            }
+          }
+        },
+        "bestPerformance": {
+          "$ref": "#/$defs/Quantity"
+        }
+      }
+    },
+    "configuration": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "series": {
+          "$ref": "#/$defs/BankLimit"
+        },
+        "parallel": {
+          "$ref": "#/$defs/BankLimit"
+        },
+        "seriesParallel": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "allowed"
+          ],
+          "properties": {
+            "allowed": {
+              "enum": [
+                "yes",
+                "no",
+                "with-epoch-approval"
+              ]
+            },
+            "maxArray": {
+              "type": "string",
+              "pattern": "^[0-9]+S[0-9]+P$"
+            },
+            "source": {
+              "$ref": "#/$defs/SourceRef"
+            }
+          }
+        },
+        "matchingRules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Guidance"
+          },
+          "description": "Same model/age, SOC and voltage-match tolerances before connecting."
+        }
+      }
+    },
+    "communication": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "bluetooth": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "present"
+          ],
+          "properties": {
+            "present": {
+              "type": "boolean"
+            },
+            "via": {
+              "enum": [
+                "built-in",
+                "gauge",
+                "soc-meter",
+                "comm-module"
+              ]
+            },
+            "apps": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "Epoch Li-Ion",
+                  "Epoch Pro",
+                  "Epoch Cloud"
+                ]
+              }
+            },
+            "pin": {
+              "type": "string",
+              "description": "Where the PIN is found, never the PIN itself."
+            },
+            "source": {
+              "$ref": "#/$defs/SourceRef"
+            }
+          }
+        },
+        "ports": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "bus"
+            ],
+            "properties": {
+              "bus": {
+                "enum": [
+                  "CAN",
+                  "RS485",
+                  "RS232",
+                  "NMEA 2000"
+                ]
+              },
+              "connector": {
+                "type": "string"
+              },
+              "bitrate": {
+                "type": "string"
+              },
+              "role": {
+                "type": "string",
+                "description": "e.g. 'battery-to-battery', 'to Victron GX BMS-CAN'."
+              },
+              "source": {
+                "$ref": "#/$defs/SourceRef"
+              }
+            }
+          }
+        },
+        "integrations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "platform"
+            ],
+            "properties": {
+              "platform": {
+                "type": "string",
+                "description": "e.g. 'Victron GX (Cerbo GX, Ekrano GX)'."
+              },
+              "dvcc": {
+                "type": "boolean"
+              },
+              "steps": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "dipSwitches": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "role",
+                    "on"
+                  ],
+                  "properties": {
+                    "role": {
+                      "type": "string"
+                    },
+                    "on": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 16
+                      }
+                    },
+                    "off": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 16
+                      }
+                    }
+                  }
+                },
+                "description": "Role rows (switches 1-4). Position bits (5-8) follow positionEncoding."
+              },
+              "precharge": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "resistor": {
+                    "type": "string"
+                  },
+                  "hold": {
+                    "$ref": "#/$defs/Quantity"
+                  },
+                  "expectedInrush": {
+                    "type": "string"
+                  },
+                  "validatedWith": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "source": {
+                    "$ref": "#/$defs/SourceRef"
+                  }
+                }
+              },
+              "source": {
+                "$ref": "#/$defs/SourceRef"
+              },
+              "roleAssignment": {
+                "enum": [
+                  "dip-switch",
+                  "auto-negotiated"
+                ]
+              },
+              "positionEncoding": {
+                "type": "string",
+                "description": "e.g. 'switches 5-8 = binary (N-1), 5 = LSB'."
+              }
+            }
+          }
+        },
+        "firmwareUpdate": {
+          "enum": [
+            "ota-app",
+            "dealer",
+            "none",
+            "not-stated"
+          ]
+        }
+      }
+    },
+    "mechanical": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "dimensions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "length",
+            "width",
+            "height"
+          ],
+          "properties": {
+            "length": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "width": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "height": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "heightIncludesTerminals": {
+              "type": "boolean"
+            },
+            "lengthAtHandles": {
+              "$ref": "#/$defs/Quantity"
+            }
+          }
+        },
+        "weight": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "caseGroup": {
+          "type": "string",
+          "description": "BCI group or form factor as printed: 'Group 31', 'Group 8D', 'GC2', '3U 19-inch rack'."
+        },
+        "caseMaterial": {
+          "type": "string",
+          "description": "As printed, e.g. 'ABS + PC blend', 'stainless steel', 'powder-coated steel'."
+        },
+        "ipRating": {
+          "type": "string",
+          "pattern": "^IP[0-9X][0-9X]$"
+        },
+        "submersible": {
+          "type": "boolean"
+        },
+        "installation": {
+          "enum": [
+            "indoor-dry",
+            "protected",
+            "exposed"
+          ]
+        },
+        "terminals": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "type": "string",
+              "description": "e.g. 'M8 female thread'."
+            },
+            "torque": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "source": {
+              "$ref": "#/$defs/SourceRef"
+            },
+            "polarity": {
+              "type": "string",
+              "description": "Layout as printed, e.g. 'negative left, positive right (top view)'."
+            },
+            "torqueStatus": {
+              "enum": [
+                "numeric",
+                "referenced-not-printed",
+                "text-only",
+                "not-stated"
+              ],
+              "description": "Several datasheets refer to a torque without printing one."
+            }
+          }
+        },
+        "mountingOrientation": {
+          "type": "string"
+        },
+        "flammabilityRating": {
+          "type": "string",
+          "description": "e.g. 'UL94 V-0'."
+        },
+        "enclosureNote": {
+          "type": "string",
+          "description": "What the IP rating means for this model, as printed (e.g. 'immersion to 1 m for 30 min; not pressure washing')."
+        }
+      }
+    },
+    "life": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cycleLife": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "cycles"
+            ],
+            "properties": {
+              "cycles": {
+                "type": "integer",
+                "description": "Lower bound, e.g. 3500 for '3,500+'."
+              },
+              "endOfLifeCapacityPct": {
+                "type": "number"
+              },
+              "conditions": {
+                "$ref": "#/$defs/Conditions"
+              },
+              "source": {
+                "$ref": "#/$defs/SourceRef"
+              }
+            }
+          }
+        },
+        "storage": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "maxMonths": {
+              "type": "number"
+            },
+            "rechargeEveryMonths": {
+              "type": "number"
+            },
+            "source": {
+              "$ref": "#/$defs/SourceRef"
+            },
+            "recommendedSoc": {
+              "$ref": "#/$defs/Quantity"
+            }
+          }
+        }
+      }
+    },
+    "compliance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "standard",
+          "status"
+        ],
+        "properties": {
+          "standard": {
+            "type": "string",
+            "description": "e.g. 'UL 1973', 'UN38.3', 'IEC 62619'."
+          },
+          "scope": {
+            "enum": [
+              "cell",
+              "battery",
+              "fuse",
+              "enclosure",
+              "transport",
+              "environmental"
+            ]
+          },
+          "status": {
+            "enum": [
+              "certified",
+              "pending",
+              "claimed"
+            ]
+          },
+          "certificate": {
+            "type": "string"
+          },
+          "source": {
+            "$ref": "#/$defs/SourceRef"
+          }
+        }
+      }
+    },
+    "warranty": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "group"
+      ],
+      "properties": {
+        "group": {
+          "enum": [
+            "3yr",
+            "5yr",
+            "eco",
+            "recert"
+          ],
+          "description": "Key into warranty.json. Terms live there, once."
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        }
+      }
+    },
+    "applications": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "uses": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "marine-house",
+              "trolling",
+              "cranking",
+              "rv-van",
+              "golf-cart",
+              "solar-home",
+              "backup",
+              "industrial"
+            ]
+          }
+        },
+        "notFor": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "fitment": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "vehicle"
+            ],
+            "properties": {
+              "vehicle": {
+                "type": "string"
+              },
+              "variantSku": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "packageContents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "item"
+        ],
+        "properties": {
+          "item": {
+            "type": "string"
+          },
+          "qty": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    "documents": {
+      "type": "array",
+      "description": "Document ids (from documents.json) for this model, current revision first.",
+      "items": {
+        "$ref": "#/$defs/DocId"
+      }
+    },
+    "guidance": {
+      "type": "array",
+      "description": "Free-text warnings and instructions from the documents that aren't single values.",
+      "items": {
+        "$ref": "#/$defs/Guidance"
+      }
+    },
+    "listing": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Store data. Changes often; not part of the engineering spec and never needs engineering sign-off.",
+      "properties": {
+        "priceUsd": {
+          "type": "number"
+        },
+        "availability": {
+          "enum": [
+            "in-stock",
+            "pre-order",
+            "sold-out",
+            "discontinued"
+          ]
+        },
+        "reviews": {
+          "type": "integer"
+        },
+        "observedAt": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "draft",
+            "extracted",
+            "reviewed",
+            "approved"
+          ]
+        },
+        "extractedBy": {
+          "type": "string",
+          "description": "Person or tool, e.g. 'AI-assisted extraction, checked by J. Smith'."
+        },
+        "reviewedBy": {
+          "type": "string"
+        },
+        "approvedBy": {
+          "type": "string",
+          "description": "Epoch engineering sign-off."
+        },
+        "approvedAt": {
+          "type": "string",
+          "format": "date"
+        },
+        "openConflicts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^I[0-9]+$"
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "runtimePlanning": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Basis for runtime tables. The tables themselves are derived, never stored.",
+      "properties": {
+        "usableFraction": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "basis": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        }
+      }
+    },
+    "components": {
+      "type": "array",
+      "description": "Included parts that have their own ratings or wiring, e.g. a 48V-to-12V converter.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "ratings": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/Quantity"
+            }
+          },
+          "wiring": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "wire",
+                "function"
+              ],
+              "properties": {
+                "wire": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "function": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "source": {
+            "$ref": "#/$defs/SourceRef"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "Sku": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    },
+    "DocId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]*$",
+      "description": "Key into documents.json, e.g. 'c12460a-ds-v02'."
+    },
+    "Unit": {
+      "enum": [
+        "V",
+        "mV",
+        "A",
+        "Ah",
+        "Wh",
+        "kWh",
+        "W",
+        "Ω",
+        "mΩ",
+        "°C",
+        "s",
+        "min",
+        "h",
+        "lb",
+        "kg",
+        "in",
+        "mm",
+        "N·m",
+        "in·lb",
+        "%",
+        "%/month",
+        "mV/°C",
+        "C"
+      ],
+      "description": "Store values in the unit the document prints. Display code converts (°C to °F, mm to in) at render time."
+    },
+    "Conditions": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "When a value only holds under conditions, say so here instead of in free text.",
+      "properties": {
+        "durationS": {
+          "type": "number",
+          "description": "How long a peak/limit applies, in seconds."
+        },
+        "temperatureC": {
+          "type": "number"
+        },
+        "socPct": {
+          "type": "string",
+          "description": "e.g. '>60', '<60'."
+        },
+        "cRate": {
+          "type": "string",
+          "description": "e.g. '0.5C charge / 1C discharge'."
+        },
+        "depthOfDischargePct": {
+          "type": "number"
+        },
+        "per": {
+          "enum": [
+            "battery",
+            "bank",
+            "cell",
+            "module"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "description": "Anything the fields above can't hold, as printed."
+        },
+        "basis": {
+          "enum": [
+            "cell",
+            "ambient",
+            "pack"
+          ],
+          "description": "Whether a temperature or voltage refers to the cell, the ambient air, or the whole pack."
+        }
+      }
+    },
+    "SourceRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "doc"
+      ],
+      "properties": {
+        "doc": {
+          "$ref": "#/$defs/DocId"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "section": {
+          "type": "string"
+        },
+        "printed": {
+          "type": "string",
+          "description": "The value exactly as printed, for audit (e.g. '≥ 3,500 cycles @ 70% SOH')."
+        }
+      }
+    },
+    "Quantity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "unit",
+        "source"
+      ],
+      "description": "A measured value. Use value for a single number, min/max for a range, or nominal with min/max for a tolerance.",
+      "properties": {
+        "value": {
+          "type": "number"
+        },
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "unit": {
+          "$ref": "#/$defs/Unit"
+        },
+        "qualifier": {
+          "enum": [
+            "min",
+            "max",
+            "typical",
+            "nominal",
+            "approx",
+            "at-least"
+          ],
+          "description": "How to read value: '3,500+' is at-least."
+        },
+        "conditions": {
+          "$ref": "#/$defs/Conditions"
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        },
+        "status": {
+          "enum": [
+            "extracted",
+            "verified",
+            "conflict",
+            "superseded"
+          ],
+          "default": "extracted"
+        },
+        "note": {
+          "type": "string"
+        },
+        "tolerance": {
+          "type": "number",
+          "description": "± value in the same unit, e.g. 0.01 for '3.65 ± 0.01 V'."
+        },
+        "alt": {
+          "type": "string",
+          "description": "The second unit exactly as printed, e.g. '529.8 mm' next to '20.86 in'. Kept for audit only."
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "value"
+          ]
+        },
+        {
+          "required": [
+            "min"
+          ]
+        },
+        {
+          "required": [
+            "max"
+          ]
+        }
+      ]
+    },
+    "Setting": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "source"
+      ],
+      "description": "A charger setting that may be a voltage, a range, or an instruction (e.g. float disabled).",
+      "properties": {
+        "mode": {
+          "enum": [
+            "value",
+            "range",
+            "disabled",
+            "disabled-preferred",
+            "not-stated",
+            "instruction"
+          ]
+        },
+        "value": {
+          "type": "number"
+        },
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "unit": {
+          "$ref": "#/$defs/Unit"
+        },
+        "text": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        },
+        "status": {
+          "enum": [
+            "extracted",
+            "verified",
+            "conflict",
+            "superseded"
+          ],
+          "default": "extracted"
+        }
+      }
+    },
+    "ChargeProfile": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Programmable charger values. Every charge source (AC, solar, alternator/DC-DC, GX) should use the same profile.",
+      "properties": {
+        "bulkAbsorbVoltage": {
+          "$ref": "#/$defs/Setting"
+        },
+        "absorption": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "endCurrent": {
+              "$ref": "#/$defs/Quantity",
+              "description": "Tail current that ends absorption, e.g. C/20."
+            },
+            "maxTime": {
+              "$ref": "#/$defs/Quantity"
+            },
+            "rule": {
+              "type": "string",
+              "description": "As printed, e.g. '15 min per battery in bank'."
+            },
+            "source": {
+              "$ref": "#/$defs/SourceRef"
+            }
+          }
+        },
+        "float": {
+          "$ref": "#/$defs/Setting"
+        },
+        "rebulkVoltage": {
+          "$ref": "#/$defs/Setting"
+        },
+        "equalization": {
+          "$ref": "#/$defs/Setting"
+        },
+        "temperatureCompensation": {
+          "$ref": "#/$defs/Setting"
+        },
+        "maxVoltage": {
+          "$ref": "#/$defs/Setting",
+          "description": "Never-exceed / BMS cutoff."
+        }
+      }
+    },
+    "Protection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "source"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "cell-overvoltage",
+            "pack-overvoltage",
+            "cell-undervoltage",
+            "pack-undervoltage",
+            "charge-overcurrent",
+            "discharge-overcurrent",
+            "short-circuit",
+            "charge-low-temp",
+            "charge-high-temp",
+            "discharge-low-temp",
+            "discharge-high-temp",
+            "mosfet-high-temp",
+            "precharge",
+            "cell-balancing",
+            "ambient-temp",
+            "low-soc"
+          ]
+        },
+        "trigger": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "delay": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "release": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "releaseMethod": {
+          "type": "string",
+          "description": "e.g. 'auto', 'apply charger', 'remove load', 'power switch cycle'."
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        },
+        "status": {
+          "enum": [
+            "extracted",
+            "verified",
+            "conflict",
+            "superseded"
+          ],
+          "default": "extracted"
+        },
+        "behavior": {
+          "type": "string",
+          "description": "What the BMS does, when the document gives behavior but no numbers (e.g. 'disconnects or limits operation')."
+        }
+      }
+    },
+    "BankLimit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "allowed",
+        "source"
+      ],
+      "properties": {
+        "allowed": {
+          "enum": [
+            "yes",
+            "no",
+            "with-epoch-approval"
+          ]
+        },
+        "max": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "validatedMax": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Plug-and-play limit when it differs from the absolute max (e.g. 4 validated, 16 with Epoch support)."
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        }
+      }
+    },
+    "Guidance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "source"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "warning",
+            "caution",
+            "instruction",
+            "note",
+            "danger",
+            "checklist"
+          ]
+        },
+        "topic": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        }
+      }
+    },
+    "Document": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "title",
+        "url",
+        "retrieved"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/DocId"
+        },
+        "kind": {
+          "enum": [
+            "datasheet",
+            "spec-sheet",
+            "user-manual",
+            "product-page",
+            "faq",
+            "warranty",
+            "article",
+            "sds",
+            "protocol",
+            "image",
+            "llms.txt",
+            "internal-tsb"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "skus": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Sku"
+          }
+        },
+        "revision": {
+          "type": "string",
+          "description": "As printed: 'V02', 'Rev8', '-3-1'."
+        },
+        "issued": {
+          "type": "string",
+          "format": "date"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "retrieved": {
+          "type": "string",
+          "format": "date"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "description": "Hash of the file read, so a silent re-upload is detected."
+        },
+        "pages": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "supersedes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DocId"
+          }
+        },
+        "status": {
+          "enum": [
+            "current",
+            "superseded",
+            "withdrawn"
+          ]
+        },
+        "documentNumber": {
+          "type": "string"
+        },
+        "revisionHistory": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "revision"
+            ],
+            "properties": {
+              "revision": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "related": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Related documents the file itself lists."
+        },
+        "sections": {
+          "type": "array",
+          "description": "Table of contents, used to cite page and section.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title"
+            ],
+            "properties": {
+              "number": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "page": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      }
+    },
+    "Conflict": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "severity",
+        "title",
+        "claims",
+        "resolution"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^I[0-9]+$"
+        },
+        "severity": {
+          "enum": [
+            "High",
+            "Medium",
+            "Low"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "impact": {
+          "type": "string"
+        },
+        "skus": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Sku"
+          }
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "JSON Pointer into the product spec, e.g. '/charge/profile/maxVoltage'."
+          }
+        },
+        "claims": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "source"
+            ],
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "source": {
+                "$ref": "#/$defs/SourceRef"
+              }
+            }
+          }
+        },
+        "resolution": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "open",
+                "resolved",
+                "wont-fix"
+              ]
+            },
+            "decision": {
+              "type": "string"
+            },
+            "decidedBy": {
+              "type": "string"
+            },
+            "decidedAt": {
+              "type": "string",
+              "format": "date"
+            },
+            "docsToCorrect": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/DocId"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

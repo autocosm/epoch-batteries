@@ -1,0 +1,19 @@
+{
+ "voltageMatchTolerance": [
+  {
+   "bank": "12 V",
+   "tolerance": "±0.05 V",
+   "note": "Two-battery bank: ±0.10 V may be OK"
+  },
+  {
+   "bank": "24 V",
+   "tolerance": "±0.10 V",
+   "note": "8+ batteries: ±0.05 V"
+  },
+  {
+   "bank": "48 V",
+   "tolerance": "±0.20 V",
+   "note": "16+: ±0.10 V; 32: ±0.05 V"
+  }
+ ]
+}

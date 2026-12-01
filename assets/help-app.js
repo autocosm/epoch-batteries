@@ -310,6 +310,3 @@ document.addEventListener("keydown",e=>{
 $("#f-phone").textContent=SUPPORT.phone;$("#f-email").textContent=SUPPORT.email;$("#f-hours").textContent=SUPPORT.hours;
 try{const th=localStorage.getItem("ehc-theme");if(th)document.documentElement.dataset.theme=th;}catch(_){}
 window.addEventListener("hashchange",fromHash);fromHash();
-</script>
-</body>
-</html>

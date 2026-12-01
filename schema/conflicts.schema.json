@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://autocosm.github.io/epoch-batteries/schema/conflicts.schema.json",
+  "title": "Epoch conflicts",
+  "description": "Register of contradictions between Epoch documents, and how each was resolved.",
+  "type": "array",
+  "items": {
+    "$ref": "product-spec.schema.json#/$defs/Conflict"
+  }
+}

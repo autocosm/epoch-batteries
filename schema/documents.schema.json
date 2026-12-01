@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://autocosm.github.io/epoch-batteries/schema/documents.schema.json",
+  "title": "Epoch documents",
+  "description": "Registry of every Epoch document a spec value can cite.",
+  "type": "array",
+  "items": {
+    "$ref": "product-spec.schema.json#/$defs/Document"
+  }
+}
