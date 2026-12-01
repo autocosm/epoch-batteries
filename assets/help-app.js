@@ -95,7 +95,26 @@ function showResults(input){
   box.innerHTML=results.length?Object.entries(groups).map(([g,rs])=>`<h6>${g}</h6>${rs.map(([r,i])=>`<button data-ri="${i}"><div class="t">${esc(r.t)}</div><div class="d">${esc(r.d)}</div></button>`).join("")}`).join("")
    :`<div style="padding:16px" class="muted">No match yet. Try a model number from your battery's label, or <a href="#" data-go="contact">contact support</a>.</div>`;
   box.classList.add("open");
+  fitResults(box);
 }
+/* Keep the results list inside the visible area, above the phone keyboard. */
+function fitResults(box){
+  if(!box||!box.classList.contains("open"))return;
+  const vv=window.visualViewport, visBottom=vv?vv.offsetTop+vv.height:innerHeight;
+  const top=box.getBoundingClientRect().top;
+  box.style.maxHeight=Math.max(140,Math.min(visBottom-top-12,innerHeight*.62))+"px";
+}
+function liftSearch(input){
+  // On small screens, move the search box up under the header so the list has room above the keyboard.
+  if(innerWidth>720)return;
+  const hdr=document.querySelector("header.bar"), off=(hdr?hdr.getBoundingClientRect().height:0)+8;
+  const y=input.getBoundingClientRect().top-off;
+  if(Math.abs(y)>4)scrollBy({top:y,behavior:"smooth"});
+}
+const refit=()=>document.querySelectorAll(".results.open").forEach(fitResults);
+if(window.visualViewport){visualViewport.addEventListener("resize",refit);visualViewport.addEventListener("scroll",refit);}
+addEventListener("scroll",refit,{passive:true});
+document.addEventListener("focusin",e=>{if(e.target.classList&&e.target.classList.contains("q")){liftSearch(e.target);setTimeout(()=>{liftSearch(e.target);refit();},350);}});
 const searchBox=(big,ph)=>`<div class="search ${big?"":"small"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input class="q" autocomplete="off" placeholder="${ph}" aria-label="Search help"><div class="results"></div></div>`;
 
 /* ---------- views ---------- */

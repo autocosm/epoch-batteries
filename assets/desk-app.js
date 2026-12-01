@@ -347,7 +347,20 @@ function render(){
   renderNav();
   $("#results").classList.remove("open");
   const fn=V[route.view]||V.home;
+  const prevTabs=document.querySelector("#view .tabs"), prevLeft=prevTabs?prevTabs.scrollLeft:0;
   $("#view").innerHTML = fn(route.arg);
+  keepTabInView(prevLeft);
+}
+/* Re-rendering rebuilds the tab strip, which resets its scroll. Start where it was, then bring the selected tab into view. */
+function keepTabInView(prevLeft){
+  const strip=document.querySelector("#view .tabs"); if(!strip) return;
+  strip.scrollLeft=prevLeft;
+  const sel=strip.querySelector('[aria-selected="true"]'); if(!sel) return;
+  const l=sel.getBoundingClientRect().left-strip.getBoundingClientRect().left+strip.scrollLeft, r=l+sel.offsetWidth, pad=24;
+  let to=strip.scrollLeft;
+  if(l-pad<strip.scrollLeft) to=l-pad;
+  else if(r+pad>strip.scrollLeft+strip.clientWidth) to=r+pad-strip.clientWidth;
+  if(to!==strip.scrollLeft) strip.scrollTo({left:Math.max(0,to),behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
 }
 document.addEventListener("click",e=>{
   const t=e.target.closest("[data-go],[data-prod],[data-flow],[data-f],[data-ptab],[data-next],[data-restart],[data-link],[data-build],[data-acat],[data-copyans],[data-copylink],[data-ri],[data-tonotes],#copy,#theme");

@@ -22,8 +22,8 @@ header nav button[aria-current="page"]::after{content:"";position:absolute;left:
 .icon-btn svg{width:17px;height:17px}
 
 /* hero */
-.hero{position:relative;overflow:hidden;background:var(--chrome);color:var(--chrome-ink);padding:56px 0 72px;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;
+.hero{position:relative;z-index:5;overflow:visible;background:var(--chrome);color:var(--chrome-ink);padding:56px 0 72px;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;overflow:hidden;opacity:.5;
   background:
    radial-gradient(60% 80% at 85% 10%,rgba(195,232,58,.16),transparent 60%),
    radial-gradient(50% 70% at 0% 100%,rgba(47,140,94,.35),transparent 65%),
@@ -45,7 +45,7 @@ header nav button[aria-current="page"]::after{content:"";position:absolute;left:
 .search.small input:hover{border-color:var(--line-strong)}
 .search.small input:focus{border-color:var(--primary);box-shadow:var(--ring)}
 .search.small svg{left:15px;width:17px;height:17px;color:var(--ink-3)}
-.results{position:absolute;left:0;right:0;top:calc(100% + 10px);background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-3);max-height:62vh;overflow:auto;display:none;z-index:20;text-align:left;padding:8px}
+.results{position:absolute;left:0;right:0;top:calc(100% + 10px);overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-3);max-height:62vh;overflow:auto;display:none;z-index:20;text-align:left;padding:8px}
 .results.open{display:block;animation:pop var(--t-med) var(--ease)}
 @keyframes pop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 .results h6{margin:0;padding:10px 12px 4px;font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--ink-3)}
@@ -183,3 +183,4 @@ body.notes .notes-toggle .sw::after{transform:translateX(12px)}
   .popular::before{display:none}
 }
 @media (min-width:861px) and (max-width:1020px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){body:has(.results.open) .notes-toggle{opacity:0;pointer-events:none}}
