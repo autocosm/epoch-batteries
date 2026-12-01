@@ -174,5 +174,53 @@
  "ds48125A-COMM": {
   "label": "48125A-COMM datasheet V01",
   "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_48125A-COMM_Technical_Data_Sheet_V01.pdf?v=1792092969"
+ },
+ "pg-12172A-DP": {
+  "label": "Product page: 12V 172Ah Dual Purpose (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/12v-172ah-cranking-lithium-battery"
+ },
+ "pg-DP12300H": {
+  "label": "Product page: 12V 300Ah Pro Dual Purpose (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/12v-300ah-group-8d-lifepo4"
+ },
+ "pg-DP2460H": {
+  "label": "Product page: 24V 60Ah Pro (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/24v-60ah-trolling-motor-lithium-battery"
+ },
+ "pg-C24230A-A": {
+  "label": "Product page: 24V 230Ah V2-T Elite (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/24v-230ah-v2-t-elite-lifepo4-5-89kwh"
+ },
+ "pg-3650A-H": {
+  "label": "Product page: 36V 50Ah Essential (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/36v-50ah-lithium-trolling-motor-battery"
+ },
+ "pg-B36100A-A": {
+  "label": "Product page: 36V 100Ah (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/36v-100ah-trolling-motor-battery"
+ },
+ "pg-C48100A-A": {
+  "label": "Product page: 48V 100Ah V2-T Elite (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-100ah-victron-marine-lithium"
+ },
+ "pg-SR48100H": {
+  "label": "Product page: 48V 100Ah server rack (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-100ah-self-heating-server-rack"
+ },
+ "pg-C12460C": {
+  "label": "Product page: 12V 460Ah MC V2 Elite (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/12v-460ah-mc-v2-elite-series-lifepo4-battery-5-89kwh"
+ },
+ "pg-BB51105A-mini": {
+  "label": "Product page: 48V 105Ah MINI battery only (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/36v-105ah-lithium-lifepo4-golf-cart-battery-battery-only-copy"
+ },
+ "pg-Ryobi-48V-30Ah-Kit": {
+  "label": "Product page: 48V 30Ah Ryobi mower kit (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-30ah-ryobi-electric-lawn-motor-replacement-lithium-battery-kit"
+ },
+ "pg-Ryobi-48V-60Ah-Kit": {
+  "label": "Product page: 48V 60Ah Ryobi mower kit (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-60ah-ryobi-electric-lawn-motor-replacement-lithium-battery-kit"
  }
 }
