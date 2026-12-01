@@ -1,0 +1,73 @@
+[
+ {
+  "t": "Why your lithium battery shuts down when connected to an inverter",
+  "s": "inv",
+  "tags": [
+   "inverter",
+   "shutdown",
+   "inrush",
+   "precharge"
+  ]
+ },
+ {
+  "t": "Why parallel lithium batteries shut down on startup",
+  "s": "par",
+  "tags": [
+   "parallel",
+   "startup",
+   "shutdown",
+   "voltage match"
+  ]
+ },
+ {
+  "t": "Series vs parallel wiring",
+  "url": "https://www.epochbatteries.com/pages/series-parallel",
+  "tags": [
+   "series",
+   "parallel",
+   "wiring"
+  ]
+ },
+ {
+  "t": "Winter storage tips",
+  "url": "https://www.epochbatteries.com/pages/winter-storage-tips",
+  "tags": [
+   "storage",
+   "winter",
+   "cold"
+  ]
+ },
+ {
+  "t": "Leaving lithium batteries connected to chargers",
+  "url": "https://www.epochbatteries.com/pages/leaving-lithium-batteries-connected-to-chargers-what-happens",
+  "tags": [
+   "charger",
+   "float",
+   "storage"
+  ]
+ },
+ {
+  "t": "What size lithium battery do I need for my RV?",
+  "url": "https://www.epochbatteries.com/pages/what-size-lithium-battery-do-i-need-for-my-rv",
+  "tags": [
+   "rv",
+   "sizing"
+  ]
+ },
+ {
+  "t": "How to switch from lead-acid to lithium golf cart batteries",
+  "url": "https://www.epochbatteries.com/pages/how-to-switch-from-lead-acid-to-lithium-golf-cart-batteries",
+  "tags": [
+   "golf",
+   "conversion"
+  ]
+ },
+ {
+  "t": "Trolling motor lithium battery run time",
+  "url": "https://www.epochbatteries.com/pages/trolling-motor-lithium-battery-run-time-how-long-will-it-last",
+  "tags": [
+   "trolling",
+   "runtime"
+  ]
+ }
+]

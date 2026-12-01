@@ -1,0 +1,487 @@
+{
+ "flows": {
+  "inverter": {
+   "title": "Shuts off when the inverter connects",
+   "blurb": "BMS trips the instant the main disconnect closes.",
+   "src": [
+    "inv"
+   ],
+   "tags": [
+    "inverter",
+    "shutdown",
+    "trip",
+    "inrush",
+    "multiplus",
+    "quattro"
+   ],
+   "nodes": {
+    "start": {
+     "q": "When exactly does the battery shut off?",
+     "o": [
+      [
+       "The moment the main disconnect closes / inverter is connected",
+       "n2"
+      ],
+      [
+       "Under heavy load, after running for a while",
+       "overload"
+      ],
+      [
+       "When the bank powers on, even with no inverter connected",
+       "@parallel"
+      ]
+     ]
+    },
+    "n2": {
+     "q": "Had the inverter been off or disconnected for more than about a minute beforehand?",
+     "help": "Inverter DC capacitors drain toward 0 V after 1–3 minutes off. The inverter's own ON/OFF/Charger-only switch does not isolate them.",
+     "o": [
+      [
+       "Yes, or not sure",
+       "inrush"
+      ],
+      [
+       "No, it trips even when reconnecting immediately",
+       "escalate_sw"
+      ]
+     ]
+    },
+    "inrush": {
+     "result": "ok",
+     "title": "Capacitor inrush: install a pre-charge circuit",
+     "body": "The inverter's empty capacitor bank looks like a short. Inrush can exceed the BMS short-circuit threshold within milliseconds, so the BMS trips. This is protection, not a defect. A bigger bank makes the spike worse, not better.",
+     "steps": [
+      "Keep the main battery disconnect open.",
+      "Power on the battery.",
+      "Press and hold the momentary pre-charge button for the hold time below.",
+      "While still holding, close the main disconnect.",
+      "Release the pre-charge button."
+     ],
+     "table": "precharge",
+     "note": "TSB values are application-specific examples. The resistor is not for continuous load. Keep fusing, cable sizing and ABYC E-11 / NFPA 1192 compliance."
+    },
+    "overload": {
+     "q": "Is the inverter's peak or continuous draw above the bank's continuous rating?",
+     "help": "Check the product card (Overview tab) or use the Bank builder. A MultiPlus-II 12/3000 can draw ~250 A+ from 12 V.",
+     "o": [
+      [
+       "Yes, or close to it",
+       "overload_yes"
+      ],
+      [
+       "No, well under the rating",
+       "escalate_load"
+      ]
+     ]
+    },
+    "overload_yes": {
+     "result": "ok",
+     "title": "Over-current protection: resize the bank",
+     "body": "The BMS is disconnecting at its discharge over-current limit (C12460A: 550 A for 5 s). Add batteries in parallel, within the model's limit, or reduce load. Size cables and fuses to continuous, not peak, current.",
+     "link": "builder"
+    },
+    "escalate_sw": {
+     "result": "esc",
+     "title": "Escalate: possible disconnect or wiring fault",
+     "body": "Immediate re-trip without capacitor drain points to a weak disconnect switch, a short, or a cabling fault. Collect photos of the battery-to-inverter wiring and the disconnect, the app fault history, and the inverter model."
+    },
+    "escalate_load": {
+     "result": "esc",
+     "title": "Escalate: trips below rated load",
+     "body": "Collect the app fault log (screenshot), cell voltages and temperatures, the load at the moment of the trip, and firmware version. Tier 2 should review BMS data."
+    }
+   }
+  },
+  "parallel": {
+   "title": "Parallel bank trips on startup",
+   "blurb": "BMS fault when the master is powered on, with no load.",
+   "src": [
+    "par"
+   ],
+   "tags": [
+    "parallel",
+    "startup",
+    "bank",
+    "dip",
+    "trip",
+    "master"
+   ],
+   "nodes": {
+    "start": {
+     "q": "Have all batteries rested for 30+ minutes (60 after heavy use), and been measured at their own terminals?",
+     "help": "Measure with a meter accurate to ±0.01 V, at each battery's terminals, not only at the busbar.",
+     "o": [
+      [
+       "Yes, I have the readings",
+       "n2"
+      ],
+      [
+       "No",
+       "measure"
+      ]
+     ]
+    },
+    "measure": {
+     "result": "info",
+     "title": "Measure first",
+     "body": "Have the customer disconnect all chargers and loads, open the main disconnect, power off every battery, wait 30 minutes (60 after heavy charge/discharge), then record each battery's resting voltage at the terminals.",
+     "next": "n2"
+    },
+    "n2": {
+     "q": "Are all batteries within the tolerance for their voltage class?",
+     "table": "tolerance",
+     "o": [
+      [
+       "Yes, all within tolerance",
+       "n3"
+      ],
+      [
+       "No, one or more are outside",
+       "equalize"
+      ]
+     ]
+    },
+    "equalize": {
+     "result": "ok",
+     "title": "Equalization current: bring each battery into range individually",
+     "body": "Batteries at different voltages dump current into each other the moment the bus connects. Example from Epoch's TSB: 13.5 V vs 13.0 V across 0.003 Ω gives about 167 A, which the BMS reads as a short.",
+     "steps": [
+      "Charge or load each out-of-range battery individually until it matches.",
+      "Re-measure all batteries at rest.",
+      "Reconnect power, then communication cables.",
+      "Confirm DIP switches.",
+      "Power on the master battery."
+     ],
+     "note": "Do not connect mismatched batteries to 'let them balance'. Re-check after storage, service, or adding a battery."
+    },
+    "n3": {
+     "q": "Are DIP switches and comm cables set per the datasheet?",
+     "help": "C12460A: parallel master = switch 1 ON only; switches 5–8 give each battery's position in binary. Chain black port → next battery's blue port.",
+     "o": [
+      [
+       "Yes, verified",
+       "escalate"
+      ],
+      [
+       "Not sure",
+       "dip"
+      ]
+     ]
+    },
+    "dip": {
+     "result": "info",
+     "title": "Verify DIP and comm chain",
+     "body": "Open the product card → Victron tab for the DIP map and wiring order. Wrong DIP settings cause separate comm faults, though not usually a startup trip on their own.",
+     "link": "product:C12460A"
+    },
+    "escalate": {
+     "result": "esc",
+     "title": "Escalate with data",
+     "body": "Attach the resting-voltage readings, DIP photos, bank size, and the app fault screenshot. Tier 2 reviews BMS logs."
+    }
+   }
+  },
+  "cold": {
+   "title": "Won't charge in the cold",
+   "blurb": "Charger connected, nothing going in, temperatures near or below freezing.",
+   "src": [
+    "ds12105",
+    "dsC12460A",
+    "faq"
+   ],
+   "tags": [
+    "cold",
+    "winter",
+    "heat",
+    "heater",
+    "freezing",
+    "charge"
+   ],
+   "nodes": {
+    "start": {
+     "q": "Is the battery a heated model?",
+     "help": "Look up the SKU. Eco models and the 12172A-DP have no heater.",
+     "o": [
+      [
+       "Yes, heated",
+       "h1"
+      ],
+      [
+       "No heater",
+       "noheat"
+      ],
+      [
+       "Not sure",
+       "lookup"
+      ]
+     ]
+    },
+    "lookup": {
+     "result": "info",
+     "title": "Look up the model",
+     "body": "Search the SKU in the top bar, or filter the catalog by 'Heated'. The serial label shows the SKU.",
+     "link": "catalog"
+    },
+    "noheat": {
+     "result": "ok",
+     "title": "Normal: low-temperature charge protection",
+     "body": "Non-heated models block charging below 0 °C (32 °F) to protect the cells. Charging resumes automatically once the cells warm. The battery can still discharge (down to −20 °C on most models). Warm the battery or move it to a heated space."
+    },
+    "h1": {
+     "q": "Is a charger actually supplying current (at least 0.5 A)?",
+     "help": "Heater power comes only from incoming charge current, never from stored energy (12105A-H datasheet).",
+     "o": [
+      [
+       "Yes",
+       "h2"
+      ],
+      [
+       "No / charger shows no output",
+       "nocurrent"
+      ]
+     ]
+    },
+    "nocurrent": {
+     "result": "ok",
+     "title": "Heater needs charge current to run",
+     "body": "With no charger current, the heater cannot start. Check the charger is on a lithium profile, the temperature-limit setting isn't blocking output, and the DC-DC / solar source is producing. Some chargers have their own low-temp cutoff."
+    },
+    "h2": {
+     "q": "How long has it been on the charger?",
+     "o": [
+      [
+       "Less than about an hour",
+       "wait"
+      ],
+      [
+       "Several hours and still no charge",
+       "escalate"
+      ]
+     ]
+    },
+    "wait": {
+     "result": "ok",
+     "title": "Normal: heater is warming the cells",
+     "body": "Charging is held off below 0 °C while the heater warms the cells. Charging resumes at 5 °C. In very low ambient temperatures (C12460A is rated to −30 °C ambient) this takes time."
+    },
+    "escalate": {
+     "result": "esc",
+     "title": "Escalate: heater may not be working",
+     "body": "Collect app screenshots of cell temperatures over time, ambient temperature, charger model and current. Possible heater fault."
+    }
+   }
+  },
+  "alerts": {
+   "title": "App shows 'High Voltage' or 'Fully Charged' alert",
+   "blurb": "Customer worried by alerts during charging.",
+   "src": [
+    "faq",
+    "panbo"
+   ],
+   "tags": [
+    "app",
+    "alert",
+    "fault",
+    "high voltage",
+    "fully charged",
+    "overvoltage"
+   ],
+   "nodes": {
+    "start": {
+     "q": "When does the alert appear?",
+     "o": [
+      [
+       "While charging, near full",
+       "normal"
+      ],
+      [
+       "In the first few charge cycles of a new battery",
+       "new"
+      ],
+      [
+       "Constantly, or the charger is set above 14.6 V",
+       "charger"
+      ]
+     ]
+    },
+    "normal": {
+     "result": "ok",
+     "title": "Normal behavior",
+     "body": "Epoch's FAQ says 'High Voltage' or 'Fully Charged' alerts during charging are normal. The BMS ends charging based on several parameters, sometimes below 14.6 V. Reviewers have noted that 'fully charged' displays as a fault in the app, which worries customers."
+    },
+    "new": {
+     "result": "ok",
+     "title": "Normal in early cycles",
+     "body": "Early cell over-voltage alarms in the first cycles are normal while cells balance. Recommend an initial charge at 0.05C (5 A per 100 Ah) in a warm place."
+    },
+    "charger": {
+     "result": "ok",
+     "title": "Fix the charger profile",
+     "body": "Set the charger to the model's datasheet values (see the product card → Charging tab). Never exceed 14.6 V on a 12 V battery. No lead-acid, AGM or gel profiles; equalization off; temperature compensation off.",
+     "link": "product:12105A-H"
+    }
+   }
+  },
+  "app": {
+   "title": "Which app do I use?",
+   "blurb": "Epoch has three apps. Route by series.",
+   "src": [
+    "res",
+    "dsC12460A"
+   ],
+   "tags": [
+    "app",
+    "bluetooth",
+    "pair",
+    "li-ion",
+    "pro",
+    "cloud"
+   ],
+   "nodes": {
+    "start": {
+     "q": "Which series is the battery?",
+     "o": [
+      [
+       "Essential (most) or older Bluetooth models",
+       "li"
+      ],
+      [
+       "Pro (dual purpose, DP…) or 12V 50Ah 1250A-ES",
+       "pro"
+      ],
+      [
+       "Elite V2 or V2-T",
+       "elite"
+      ],
+      [
+       "Eco or server rack",
+       "none"
+      ]
+     ]
+    },
+    "li": {
+     "result": "ok",
+     "title": "Epoch Li-Ion",
+     "body": "iOS: apps.apple.com/app/epoch-li-ion/id1640434817 · Android: play.google.com (yep.epoch). On 12105A-H the Bluetooth PIN is printed on the lid. A battery pairs with one phone at a time."
+    },
+    "pro": {
+     "result": "ok",
+     "title": "Epoch Pro",
+     "body": "iOS: apps.apple.com/us/app/epoch-pro/id6463113720 · Android: com.epoch.ecoenergy."
+    },
+    "elite": {
+     "result": "warn",
+     "title": "Probably Epoch Cloud, but the docs disagree",
+     "body": "The resources page says Epoch Cloud (iOS id6759020476, Android com.epoch.apex) for V2 Elite with Victron comms, and V2-T product copy agrees. The C12460A V02 datasheet says Epoch Li-Ion via the included gauge. Try Cloud first; if it doesn't find the battery, try Li-Ion. Flagged in Doc health (I6).",
+     "link": "health"
+    },
+    "none": {
+     "result": "ok",
+     "title": "No Bluetooth app",
+     "body": "Eco Series has no app. The SR48100H server rack talks over CAN / RS485 to the inverter only."
+    }
+   }
+  },
+  "wake": {
+   "title": "No output / won't wake up",
+   "blurb": "Battery reads 0 V or loads are dead.",
+   "src": [
+    "ds12105",
+    "dsC12460A",
+    "panbo"
+   ],
+   "tags": [
+    "dead",
+    "no output",
+    "wake",
+    "sleep",
+    "low voltage",
+    "lvd",
+    "0v"
+   ],
+   "nodes": {
+    "start": {
+     "q": "Was the battery run down, or stored for a long time?",
+     "o": [
+      [
+       "Yes, run flat or stored",
+       "lvd"
+      ],
+      [
+       "No, it was fine and suddenly stopped",
+       "sudden"
+      ]
+     ]
+    },
+    "lvd": {
+     "result": "ok",
+     "title": "Low-voltage disconnect: wake it with a charger",
+     "body": "The BMS disconnects to protect the cells (12105A-H: 10.0 V, reconnect 12.0 V; C12460A: 10.8 V, release 12.0 V). Connect a LiFePO4 charger; output returns once voltage recovers past the release point. Stored > 3 months without recharge is a warranty exclusion, so note dates.",
+     "link": "warranty"
+    },
+    "sudden": {
+     "q": "Does the model have a power button, and is it on?",
+     "help": "Some models (e.g. the drop-in reviewed by Panbo) have a power button for sleep/wake.",
+     "o": [
+      [
+       "It's on, still nothing",
+       "fault"
+      ],
+      [
+       "It was off",
+       "on"
+      ]
+     ]
+    },
+    "on": {
+     "result": "ok",
+     "title": "Resolved: battery was asleep",
+     "body": "Power it on and confirm output in the app."
+    },
+    "fault": {
+     "result": "esc",
+     "title": "Escalate: check app fault history",
+     "body": "Get an app screenshot of active faults, cell voltages and temperatures. Check for a blown internal fuse on V2-T models (user-serviceable Class T)."
+    }
+   }
+  }
+ },
+ "customerWording": {
+  "inverter.escalate_sw": {
+   "title": "Let's get a technician on it",
+   "body": "If it trips even when you reconnect straight away, the cause is probably a switch or wiring fault rather than the inverter. Contact Epoch support with photos of the battery-to-inverter wiring and your disconnect switch, your inverter model, and a screenshot of the app's fault history."
+  },
+  "inverter.escalate_load": {
+   "title": "Let's get a technician on it",
+   "body": "A trip well below the rated load needs a look at the battery's data. Contact Epoch support with a screenshot of the app's faults, cell voltages and temperatures, and the load that was running when it tripped."
+  },
+  "inverter.overload": {
+   "help": "Compare your inverter's draw with the continuous rating on your battery's page. A 3,000 W inverter can draw more than 250 A from a 12V battery."
+  },
+  "parallel.dip": {
+   "body": "Check the switch settings and cable order in your battery's manual (Documents section on your battery's page). Wrong settings cause communication faults."
+  },
+  "parallel.escalate": {
+   "title": "Let's get a technician on it",
+   "body": "Contact Epoch support with your resting-voltage readings, a photo of each battery's DIP switches, the number of batteries, and a screenshot of the app's faults."
+  },
+  "cold.lookup": {
+   "body": "Find your battery using the model number on its label. Its page shows whether it's heated."
+  },
+  "cold.escalate": {
+   "title": "Let's get a technician on it",
+   "body": "The heater may not be working. Contact Epoch support with app screenshots of the cell temperatures over time, the outside temperature, and your charger model."
+  },
+  "alerts.charger": {
+   "body": "Set your charger to the values in the Charging section of your battery's page. Never go above 14.6 V on a 12V battery. Don't use lead-acid, AGM or gel profiles, and turn off equalization and temperature compensation."
+  },
+  "app.elite": {
+   "title": "Epoch Cloud (try Epoch Li-Ion if it doesn't connect)",
+   "body": "V2 and V2-T Elite batteries use the Epoch Cloud app. Some V2 Elite units connect through the included battery gauge with the Epoch Li-Ion app instead, so if Cloud doesn't find your battery, try Li-Ion."
+  },
+  "wake.fault": {
+   "title": "Let's get a technician on it",
+   "body": "Contact Epoch support with a screenshot of the app's active faults, cell voltages and temperatures. On V2-T Elite models, also check the user-serviceable Class T fuse."
+  }
+ }
+}

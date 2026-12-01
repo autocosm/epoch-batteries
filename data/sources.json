@@ -1,0 +1,178 @@
+{
+ "llms": {
+  "label": "llms.txt",
+  "url": "https://www.epochbatteries.com/llms.txt"
+ },
+ "coll": {
+  "label": "12V collection page",
+  "url": "https://www.epochbatteries.com/collections/12v-lithium-batteries"
+ },
+ "res": {
+  "label": "Resources page",
+  "url": "https://www.epochbatteries.com/resources"
+ },
+ "faq": {
+  "label": "FAQ",
+  "url": "https://www.epochbatteries.com/faqs"
+ },
+ "war": {
+  "label": "11-yr warranty (eff. 2026-10-17)",
+  "url": "https://www.epochbatteries.com/pages/11-year-warranty"
+ },
+ "inv": {
+  "label": "Article: inverter shutdown (2026-06-22)",
+  "url": "https://www.epochbatteries.com/pages/why-your-lithium-battery-shuts-down-when-connected-to-an-inverter"
+ },
+ "par": {
+  "label": "Article: parallel startup (2026-06-22)",
+  "url": "https://www.epochbatteries.com/pages/why-parallel-lithium-batteries-shut-down-on-startup"
+ },
+ "dsC12460A": {
+  "label": "C12460A datasheet V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C12460A_Technical_Data_Sheet_V02.pdf?v=1791014442"
+ },
+ "ds12105": {
+  "label": "12105A-H datasheet V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12105A-H_Technical_Data_Sheet-3-1.pdf?v=1790661485"
+ },
+ "about": {
+  "label": "About page",
+  "url": "https://www.epochbatteries.com/pages/about-us"
+ },
+ "panbo": {
+  "label": "Panbo review",
+  "url": "https://panbo.com/epoch-batteries-elegant-drop-in-lifepo4/"
+ },
+ "pg-C12460A-A": {
+  "label": "Product page: 12V 460Ah V2-T Elite (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/12v-460ah-v2-t-lifepo4-battery"
+ },
+ "pg-12460A-H": {
+  "label": "Product page: 12V 460Ah Essential (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/12v-460ah-essentials-rv-lithium-battery"
+ },
+ "pg-12300A-H": {
+  "label": "Product page: 12V 300Ah Essential (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/12v-300ah-group-31-lithium-battery"
+ },
+ "pg-12334A-MC": {
+  "label": "Product page: 12V 334Ah MC (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/12v-334ah-rv-lithium-battery"
+ },
+ "pg-1250A-ES": {
+  "label": "Product page: 12V 50Ah Essential (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/12v-50ah-marine-lithium-battery"
+ },
+ "pg-12100-ECO": {
+  "label": "Product page: 12V 100Ah Eco (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/12v-100ah-group-24-lifepo4-battery"
+ },
+ "pg-12314-ECO": {
+  "label": "Product page: 12V 314Ah Eco (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/12v-314ah-group-31-lifepo4-battery"
+ },
+ "pg-C24230A": {
+  "label": "Product page: 24V 230Ah V2 Elite (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/24v-230ah-v2-elite-lifepo4-battery"
+ },
+ "pg-C48100A": {
+  "label": "Product page: 48V 100Ah V2 Elite (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-100ah-v2-elite-lifepo4-battery"
+ },
+ "pg-48125A-COMM": {
+  "label": "Product page: 48V 125Ah Essential (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-125ah-lithium-battery"
+ },
+ "pg-BB51105A-Kit": {
+  "label": "Product page: 48V 105Ah golf kit (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-105ah-lithium-golf-cart-kit"
+ },
+ "pg-12334A-H": {
+  "label": "Product page: 12V 334Ah Essential (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/12v-334ah-lifepo4-battery"
+ },
+ "pg-24230A-H": {
+  "label": "Product page: 24V 230Ah Essential (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/24v-230ah-rv-solar-battery"
+ },
+ "pg-B24100A-C": {
+  "label": "Product page: 24V 100Ah (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/24v-100ah-marine-lithium-battery"
+ },
+ "pg-B1250B": {
+  "label": "Product page: 12V 50Ah trolling (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/lithium-trolling-motor-battery-12v-50ah"
+ },
+ "pg-DP12120H": {
+  "label": "Product page: 12V 120Ah Pro (legacy) (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/12v-120ah-group-27-cranking-deep-cycle-lithium-battery-dual-purpose"
+ },
+ "pg-B24100H-R": {
+  "label": "Product page: Recertified 24V 100Ah (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/recertified-24v-100ah-2-56kwh-lifepo4-lithium-battery-bluetooth-heating-waterproof"
+ },
+ "pg-BB38100A-Kit": {
+  "label": "Product page: 36V 100Ah golf kit (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/36v-100ah-golf-cart-battery"
+ },
+ "pg-BB5165A-Kit-1": {
+  "label": "Product page: 48V 65Ah golf kit (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-65ah-lithium-golf-cart-battery-kit"
+ },
+ "pg-BB51150A-Kit-1": {
+  "label": "Product page: 48V 150Ah golf kit (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-150ah-lithium-golf-cart-battery-kit"
+ },
+ "pg-BB51230A-Kit-1": {
+  "label": "Product page: 48V 230Ah golf kit (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-230ah-lithium-golf-cart-battery-kit"
+ },
+ "pg-BB72105A-Kit": {
+  "label": "Product page: 72V 105Ah golf kit (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/72v-105ah-lithium-golf-cart-conversion-kit"
+ },
+ "pg-BB51105A_MINI-kit-1": {
+  "label": "Product page: 48V 105Ah MINI golf kit (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-105ah-club-car-ds-lithium-conversion-kit"
+ },
+ "pg-BB51160A-Kit": {
+  "label": "Product page: 48V 160Ah golf kit (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-160ah-lithium-lifepo4-golf-cart-battery-complete-kit"
+ },
+ "pg-BB51105A": {
+  "label": "Product page: 48V 105Ah golf battery only (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-105ah-limax-series-lithium-lifepo4-golf-cart-battery"
+ },
+ "pg-GC2-R-B4830": {
+  "label": "Product page: 48V 30Ah GC2 module (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-30ah-gc2-lithium-golf-cart-battery"
+ },
+ "pg-48V-60Ah-GC2-Kit": {
+  "label": "Product page: 48V 60Ah GC2 kit (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-60ah-gc2-golf-cart-lifepo4-lithium-battery"
+ },
+ "pg-48V-90Ah-GC2-Kit": {
+  "label": "Product page: 48V 90Ah GC2 kit (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-90ah-gc2-golf-cart-lifepo4-lithium-battery-complete-kit"
+ },
+ "pg-48V-120Ah-GC2-Kit": {
+  "label": "Product page: 48V 120Ah GC2 kit (read 2026-11-30)",
+  "url": "https://www.epochbatteries.com/products/48v-120ah-gc2-golf-cart-lifepo4-lithium-battery-complete-kit"
+ },
+ "dsC24230A": {
+  "label": "C24230A datasheet V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C24230A_Technical_Data_Sheet_V02.pdf?v=1791016658"
+ },
+ "dsBB51105A-Kit": {
+  "label": "BB51105A-Kit datasheet V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB51105A-Kit_Technical_Data_Sheet_V02.pdf?v=1790759296"
+ },
+ "ds12334A-MC": {
+  "label": "12334A-MC datasheet Rev 8",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12334A-MC_Technical_Data_Sheet_Rev8.pdf?v=1790849242"
+ },
+ "ds48125A-COMM": {
+  "label": "48125A-COMM datasheet V01",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_48125A-COMM_Technical_Data_Sheet_V01.pdf?v=1792092969"
+ }
+}

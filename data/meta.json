@@ -1,0 +1,21 @@
+{
+ "name": "Epoch Batteries knowledgebase (prototype)",
+ "readDate": "2026-11-30",
+ "site": "https://www.epochbatteries.com",
+ "cdn": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/",
+ "support": {
+  "phone": "1-888-501-1846",
+  "email": "support@epochbatteries.com",
+  "hours": "Mon–Fri, 9 AM – 4 PM Eastern"
+ },
+ "files": {
+  "products.json": "Products and their verified specs, charger profiles, BMS limits and Victron steps",
+  "sources.json": "Every Epoch document a value can cite",
+  "faqs.json": "FAQ categories and verified answers",
+  "flows.json": "Guided troubleshooting flows, plus customer wording overrides",
+  "warranty.json": "Warranty groups, exclusions and claim steps",
+  "issues.json": "Conflicts found in Epoch’s published documents",
+  "articles.json": "Epoch articles indexed for search",
+  "bank-rules.json": "Voltage-match tolerances before connecting batteries"
+ }
+}

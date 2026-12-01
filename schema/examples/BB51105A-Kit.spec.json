@@ -1,0 +1,803 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "BB51105A-Kit",
+ "identity": {
+  "name": "48V 105Ah Big Box Golf Kit",
+  "series": "Golf",
+  "family": "Big Box",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/48v-105ah-lithium-golf-cart-kit",
+  "variants": [
+   {
+    "sku": "BB51105A-Kit",
+    "label": "Club Car Precedent, EZGO RXV/TXT, Yamaha 2007+ or other 48V cart"
+   }
+  ]
+ },
+ "chemistry": {
+  "type": "LiFePO4",
+  "cellConfiguration": "16S1P",
+  "source": {
+   "doc": "bb51105a-kit-ds-v02",
+   "page": 2,
+   "section": "01 Product"
+  }
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 51.2,
+   "unit": "V",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 3,
+    "section": "02 Electrical",
+    "printed": "51.2 V (48 V class)"
+   }
+  },
+  "capacity": {
+   "value": 105,
+   "unit": "Ah",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 3,
+    "section": "02 Electrical"
+   }
+  },
+  "energy": {
+   "value": 5376,
+   "unit": "Wh",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 3,
+    "section": "02 Electrical",
+    "printed": "5.38 kWh (5,376 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 40,
+   "max": 58.4,
+   "unit": "V",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 3,
+    "section": "02 Electrical"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 58.4,
+   "unit": "V",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 3,
+    "section": "02 Electrical"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 3,
+    "section": "02 Electrical"
+   }
+  },
+  "powerDownState": "Any cell below 2.2 V, or pack about 38 V"
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 200,
+   "unit": "A",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 3,
+    "section": "02 Electrical",
+    "printed": "200 A (1.9C)"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 15
+    },
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 3,
+     "section": "02 Electrical"
+    }
+   },
+   {
+    "value": 700,
+    "unit": "A",
+    "conditions": {
+     "durationS": 2
+    },
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 3,
+     "section": "02 Electrical"
+    }
+   }
+  ]
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 100,
+   "unit": "A",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 3,
+    "section": "02 Electrical",
+    "printed": "100 A (0.95C)"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 15,
+     "text": "regenerative braking"
+    },
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 3,
+     "section": "02 Electrical"
+    }
+   }
+  ],
+  "restartRule": "Lowest cell below 3.34 V (about 95% SOC)",
+  "includedCharger": {
+   "outputVoltage": {
+    "value": 48,
+    "unit": "V",
+    "qualifier": "nominal",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 5,
+     "section": "04 Charging and 12 V Converter",
+     "printed": "48V 15A waterproof lithium charger"
+    }
+   },
+   "outputCurrent": {
+    "value": 15,
+    "unit": "A",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 5,
+     "section": "04 Charging and 12 V Converter"
+    }
+   },
+   "fullChargeTime": {
+    "value": 7,
+    "unit": "h",
+    "qualifier": "approx",
+    "conditions": {
+     "text": "from empty"
+    },
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 5,
+     "section": "04 Charging and 12 V Converter"
+    }
+   },
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 5,
+    "section": "04 Charging and 12 V Converter"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "endCurrent": {
+     "value": 5.25,
+     "unit": "A",
+     "source": {
+      "doc": "bb51105a-kit-ds-v02",
+      "page": 3,
+      "section": "02 Electrical",
+      "printed": "5.25 A (C/20)"
+     }
+    },
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 3,
+     "section": "02 Electrical"
+    }
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "value": 58.4,
+    "unit": "V",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 5,
+     "section": "04 Charging and 12 V Converter"
+    }
+   }
+  },
+  "prohibitedModes": [
+   "lead-acid profile"
+  ]
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "pack-overvoltage",
+    "behavior": "Over-voltage protection (no threshold printed)",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance"
+    }
+   },
+   {
+    "kind": "pack-undervoltage",
+    "behavior": "Under-voltage protection (no threshold printed)",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance"
+    }
+   },
+   {
+    "kind": "charge-overcurrent",
+    "behavior": "Over-current protection (no threshold printed)",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance"
+    }
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "behavior": "Over-current protection (no threshold printed)",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance"
+    }
+   },
+   {
+    "kind": "short-circuit",
+    "behavior": "Discharge short-circuit protection",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance"
+    }
+   },
+   {
+    "kind": "mosfet-high-temp",
+    "behavior": "MOSFET over-temperature protection",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance"
+    }
+   },
+   {
+    "kind": "low-soc",
+    "behavior": "Buzzer and flashing gauge below 20% SOC",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance"
+    }
+   }
+  ],
+  "balancing": {
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 6,
+    "section": "05 BMS Protection and Performance"
+   }
+  },
+  "alarmCodes": [
+   {
+    "code": "WARNING2/4",
+    "display": "gauge",
+    "meaning": "Cell or pack low voltage",
+    "note": "Not shown while charging",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes"
+    }
+   },
+   {
+    "code": "WARNING5",
+    "display": "gauge",
+    "meaning": "Large cell-voltage difference",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes"
+    }
+   },
+   {
+    "code": "WARNING6",
+    "display": "gauge",
+    "meaning": "Over-discharge",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes"
+    }
+   },
+   {
+    "code": "WARNING7",
+    "display": "gauge",
+    "meaning": "Charging over-current",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes"
+    }
+   },
+   {
+    "code": "WARNING8/9",
+    "display": "gauge",
+    "meaning": "Over-temperature / low temperature",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes"
+    }
+   },
+   {
+    "code": "WARNING10",
+    "display": "gauge",
+    "meaning": "Large temperature difference",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes"
+    }
+   },
+   {
+    "code": "WARNING11",
+    "display": "gauge",
+    "meaning": "Low SOC: 11–20% alarm, 0–10% protection",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes"
+    }
+   },
+   {
+    "code": "WARNING14",
+    "display": "gauge",
+    "meaning": "External communication failure",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes"
+    }
+   },
+   {
+    "code": "Buzzer 1 s / 1 s",
+    "display": "buzzer",
+    "meaning": "Alarm",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes"
+    }
+   },
+   {
+    "code": "Buzzer 0.2 s / 0.2 s",
+    "display": "buzzer",
+    "meaning": "Protection event",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes"
+    }
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": 0,
+   "max": 55,
+   "unit": "°C",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 3,
+    "section": "02 Electrical"
+   }
+  },
+  "discharge": {
+   "min": -10,
+   "max": 55,
+   "unit": "°C",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 3,
+    "section": "02 Electrical"
+   }
+  },
+  "storage": [
+   {
+    "min": -20,
+    "max": 55,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 1 month"
+    },
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 3,
+     "section": "02 Electrical"
+    }
+   },
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended, up to 12 months"
+    },
+    "status": "conflict",
+    "note": "Section 08 says 10–35 °C for long-term storage.",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 3,
+     "section": "02 Electrical"
+    }
+   }
+  ],
+  "heating": {
+   "present": false,
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 5,
+    "section": "04 Charging and 12 V Converter"
+   }
+  }
+ },
+ "configuration": {
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 3,
+    "section": "02 Electrical"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 2,
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 3,
+    "section": "02 Electrical"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Parallel only. Matched batteries of similar age, condition and firmware, each fully charged to the same SOC before connecting. Never mix with lead-acid or other models.",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 7,
+     "section": "06 System Configuration"
+    }
+   }
+  ]
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "via": "gauge",
+   "apps": [
+    "Epoch Li-Ion"
+   ],
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 2,
+    "section": "01 Product"
+   }
+  },
+  "firmwareUpdate": "ota-app",
+  "ports": [
+   {
+    "bus": "CAN",
+    "connector": "Harness connector",
+    "role": "Manufacturer or dealer service",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 2,
+     "section": "01 Product"
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "dimensions": {
+   "length": {
+    "value": 18.1,
+    "unit": "in",
+    "alt": "460 mm",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation"
+    }
+   },
+   "width": {
+    "value": 13.4,
+    "unit": "in",
+    "alt": "340 mm",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation"
+    }
+   },
+   "height": {
+    "value": 9.8,
+    "unit": "in",
+    "alt": "250 mm",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation"
+    }
+   }
+  },
+  "weight": {
+   "value": 99,
+   "unit": "lb",
+   "alt": "45 kg",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation"
+   }
+  },
+  "caseMaterial": "stainless steel",
+  "ipRating": "IP67",
+  "submersible": false,
+  "enclosureNote": "Dust-tight; temporary immersion 1 m for 30 min. Inspect after any immersion.",
+  "terminals": {
+   "torqueStatus": "referenced-not-printed",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation"
+   }
+  },
+  "mountingOrientation": "upright"
+ },
+ "life": {
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 2,
+     "section": "01 Product",
+     "printed": "3,500+"
+    }
+   }
+  ],
+  "storage": {
+   "rechargeEveryMonths": 3,
+   "recommendedSoc": {
+    "min": 60,
+    "max": 90,
+    "unit": "%",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02",
+     "page": 9,
+     "section": "08 Safety, Storage and Compliance"
+    }
+   },
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Storage and Compliance"
+   }
+  }
+ },
+ "runtimePlanning": {
+  "usableFraction": 0.8,
+  "basis": "80% of nominal = 4,301 Wh (84 Ah) per battery; a conservative assumption, not a rating",
+  "source": {
+   "doc": "bb51105a-kit-ds-v02",
+   "page": 6,
+   "section": "05 BMS Protection and Performance"
+  }
+ },
+ "components": [
+  {
+   "name": "48V-to-12V step-down converter",
+   "ratings": [
+    {
+     "value": 25,
+     "unit": "A",
+     "conditions": {
+      "text": "output"
+     },
+     "source": {
+      "doc": "bb51105a-kit-ds-v02",
+      "page": 5,
+      "section": "04 Charging and 12 V Converter"
+     }
+    },
+    {
+     "min": 40,
+     "max": 90,
+     "unit": "V",
+     "conditions": {
+      "text": "input"
+     },
+     "source": {
+      "doc": "bb51105a-kit-ds-v02",
+      "page": 5,
+      "section": "04 Charging and 12 V Converter"
+     }
+    },
+    {
+     "value": 13.5,
+     "unit": "V",
+     "conditions": {
+      "text": "output"
+     },
+     "source": {
+      "doc": "bb51105a-kit-ds-v02",
+      "page": 5,
+      "section": "04 Charging and 12 V Converter"
+     }
+    }
+   ],
+   "wiring": [
+    {
+     "wire": "Yellow",
+     "label": "40-90V+",
+     "function": "Input positive from 48 V system"
+    },
+    {
+     "wire": "Black",
+     "label": "40-90V-",
+     "function": "Input negative"
+    },
+    {
+     "wire": "Orange",
+     "label": "KEY ON+",
+     "function": "Key-switch enable input"
+    },
+    {
+     "wire": "Red",
+     "label": "13.5V+",
+     "function": "Output positive"
+    },
+    {
+     "wire": "Black",
+     "label": "13.5V-",
+     "function": "Output negative (confirm vs input negative)"
+    }
+   ],
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 5,
+    "section": "04 Charging and 12 V Converter"
+   }
+  }
+ ],
+ "compliance": [
+  {
+   "standard": "IEC 60529 (IP67)",
+   "scope": "enclosure",
+   "status": "claimed",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Storage and Compliance"
+   }
+  }
+ ],
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "golf-cart"
+  ],
+  "fitment": [
+   {
+    "vehicle": "Club Car Precedent",
+    "note": "May need an OBC bypass"
+   },
+   {
+    "vehicle": "EZGO RXV"
+   },
+   {
+    "vehicle": "EZGO TXT"
+   },
+   {
+    "vehicle": "Yamaha 2007–2010"
+   },
+   {
+    "vehicle": "Yamaha 2011+"
+   },
+   {
+    "vehicle": "Other compatible 48V carts"
+   }
+  ]
+ },
+ "packageContents": [
+  {
+   "item": "Battery"
+  },
+  {
+   "item": "48V 15A waterproof lithium charger"
+  },
+  {
+   "item": "Bluetooth battery gauge"
+  },
+  {
+   "item": "48V-to-12V 25A converter"
+  },
+  {
+   "item": "Cart-specific mounting brackets"
+  }
+ ],
+ "documents": [
+  "bb51105a-kit-ds-v02",
+  "bb51105a-kit-manual-v02",
+  "bb51105a-kit-pp-2026-11-30"
+ ],
+ "guidance": [
+  {
+   "kind": "danger",
+   "topic": "short circuit",
+   "text": "Never bridge the terminals with tools or jewelry.",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Storage and Compliance"
+   }
+  },
+  {
+   "kind": "instruction",
+   "topic": "charging",
+   "text": "Charge after each day's use, or at least weekly; avoid falling below 20% SOC.",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 5,
+    "section": "04 Charging and 12 V Converter"
+   }
+  },
+  {
+   "kind": "checklist",
+   "topic": "commissioning",
+   "text": "Polarity and voltage confirmed; main fuse sized; terminals tight with covers on; first charge done with no app faults; registered within 90 days.",
+   "source": {
+    "doc": "bb51105a-kit-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Storage and Compliance"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 2299,
+  "availability": "in-stock",
+  "reviews": 70,
+  "observedAt": "2026-11-30"
+ },
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from the V02 PDF, Nov 30 2026",
+  "openConflicts": [
+   "I20"
+  ],
+  "notes": "No numeric BMS thresholds, balancing method or terminal torque printed; ask Epoch engineering before approval."
+ }
+}

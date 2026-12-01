@@ -1,0 +1,58 @@
+{
+ "groups": {
+  "3yr": {
+   "label": "3-year free group",
+   "who": "Essential, Pro, GC2, server rack, Ryobi kits, unnamed models",
+   "free": 3,
+   "total": 11
+  },
+  "5yr": {
+   "label": "5-year free group",
+   "who": "Elite V2 / V2-T, Big Box golf batteries and kits",
+   "free": 5,
+   "total": 11
+  },
+  "eco": {
+   "label": "Eco Series",
+   "who": "Eco Series",
+   "free": 3,
+   "total": 6
+  },
+  "recert": {
+   "label": "Recertified",
+   "who": "Recertified batteries (any series)",
+   "free": 2,
+   "total": 2
+  },
+  "charger": {
+   "label": "Chargers",
+   "who": "Epoch chargers incl. kit, marine and DC-DC",
+   "free": 2,
+   "total": 2
+  },
+  "acc": {
+   "label": "Accessories",
+   "who": "Gauges, monitors, comm modules, cables, brackets, trays, reducers, plugs",
+   "free": 1,
+   "total": 1
+  }
+ },
+ "exclusions": [
+  "Wiring/installation not per manual (undersized cable, poor crimps, wrong fusing)",
+  "Series/parallel beyond manual limits, or mixed models/ages/SOC",
+  "Charger set outside manual voltage, current or temperature limits",
+  "Discharge above rated continuous/peak, or cranking with a non-cranking model",
+  "Stored > 3 months without recharging, or over-discharged",
+  "Water/dust beyond the IP rating; accidents, fire, flood, surges",
+  "Opened or modified; serial/date code removed",
+  "Bought from a non-authorized seller"
+ ],
+ "claimSteps": [
+  "Submit the claim form before the warranty ends: model, serial, proof of purchase, description, photos and app screenshots.",
+  "Receive a claim number and next step (try a fix in place, replacement, or technician review).",
+  "Keep the battery disconnected. Do not ship unless Epoch asks; unrequested shipments may be refused.",
+  "If asked to return it, follow the hazmat packing instructions exactly. Inspection is typically 3–10 business days after arrival.",
+  "Decision. If not covered, Epoch explains why and quotes before any paid work.",
+  "Resolution: repair, replacement or 40%-off offer, with tracking."
+ ]
+}

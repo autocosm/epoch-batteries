@@ -1,0 +1,66 @@
+[
+ {
+  "id": "I1",
+  "severity": "High",
+  "title": "Victron / solar charge voltage disagrees",
+  "skus": [
+   "C12460A"
+  ],
+  "fields": [
+   "/charge/profile/bulkAbsorbVoltage"
+  ],
+  "claims": [
+   {
+    "text": "12V Victron, alternator or solar: max 13.8–13.9 V, float 13.4–13.5 V.",
+    "source": {
+     "doc": "epoch-faq"
+    }
+   },
+   {
+    "text": "Bulk/absorb 14.2 V, float 13.5 V, re-bulk 13.3 V.",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I18",
+  "severity": "Medium",
+  "title": "C24230A minimum voltage is below its own over-discharge trip",
+  "skus": [
+   "C24230A"
+  ],
+  "fields": [
+   "/electrical/minimumVoltage",
+   "/bms/protections/1/trigger"
+  ],
+  "claims": [
+   {
+    "text": "Minimum voltage 20.0 V (2.5 V per cell).",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Ratings"
+    }
+   },
+   {
+    "text": "Over-discharge trips at 2.70 V/cell (21.6 V).",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "c24230a-ds-v02"
+   ]
+  }
+ }
+]

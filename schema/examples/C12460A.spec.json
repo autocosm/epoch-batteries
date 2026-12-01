@@ -1,0 +1,574 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "C12460A",
+ "identity": {
+  "name": "12V 460Ah V2 Elite",
+  "series": "Elite",
+  "family": "V2",
+  "lifecycle": "active",
+  "aliases": [
+   "B12460A"
+  ],
+  "productPage": "https://www.epochbatteries.com/products/12v-460ah-v2-elite-lifepo4-battery"
+ },
+ "chemistry": {
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 12.8,
+   "unit": "V",
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  },
+  "capacity": {
+   "value": 460,
+   "unit": "Ah",
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  },
+  "energy": {
+   "value": 5.89,
+   "unit": "kWh",
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 230,
+   "unit": "A",
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 500,
+    "unit": "A",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    },
+    "conditions": {
+     "durationS": 30
+    }
+   },
+   {
+    "value": 1300,
+    "unit": "A",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    },
+    "conditions": {
+     "durationS": 1
+    },
+    "status": "conflict",
+    "note": "Above the 1,200 A short-circuit threshold. See I4."
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 230,
+   "unit": "A",
+   "source": {
+    "doc": "c12460a-ds-v02"
+   },
+   "conditions": {
+    "per": "battery"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 230,
+   "unit": "A",
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  },
+  "profile": {
+   "bulkAbsorbVoltage": {
+    "mode": "value",
+    "value": 14.2,
+    "unit": "V",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    },
+    "status": "conflict"
+   },
+   "absorption": {
+    "rule": "15 min per battery in bank",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   "float": {
+    "mode": "value",
+    "value": 13.5,
+    "unit": "V",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "value": 13.3,
+    "unit": "V",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   "temperatureCompensation": {
+    "mode": "value",
+    "value": 0,
+    "unit": "mV/°C",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "value": 14.6,
+    "unit": "V",
+    "text": "BMS cutoff",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   }
+  },
+  "prohibitedModes": [
+   "equalize",
+   "temperature compensation"
+  ]
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "cell-overvoltage",
+    "trigger": {
+     "value": 3.65,
+     "unit": "V",
+     "source": {
+      "doc": "c12460a-ds-v02"
+     },
+     "conditions": {
+      "per": "cell"
+     }
+    },
+    "release": {
+     "value": 13.8,
+     "unit": "V",
+     "source": {
+      "doc": "c12460a-ds-v02"
+     },
+     "conditions": {
+      "per": "battery"
+     }
+    },
+    "source": {
+     "doc": "c12460a-ds-v02"
+    },
+    "status": "conflict"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "trigger": {
+     "value": 2.7,
+     "unit": "V",
+     "source": {
+      "doc": "c12460a-ds-v02"
+     },
+     "conditions": {
+      "per": "cell"
+     }
+    },
+    "release": {
+     "value": 12.0,
+     "unit": "V",
+     "source": {
+      "doc": "c12460a-ds-v02"
+     },
+     "conditions": {
+      "per": "battery"
+     }
+    },
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   {
+    "kind": "charge-overcurrent",
+    "trigger": {
+     "value": 400,
+     "unit": "A",
+     "source": {
+      "doc": "c12460a-ds-v02"
+     }
+    },
+    "delay": {
+     "value": 5,
+     "unit": "s",
+     "source": {
+      "doc": "c12460a-ds-v02"
+     }
+    },
+    "release": {
+     "value": 350,
+     "unit": "A",
+     "source": {
+      "doc": "c12460a-ds-v02"
+     }
+    },
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "trigger": {
+     "value": 550,
+     "unit": "A",
+     "source": {
+      "doc": "c12460a-ds-v02"
+     }
+    },
+    "delay": {
+     "value": 5,
+     "unit": "s",
+     "source": {
+      "doc": "c12460a-ds-v02"
+     }
+    },
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   {
+    "kind": "short-circuit",
+    "trigger": {
+     "value": 1200,
+     "unit": "A",
+     "source": {
+      "doc": "c12460a-ds-v02"
+     }
+    },
+    "source": {
+     "doc": "c12460a-ds-v02"
+    },
+    "status": "conflict"
+   },
+   {
+    "kind": "charge-low-temp",
+    "trigger": {
+     "value": 0,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-ds-v02"
+     }
+    },
+    "release": {
+     "value": 5,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-ds-v02"
+     }
+    },
+    "releaseMethod": "auto",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   {
+    "kind": "charge-high-temp",
+    "trigger": {
+     "value": 55,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-ds-v02"
+     }
+    },
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   }
+  ],
+  "fuse": {
+   "integrated": true,
+   "rating": {
+    "value": 400,
+    "unit": "A",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   "type": "Internal, UL 60691",
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  }
+ },
+ "thermal": {
+  "charge": {
+   "min": 0,
+   "max": 55,
+   "unit": "°C",
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 55,
+   "unit": "°C",
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  },
+  "heating": {
+   "present": true,
+   "lowestAmbientForCharging": {
+    "value": -30,
+    "unit": "°C",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   "chargeBlockedBelow": {
+    "value": 0,
+    "unit": "°C",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   "chargeResumesAt": {
+    "value": 5,
+    "unit": "°C",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  }
+ },
+ "configuration": {
+  "series": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 16,
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  },
+  "seriesParallel": {
+   "allowed": "with-epoch-approval",
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "via": "gauge",
+   "apps": [
+    "Epoch Li-Ion",
+    "Epoch Cloud"
+   ],
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  },
+  "ports": [
+   {
+    "bus": "CAN",
+    "connector": "RJ45 (grey) to GX",
+    "bitrate": "500 kbit/s",
+    "role": "to Victron GX BMS-CAN",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   {
+    "bus": "CAN",
+    "connector": "Blue/black harness ports",
+    "role": "battery-to-battery chain",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   }
+  ],
+  "integrations": [
+   {
+    "platform": "Victron GX (Cerbo GX, Cerbo GX Mk2, Ekrano GX)",
+    "dvcc": true,
+    "dipSwitches": [
+     {
+      "role": "Standalone",
+      "on": [
+       1,
+       2,
+       4
+      ]
+     },
+     {
+      "role": "Parallel master",
+      "on": [
+       1
+      ]
+     },
+     {
+      "role": "Series master",
+      "on": [
+       1,
+       3
+      ]
+     }
+    ],
+    "steps": [
+     "Harness plug (with waterproof bung) into the master's blue port; chain each black port to the next battery's blue port.",
+     "Grey RJ45 into GX BMS-CAN (Cerbo GX Mk2: VE.Can 1 or 2 at 500 kbit/s).",
+     "GX: DVCC ON; controlling BMS and battery monitor = Epoch.",
+     "Confirm all modules online and installed Ah matches the bank.",
+     "Program every charge source to the datasheet values anyway, so charging stays correct if CAN drops."
+    ],
+    "precharge": {
+     "resistor": "6 Ω, 50 W wire-wound",
+     "hold": {
+      "min": 5,
+      "max": 15,
+      "unit": "s",
+      "source": {
+       "doc": "c12460a-ds-v02"
+      }
+     },
+     "expectedInrush": "800–2,500 A",
+     "validatedWith": [
+      "MultiPlus-II 12/3000",
+      "MultiPlus-II 12/5000",
+      "Quattro 12/5000"
+     ],
+     "source": {
+      "doc": "article-inverter-shutdown-2026-06-22"
+     }
+    },
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "dimensions": {
+   "length": {
+    "value": 20.86,
+    "unit": "in",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   "width": {
+    "value": 8.65,
+    "unit": "in",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   "height": {
+    "value": 12.06,
+    "unit": "in",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   "heightIncludesTerminals": true
+  },
+  "weight": {
+   "value": 97,
+   "unit": "lb",
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  },
+  "caseGroup": "8D-class",
+  "ipRating": "IP67"
+ },
+ "life": {
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "endOfLifeCapacityPct": 70,
+    "conditions": {
+     "temperatureC": 25,
+     "cRate": "0.5C charge / 1C discharge"
+    },
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   }
+  ],
+  "storage": {
+   "source": {
+    "doc": "c12460a-ds-v02"
+   }
+  }
+ },
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "marine-house",
+   "rv-van",
+   "solar-home"
+  ]
+ },
+ "documents": [
+  "c12460a-ds-v02",
+  "c12460a-manual-v02",
+  "c12460a-pp-2026-11-30"
+ ],
+ "listing": {
+  "priceUsd": 2399,
+  "availability": "in-stock",
+  "reviews": 135,
+  "observedAt": "2026-11-30"
+ },
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public documents, Nov 30 2026",
+  "openConflicts": [
+   "I1",
+   "I3",
+   "I4",
+   "I5",
+   "I6",
+   "I8"
+  ],
+  "notes": "Page numbers not yet recorded; storage window omitted pending I5."
+ }
+}

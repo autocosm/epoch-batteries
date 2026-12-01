@@ -1,0 +1,262 @@
+[
+ {
+  "id": "c12460a-ds-v02",
+  "kind": "datasheet",
+  "title": "C12460A Technical Data Sheet",
+  "skus": [
+   "C12460A"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C12460A_Technical_Data_Sheet_V02.pdf?v=1791014442",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c12460a-manual-v02",
+  "kind": "user-manual",
+  "title": "C12460A User Manual (Letter)",
+  "skus": [
+   "C12460A"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C12460A_User_Manual_Letter_V02.pdf?v=1791014442",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c12460a-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 460Ah V2 Elite product page",
+  "skus": [
+   "C12460A"
+  ],
+  "url": "https://www.epochbatteries.com/products/12v-460ah-v2-elite-lifepo4-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "warranty-2026-10-17",
+  "kind": "warranty",
+  "title": "11-Year Warranty (effective 2026-10-17)",
+  "url": "https://www.epochbatteries.com/pages/11-year-warranty",
+  "issued": "2026-10-17",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "article-inverter-shutdown-2026-06-22",
+  "kind": "article",
+  "title": "Why your lithium battery shuts down when connected to an inverter",
+  "url": "https://www.epochbatteries.com/pages/why-your-lithium-battery-shuts-down-when-connected-to-an-inverter",
+  "issued": "2026-06-22",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "epoch-faq",
+  "kind": "faq",
+  "title": "Epoch FAQ",
+  "url": "https://www.epochbatteries.com/faqs",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c24230a-ds-v02",
+  "kind": "datasheet",
+  "title": "V2 Elite LiFePO4 Battery 24V 230Ah — Technical Data Sheet",
+  "skus": [
+   "C24230A"
+  ],
+  "revision": "V02",
+  "issued": "2026-10-03",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C24230A_Technical_Data_Sheet_V02.pdf?v=1791016658",
+  "retrieved": "2026-11-30",
+  "pages": 9,
+  "status": "current",
+  "supersedes": [
+   "c24230a-user-guide-v01"
+  ],
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2024-12-06",
+    "note": "User Guide C24230A, doc no. C24230AC05-000026"
+   },
+   {
+    "revision": "V02",
+    "date": "2026-10-03",
+    "note": "New document set; where current ratings conflicted, the user-guide values matching BMS limits are printed"
+   }
+  ],
+  "sections": [
+   {
+    "title": "Cover and About this data sheet",
+    "page": 1
+   },
+   {
+    "number": "01",
+    "title": "Overview",
+    "page": 1
+   },
+   {
+    "number": "02",
+    "title": "Electrical Ratings",
+    "page": 3
+   },
+   {
+    "number": "03",
+    "title": "Mechanical",
+    "page": 4
+   },
+   {
+    "number": "04",
+    "title": "Charging and Heating",
+    "page": 5
+   },
+   {
+    "number": "05",
+    "title": "Protection and Runtime",
+    "page": 6
+   },
+   {
+    "number": "06",
+    "title": "Communication and DIP Switches",
+    "page": 7
+   },
+   {
+    "number": "07",
+    "title": "System Configurations",
+    "page": 8
+   },
+   {
+    "number": "08",
+    "title": "Safety, Compliance and Revision",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "bb51105a-kit-ds-v02",
+  "kind": "datasheet",
+  "title": "Big Box Series 48V 105Ah Golf Cart Lithium Battery Kit — Technical Data Sheet",
+  "skus": [
+   "BB51105A-Kit"
+  ],
+  "revision": "V02",
+  "issued": "2026-09-28",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB51105A-Kit_Technical_Data_Sheet_V02.pdf?v=1790759296",
+  "retrieved": "2026-11-30",
+  "pages": 9,
+  "status": "current",
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-09-28",
+    "note": "Initial release"
+   },
+   {
+    "revision": "V02",
+    "date": "2026-09-28",
+    "note": "Product render; 12 V converter figures, rating and wire colors added"
+   }
+  ],
+  "related": [
+   "User Manual (Letter and 5x7)",
+   "Product Spec Sheet",
+   "Safety Data Sheet",
+   "11-year warranty terms"
+  ],
+  "sections": [
+   {
+    "title": "Cover",
+    "page": 1
+   },
+   {
+    "number": "01",
+    "title": "Product",
+    "page": 2
+   },
+   {
+    "number": "02",
+    "title": "Electrical",
+    "page": 3
+   },
+   {
+    "number": "03",
+    "title": "Mechanical and Installation",
+    "page": 4
+   },
+   {
+    "number": "04",
+    "title": "Charging and 12 V Converter",
+    "page": 5
+   },
+   {
+    "number": "05",
+    "title": "BMS Protection and Performance",
+    "page": 6
+   },
+   {
+    "number": "06",
+    "title": "System Configuration",
+    "page": 7
+   },
+   {
+    "number": "07",
+    "title": "Warnings and Alarm Codes",
+    "page": 8
+   },
+   {
+    "number": "08",
+    "title": "Safety, Storage and Compliance",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "c24230a-manual-v02",
+  "kind": "user-manual",
+  "title": "C24230A User Manual (Letter)",
+  "skus": [
+   "C24230A"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C24230A_User_Manual_Letter_V02.pdf?v=1791016658",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c24230a-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "24V 230Ah V2 Elite product page",
+  "skus": [
+   "C24230A"
+  ],
+  "url": "https://www.epochbatteries.com/products/24v-230ah-v2-elite-lifepo4-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb51105a-kit-manual-v02",
+  "kind": "user-manual",
+  "title": "BB51105A-Kit User Manual (Letter)",
+  "skus": [
+   "BB51105A-Kit"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB51105A-Kit_User_Manual_Letter_V02.pdf?v=1790759296",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb51105a-kit-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 105Ah golf kit product page",
+  "skus": [
+   "BB51105A-Kit"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-105ah-lithium-golf-cart-kit",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ }
+]

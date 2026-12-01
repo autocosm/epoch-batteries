@@ -1,0 +1,398 @@
+[
+ {
+  "id": "I1",
+  "sev": "High",
+  "title": "Victron / solar charge voltage disagrees",
+  "impact": "A rep reading the FAQ tells a C12460A owner to set 13.8 V; the datasheet says 14.2 V. Either the bank never reaches full and SOC drifts, or GX nuisance codes trigger callbacks.",
+  "a": {
+   "src": "faq",
+   "txt": "12V Victron, alternator or solar: max 13.8–13.9 V, float 13.4–13.5 V, to avoid nuisance codes on the Cerbo GX."
+  },
+  "b": {
+   "src": "dsC12460A",
+   "txt": "Bulk/absorb 14.2 V, float 13.5 V, re-bulk 13.3 V. Program every charge source, Victron included, to these values."
+  },
+  "tags": [
+   "C12460A",
+   "victron",
+   "charging",
+   "float",
+   "bulk"
+  ]
+ },
+ {
+  "id": "I2",
+  "sev": "High",
+  "title": "Series rules for large and 48V models",
+  "impact": "FAQ text implies large 12V Elite units are parallel-only; the datasheet allows up to 4S. Reps may block a valid 48V build or approve an invalid one.",
+  "a": {
+   "src": "faq",
+   "txt": "Large high-capacity and 48V models are parallel only."
+  },
+  "b": {
+   "src": "dsC12460A",
+   "txt": "Series up to 4 (51.2 V). Parallel up to 16. Series-parallel arrays: contact Epoch."
+  },
+  "tags": [
+   "series",
+   "parallel",
+   "C12460A",
+   "48v",
+   "bank"
+  ]
+ },
+ {
+  "id": "I3",
+  "sev": "Medium",
+  "title": "460Ah overcharge numbers look contradictory",
+  "impact": "Two different thresholds (14.0 V vs 14.6 V) for 'charge cutoff' confuse anyone diagnosing a charge that stops early.",
+  "a": {
+   "src": "faq",
+   "txt": "Charge MOSFETs disconnect if > 14.0 V and current < 3.6 A for > 10 s."
+  },
+  "b": {
+   "src": "dsC12460A",
+   "txt": "Overcharge protection 14.6 V (3.65 V/cell), release 13.8 V."
+  },
+  "tags": [
+   "460",
+   "overcharge",
+   "C12460A",
+   "charging"
+  ]
+ },
+ {
+  "id": "I4",
+  "sev": "Medium",
+  "title": "Peak rating above short-circuit threshold",
+  "impact": "1,300 A peak for 1 s is listed, but short-circuit protection is 1,200 A. Customers sizing inverters will ask which is right.",
+  "a": {
+   "src": "dsC12460A",
+   "txt": "Peak discharge 500 A / 30 s; 1,300 A / 1 s."
+  },
+  "b": {
+   "src": "dsC12460A",
+   "txt": "Short-circuit protection 1,200 A."
+  },
+  "tags": [
+   "C12460A",
+   "peak",
+   "short circuit",
+   "inverter"
+  ]
+ },
+ {
+  "id": "I5",
+  "sev": "High",
+  "title": "Storage guidance conflicts with warranty",
+  "impact": "Following the datasheet's 1-year storage window voids the warranty after 3 months without a recharge.",
+  "a": {
+   "src": "dsC12460A",
+   "txt": "Storage up to 1 year at 0–35 °C (no recharge interval stated)."
+  },
+  "b": {
+   "src": "war",
+   "txt": "Excluded: stored more than 3 months without recharging."
+  },
+  "tags": [
+   "storage",
+   "winter",
+   "warranty"
+  ]
+ },
+ {
+  "id": "I6",
+  "sev": "Medium",
+  "title": "Which app? Three apps, mixed messages",
+  "impact": "Most common first-call friction. Datasheet and resources page name different apps for V2 Elite; a 50Ah Essential uses the Pro app.",
+  "a": {
+   "src": "dsC12460A",
+   "txt": "C12460A: Bluetooth via gauge, Epoch Li-Ion app."
+  },
+  "b": {
+   "src": "res",
+   "txt": "Epoch Cloud app: V2 Elite with Victron comms. Epoch Pro app: Pro DP batteries (and 1250A-ES)."
+  },
+  "tags": [
+   "app",
+   "bluetooth",
+   "cloud",
+   "pro",
+   "li-ion"
+  ]
+ },
+ {
+  "id": "I7",
+  "sev": "Medium",
+  "title": "'11-year warranty' headline vs tiered reality",
+  "impact": "Customers expect 11 years of free replacement; Essential is 3 years free, then 40% off MSRP.",
+  "a": {
+   "src": "ds12105",
+   "txt": "Warranty: 11-year limited."
+  },
+  "b": {
+   "src": "war",
+   "txt": "Essential/Pro: years 1–3 free, years 4–11 40% off MSRP."
+  },
+  "tags": [
+   "warranty",
+   "11 year",
+   "essential"
+  ]
+ },
+ {
+  "id": "I8",
+  "sev": "Low",
+  "title": "Cycle-life numbers use different end points",
+  "impact": "3,500 (to 70%), 4,000 (to 80%), '3,500–7,000+' (FAQ). Hard to compare models honestly.",
+  "a": {
+   "src": "dsC12460A",
+   "txt": "3,500+ cycles to 70% capacity."
+  },
+  "b": {
+   "src": "ds12105",
+   "txt": "4,000 cycles to ≥ 80% capacity."
+  },
+  "tags": [
+   "cycles",
+   "life"
+  ]
+ },
+ {
+  "id": "I9",
+  "sev": "Medium",
+  "title": "Superseded value still in circulation",
+  "impact": "12105A-H recommended discharge changed from 80 A to 52.5 A in V02; older PDFs and dealer copies still say 80 A.",
+  "a": {
+   "src": "ds12105",
+   "txt": "Rev V02 note: recommended discharge changed from 80 A to 52.5 A."
+  },
+  "b": {
+   "src": "res",
+   "txt": "No changelog or 'supersedes' marker on the resources page."
+  },
+  "tags": [
+   "12105A-H",
+   "discharge",
+   "revision"
+  ]
+ },
+ {
+  "id": "I10",
+  "sev": "High",
+  "title": "No Victron / inverter setup guides or wiring diagrams",
+  "impact": "~9 models are sold as Victron-compatible, but setup steps live only inside individual datasheets and two blog posts.",
+  "a": {
+   "src": "res",
+   "txt": "Sections: manuals, datasheets, a single shared SDS. No wiring, firmware or inverter guides."
+  },
+  "b": {
+   "src": "inv",
+   "txt": "Best pre-charge guidance (resistor, wattage, hold time per model) is in a blog article citing internal TSBs."
+  },
+  "tags": [
+   "victron",
+   "wiring",
+   "inverter",
+   "docs"
+  ]
+ },
+ {
+  "id": "I11",
+  "sev": "Low",
+  "title": "Inconsistent names and file revisions",
+  "impact": "V01/V02/V03/Rev8/'-3-1'; C12460A vs B12460A; a 48V MINI kit at a '36v' URL; one golf datasheet is a PNG.",
+  "a": {
+   "src": "res",
+   "txt": "Mixed revision schemes across 33 products; B24100A-C has no datasheet."
+  },
+  "b": {
+   "src": "llms",
+   "txt": "Mounting hardware listed for 'B12460A' (elsewhere C12460A)."
+  },
+  "tags": [
+   "naming",
+   "sku",
+   "docs"
+  ]
+ },
+ {
+  "id": "I12",
+  "sev": "Low",
+  "title": "Generic safety data sheet for every product",
+  "impact": "Dealers and freight forwarders asking for model-specific UN38.3 documentation get a generic file.",
+  "a": {
+   "src": "res",
+   "txt": "Every battery links the same Epoch_Safety_Data_Sheet_LiFePO4.pdf."
+  },
+  "b": {
+   "src": "res",
+   "txt": "Page intro promises UN38.3 and MSDS documents."
+  },
+  "tags": [
+   "sds",
+   "un38.3",
+   "shipping"
+  ]
+ },
+ {
+  "id": "I13",
+  "sev": "Medium",
+  "title": "DP12120H max charge voltage printed as 15.4 V",
+  "impact": "An owner following the spec table could program 15.4 V, far above the 14.6 V bulk ceiling on the same page. Likely a typo, but it sits on a cranking battery many owners still use.",
+  "a": {
+   "src": "pg-DP12120H",
+   "txt": "Bulk/absorption 14.2–14.6 V."
+  },
+  "b": {
+   "src": "pg-DP12120H",
+   "txt": "Max charge voltage 15.4 V."
+  },
+  "tags": [
+   "DP12120H",
+   "charge voltage",
+   "pro",
+   "cranking"
+  ]
+ },
+ {
+  "id": "I14",
+  "sev": "Low",
+  "title": "GC2 kits disagree on voltage, charger and charge time",
+  "impact": "Golf customers comparing kits see 48 V vs 51.2 V nominal, a 15 A vs 22 A charger, and two different charge times on the same page.",
+  "a": {
+   "src": "pg-48V-60Ah-GC2-Kit",
+   "txt": "Nominal 51.2 V; 48V 15A charger in features, 22A in other page text; 4 h vs 3 h charge time."
+  },
+  "b": {
+   "src": "pg-48V-90Ah-GC2-Kit",
+   "txt": "Nominal 48 V; 0–100% listed as both 6 h and 4 h."
+  },
+  "tags": [
+   "gc2",
+   "golf",
+   "charger",
+   "charge time"
+  ]
+ },
+ {
+  "id": "I15",
+  "sev": "Medium",
+  "title": "Eco warranty link says 11 years, body says 6",
+  "impact": "Eco buyers who click 'Warranty Terms' land on an 11-year slug and may expect 11 years of coverage.",
+  "a": {
+   "src": "pg-12100-ECO",
+   "txt": "6-year limited warranty: free replacement years 1–3, 40% off years 4–6."
+  },
+  "b": {
+   "src": "pg-12100-ECO",
+   "txt": "'Warranty Terms' link points to an 11-year warranty page."
+  },
+  "tags": [
+   "eco",
+   "warranty",
+   "6 year",
+   "11 year"
+  ]
+ },
+ {
+  "id": "I16",
+  "sev": "Medium",
+  "title": "Golf battery: submersible or not?",
+  "impact": "The battery-only page says submersible to 1 m; the matching kit page says do not submerge. A flooded-cart claim would hinge on which one is right.",
+  "a": {
+   "src": "pg-BB51105A",
+   "txt": "Submersible to 1 m (IP67)."
+  },
+  "b": {
+   "src": "pg-BB51105A-Kit",
+   "txt": "Do not submerge."
+  },
+  "tags": [
+   "golf",
+   "ip67",
+   "water",
+   "submerge"
+  ]
+ },
+ {
+  "id": "I17",
+  "sev": "Low",
+  "title": "C24230A footnote uses the wrong cell count",
+  "impact": "A tech converting cell thresholds to pack voltage with the footnote gets half the real value (14.6 V instead of 29.2 V).",
+  "a": {
+   "src": "dsC24230A",
+   "txt": "Footnote: pack voltages are 4 × the cell value."
+  },
+  "b": {
+   "src": "dsC24230A",
+   "txt": "Cell configuration 8S1P; 3.65 V/cell = 29.2 V pack."
+  },
+  "tags": [
+   "C24230A",
+   "24v",
+   "cell",
+   "footnote"
+  ]
+ },
+ {
+  "id": "I18",
+  "sev": "Medium",
+  "title": "C24230A minimum voltage is below its own cutoff",
+  "impact": "Inverter low-voltage cutoffs set to the printed 20.0 V minimum will never trigger before the BMS shuts the bank off at 21.6 V.",
+  "a": {
+   "src": "dsC24230A",
+   "txt": "Minimum voltage 20.0 V (2.5 V per cell)."
+  },
+  "b": {
+   "src": "dsC24230A",
+   "txt": "Over-discharge protection 2.70 V/cell (21.6 V), release 24.0 V."
+  },
+  "tags": [
+   "C24230A",
+   "low voltage",
+   "inverter",
+   "cutoff"
+  ]
+ },
+ {
+  "id": "I19",
+  "sev": "Medium",
+  "title": "C24230A peak rating above its over-current trip, with no duration",
+  "impact": "Customers sizing inverters to the 300 A peak will hit the 280 A / 5 s trip. The datasheet gives no peak duration.",
+  "a": {
+   "src": "dsC24230A",
+   "txt": "Peak discharge 300 A, short duration (no time printed)."
+  },
+  "b": {
+   "src": "dsC24230A",
+   "txt": "Discharge over-current trips at 280 A after 5 s."
+  },
+  "tags": [
+   "C24230A",
+   "peak",
+   "inverter",
+   "overcurrent"
+  ]
+ },
+ {
+  "id": "I20",
+  "sev": "Low",
+  "title": "Golf kit storage advice differs within one datasheet",
+  "impact": "Owners storing carts for winter get two temperature ranges and an SOC range that no other model uses.",
+  "a": {
+   "src": "dsBB51105A-Kit",
+   "txt": "Recommended storage 0–35 °C, up to 12 months."
+  },
+  "b": {
+   "src": "dsBB51105A-Kit",
+   "txt": "Long-term storage 10–35 °C at 60–90% SOC."
+  },
+  "tags": [
+   "golf",
+   "storage",
+   "winter",
+   "soc"
+  ]
+ }
+]

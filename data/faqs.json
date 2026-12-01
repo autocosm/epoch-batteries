@@ -1,0 +1,480 @@
+{
+ "categories": [
+  [
+   "start",
+   "Getting started"
+  ],
+  [
+   "charging",
+   "Charging"
+  ],
+  [
+   "cold",
+   "Cold weather"
+  ],
+  [
+   "banks",
+   "Connecting multiple batteries"
+  ],
+  [
+   "apps",
+   "Apps & monitoring"
+  ],
+  [
+   "marine",
+   "Marine & trolling"
+  ],
+  [
+   "rv",
+   "RV, van & solar"
+  ],
+  [
+   "golf",
+   "Golf carts"
+  ],
+  [
+   "warranty",
+   "Warranty & claims"
+  ],
+  [
+   "care",
+   "Storage & care"
+  ]
+ ],
+ "faqs": [
+  {
+   "id": "charger-included",
+   "cat": "start",
+   "q": "Does my battery come with a charger?",
+   "a": "No. Batteries and chargers are sold separately. Use a charger with a LiFePO4 (lithium iron phosphate) profile at your battery's voltage. Golf cart conversion kits are the exception: they include a matching charger.",
+   "src": "faq",
+   "tags": [
+    "charger",
+    "included",
+    "kit"
+   ]
+  },
+  {
+   "id": "first-charge",
+   "cat": "start",
+   "q": "How should I charge a brand-new battery the first time?",
+   "a": "Batteries ship at about 30% charge. For the first charge, use a low current of about 0.05C (5 A per 100 Ah) in a warm place. A few cell over-voltage alerts in the first cycles are normal while the cells balance.",
+   "src": "faq",
+   "also": "dsC12460A",
+   "tags": [
+    "new",
+    "first",
+    "initial",
+    "charge"
+   ]
+  },
+  {
+   "id": "side-mount",
+   "cat": "start",
+   "q": "Can I mount it on its side?",
+   "a": "Generally yes, because LiFePO4 has no liquid electrolyte. Some models (for example the 12V 105Ah Essential and the V2 Elite) should be installed upright unless their manual says otherwise. Check your model's manual.",
+   "src": "faq",
+   "also": "ds12105",
+   "tags": [
+    "mount",
+    "side",
+    "orientation",
+    "install"
+   ]
+  },
+  {
+   "id": "vent",
+   "cat": "start",
+   "q": "Does it need ventilation?",
+   "a": "No vented battery box is required, since LiFePO4 doesn't gas during normal charging. Still leave the airflow and clearances in your manual, and don't seal it in a compartment that traps heat.",
+   "src": "faq",
+   "tags": [
+    "ventilation",
+    "box",
+    "install"
+   ]
+  },
+  {
+   "id": "waterproof",
+   "cat": "start",
+   "q": "Is it waterproof?",
+   "a": "Each model has an IP rating from IP21 (dry indoor only) to IP67 (dust-tight, survives temporary immersion to 1 m for 30 minutes). No Epoch battery is meant to run submerged, and IP67 doesn't cover pressure washing. Your product page shows the rating.",
+   "src": "faq",
+   "also": "dsC12460A",
+   "tags": [
+    "waterproof",
+    "ip67",
+    "ip54",
+    "water"
+   ]
+  },
+  {
+   "id": "charge-voltage-12",
+   "cat": "charging",
+   "q": "What charger settings should I use for a 12V battery?",
+   "a": "Use your model's datasheet values; see the Charging section on your battery's page. As a rule for 12V Epoch batteries: never exceed 14.6 V, turn equalization off, turn temperature compensation off, and never use a lead-acid, AGM or gel profile. Program every charge source (inverter/charger, solar, DC-DC, shore charger) to the same values.",
+   "src": "dsC12460A",
+   "also": "ds12105",
+   "tags": [
+    "charge",
+    "voltage",
+    "settings",
+    "bulk",
+    "float",
+    "absorb",
+    "14.6",
+    "profile"
+   ]
+  },
+  {
+   "id": "high-voltage-alert",
+   "cat": "charging",
+   "q": "My app shows 'High Voltage' or 'Fully Charged' while charging. Is something wrong?",
+   "a": "No, that's normal. The battery's management system ends the charge based on several readings, sometimes before 14.6 V, and reports it in the app. If the alert never clears, check that your charger isn't set above 14.6 V.",
+   "src": "faq",
+   "tags": [
+    "alert",
+    "high voltage",
+    "fully charged",
+    "app",
+    "fault"
+   ]
+  },
+  {
+   "id": "slow-near-full",
+   "cat": "charging",
+   "q": "Why does charging slow down near full?",
+   "a": "That's the cells balancing. It's normal and helps the battery last longer.",
+   "src": "faq",
+   "tags": [
+    "slow",
+    "full",
+    "balancing"
+   ]
+  },
+  {
+   "id": "lead-acid-charger",
+   "cat": "charging",
+   "q": "Can I use my old lead-acid charger or converter?",
+   "a": "Only if it can be set to a lithium (LiFePO4) profile with the voltages in your battery's datasheet. Most older lead-acid chargers and RV converters can't, and an equalize or desulfation mode can damage a lithium battery.",
+   "src": "faq",
+   "tags": [
+    "lead acid",
+    "charger",
+    "converter",
+    "rv"
+   ]
+  },
+  {
+   "id": "alternator",
+   "cat": "charging",
+   "q": "Can my alternator charge it?",
+   "a": "Use a DC-DC charger between the engine's electrical system and the lithium battery. It limits current to protect the alternator and applies the correct lithium charge profile.",
+   "src": "faq",
+   "tags": [
+    "alternator",
+    "dc-dc",
+    "engine",
+    "truck",
+    "boat"
+   ]
+  },
+  {
+   "id": "leave-on-charger",
+   "cat": "charging",
+   "q": "Can I leave it on the charger?",
+   "a": "Yes, if the charger's float is disabled or set to your datasheet's float value (for example 13.5 V on the 12V 460Ah V2 Elite). Avoid chargers that keep re-starting a full charge cycle.",
+   "src": "dsC12460A",
+   "also": "ds12105",
+   "tags": [
+    "float",
+    "leave",
+    "charger",
+    "maintainer"
+   ]
+  },
+  {
+   "id": "cold-charge",
+   "cat": "cold",
+   "q": "Why won't my battery charge in the cold?",
+   "a": "To protect the cells, every Epoch battery stops charging below 0 °C (32 °F) and starts again at 5 °C (41 °F). Heated models warm themselves, but only while a charger is supplying current. They don't use stored energy to heat. Non-heated models need to be warmed up first. You can still use (discharge) the battery down to about −20 °C (−4 °F).",
+   "src": "ds12105",
+   "also": "dsC12460A",
+   "tags": [
+    "cold",
+    "winter",
+    "freezing",
+    "heat",
+    "heated",
+    "charge"
+   ],
+   "flow": "cold"
+  },
+  {
+   "id": "need-heated",
+   "cat": "cold",
+   "q": "Do I need a heated battery?",
+   "a": "Only if you'll charge it below freezing, for example winter camping with solar. If you only use the battery in the cold, or store it in winter, a non-heated model is fine.",
+   "src": "faq",
+   "tags": [
+    "heated",
+    "need",
+    "winter"
+   ]
+  },
+  {
+   "id": "series-parallel",
+   "cat": "banks",
+   "q": "What's the difference between series and parallel?",
+   "a": "Series (+ to −) adds voltage: two 12V batteries make 24V with the same amp-hours. Parallel (+ to +, − to −) adds capacity: two 100Ah batteries make 200Ah at the same voltage. Each model has its own limits; check 'Connecting more than one' on your battery's page.",
+   "src": "faq",
+   "tags": [
+    "series",
+    "parallel",
+    "wiring",
+    "bank"
+   ]
+  },
+  {
+   "id": "match-before",
+   "cat": "banks",
+   "q": "How do I connect a new bank of batteries?",
+   "a": "Use the same model, age and capacity. Fully charge each battery on its own, let them rest 30 minutes, then check that their voltages match at the terminals: within 0.05 V for 12V batteries, 0.10 V for 24V, 0.20 V for 48V. Then connect power cables, then communication cables, and switch on the master battery last.",
+   "src": "par",
+   "tags": [
+    "parallel",
+    "new",
+    "bank",
+    "connect",
+    "match",
+    "voltage"
+   ],
+   "flow": "parallel"
+  },
+  {
+   "id": "mix-lead",
+   "cat": "banks",
+   "q": "Can I mix lithium with lead-acid, or old with new?",
+   "a": "No. Never mix with lead-acid, and don't mix different Epoch models, capacities or ages in one bank. It strains the batteries and is excluded from the warranty.",
+   "src": "war",
+   "tags": [
+    "mix",
+    "lead acid",
+    "old",
+    "new"
+   ]
+  },
+  {
+   "id": "inverter-shutoff",
+   "cat": "banks",
+   "q": "My battery shuts off the moment I connect my inverter. Why?",
+   "a": "Large inverters (such as Victron MultiPlus-II and Quattro) have capacitors that pull a huge current spike when connected. The battery's protection sees it as a short and switches off. The fix is a pre-charge circuit, a resistor and button that fills the capacitors gently before the main switch closes. It's protection doing its job, not a defect.",
+   "src": "inv",
+   "tags": [
+    "inverter",
+    "shut off",
+    "multiplus",
+    "quattro",
+    "precharge"
+   ],
+   "flow": "inverter"
+  },
+  {
+   "id": "which-app",
+   "cat": "apps",
+   "q": "Which app do I need?",
+   "a": "It depends on your battery series. Epoch Li-Ion works with most Essential and older Bluetooth models. Epoch Pro is for Pro Series dual-purpose batteries and the 12V 50Ah. Epoch Cloud is for V2 and V2-T Elite batteries. Eco Series has no app. Your battery's page names the right one.",
+   "src": "res",
+   "tags": [
+    "app",
+    "bluetooth",
+    "li-ion",
+    "pro",
+    "cloud",
+    "download"
+   ],
+   "flow": "app"
+  },
+  {
+   "id": "one-phone",
+   "cat": "apps",
+   "q": "Why can't my second phone connect?",
+   "a": "A battery pairs with one phone at a time. Close the app on the first phone, then connect from the second.",
+   "src": "faq",
+   "tags": [
+    "phone",
+    "pair",
+    "bluetooth",
+    "connect"
+   ]
+  },
+  {
+   "id": "app-vs-shunt",
+   "cat": "apps",
+   "q": "My app and my battery monitor show different charge levels.",
+   "a": "They drift apart over time. A full charge re-synchronizes them.",
+   "src": "faq",
+   "tags": [
+    "soc",
+    "shunt",
+    "monitor",
+    "percent",
+    "drift"
+   ]
+  },
+  {
+   "id": "crank",
+   "cat": "marine",
+   "q": "Can I start my outboard with an Epoch battery?",
+   "a": "Only with a dual-purpose model rated for cranking: the 12V 172Ah Dual Purpose (outboards up to about 250 hp) or the Pro Series 12V 300Ah 8D. All other models are deep-cycle only, and using them to start an engine isn't covered by the warranty.",
+   "src": "faq",
+   "also": "war",
+   "tags": [
+    "crank",
+    "start",
+    "outboard",
+    "engine",
+    "starting"
+   ]
+  },
+  {
+   "id": "trolling",
+   "cat": "marine",
+   "q": "Which battery for my trolling motor?",
+   "a": "Match your motor's voltage: 12V, 24V or 36V. You can wire two 12V batteries in series for 24V, three for 36V, or use a single 24V or 36V battery. Runtime is roughly capacity divided by current draw, which changes with thrust.",
+   "src": "faq",
+   "tags": [
+    "trolling",
+    "motor",
+    "24v",
+    "36v"
+   ]
+  },
+  {
+   "id": "rv-size",
+   "cat": "rv",
+   "q": "What size battery does my RV need?",
+   "a": "As a starting point: about 100–200Ah for light use, 200–300Ah for moderate use, and 300–460Ah or more for off-grid, solar and inverter-heavy setups. For larger solar systems (about 2,000–3,000 W and up), 24V or 48V is more efficient.",
+   "src": "faq",
+   "tags": [
+    "rv",
+    "size",
+    "van",
+    "camper",
+    "solar",
+    "how much"
+   ]
+  },
+  {
+   "id": "golf-voltage",
+   "cat": "golf",
+   "q": "Which voltage do I need for my golf cart?",
+   "a": "Match your existing pack. Add up the voltages printed on your current batteries; for example, six 8V batteries make 48V.",
+   "src": "faq",
+   "tags": [
+    "golf",
+    "voltage",
+    "36v",
+    "48v",
+    "72v"
+   ]
+  },
+  {
+   "id": "golf-kit",
+   "cat": "golf",
+   "q": "What's in a golf cart conversion kit?",
+   "a": "The battery, a matching charger and installation hardware: brackets for Club Car and EZGO, charging port plugs for Yamaha. Kits are designed for owner installation.",
+   "src": "faq",
+   "tags": [
+    "golf",
+    "kit",
+    "club car",
+    "ezgo",
+    "yamaha",
+    "install"
+   ]
+  },
+  {
+   "id": "golf-12v",
+   "cat": "golf",
+   "q": "How do I power 12V accessories in my golf cart?",
+   "a": "Use a 48V-to-12V voltage reducer. Don't tap into part of the battery pack.",
+   "src": "faq",
+   "tags": [
+    "golf",
+    "12v",
+    "accessories",
+    "reducer",
+    "lights"
+   ]
+  },
+  {
+   "id": "warranty-length",
+   "cat": "warranty",
+   "q": "How long is the warranty?",
+   "a": "Up to 11 years, in two parts. First a free period: 5 years for Elite and Big Box, 3 years for Essential, Pro and most others, 3 years for Eco. After that, one replacement at 40% off list price until year 11 (year 6 for Eco). Recertified batteries and chargers have 2 years; accessories 1 year.",
+   "src": "war",
+   "tags": [
+    "warranty",
+    "11 year",
+    "how long",
+    "coverage"
+   ],
+   "tool": "warranty"
+  },
+  {
+   "id": "register",
+   "cat": "warranty",
+   "q": "Do I need to register my battery?",
+   "a": "It's recommended. Register within 90 days of purchase, or keep your receipt or invoice. Without either, coverage starts from the battery's manufacturing date, which may be earlier than when you bought it.",
+   "src": "war",
+   "tags": [
+    "register",
+    "registration",
+    "receipt"
+   ]
+  },
+  {
+   "id": "claim",
+   "cat": "warranty",
+   "q": "How do I make a warranty claim?",
+   "a": "Fill in the warranty claim form with your model, serial number, proof of purchase, a description, and photos plus app screenshots. You'll get a claim number. Keep the battery disconnected and don't ship it unless Epoch asks; lithium batteries need special hazmat packing.",
+   "src": "war",
+   "tags": [
+    "claim",
+    "rma",
+    "return",
+    "broken"
+   ],
+   "tool": "warranty"
+  },
+  {
+   "id": "storage",
+   "cat": "care",
+   "q": "How do I store my battery for the winter?",
+   "a": "Charge it to at least half, disconnect all loads and chargers, and store it somewhere cool and dry (0–35 °C / 32–95 °F). Check it and top it up at least every 3 months. A battery left more than 3 months without recharging isn't covered by the warranty.",
+   "src": "ds12105",
+   "also": "war",
+   "tags": [
+    "storage",
+    "winter",
+    "store",
+    "off season"
+   ]
+  },
+  {
+   "id": "lifespan",
+   "cat": "care",
+   "q": "How long will it last?",
+   "a": "Each model is rated for thousands of cycles: for example 4,000 cycles to 80% capacity on the 12V 105Ah Essential, and 3,500+ cycles to 70% on the V2 Elite. That's many years of daily use. Your product page shows its rating.",
+   "src": "ds12105",
+   "also": "dsC12460A",
+   "tags": [
+    "life",
+    "cycles",
+    "how long",
+    "last"
+   ]
+  }
+ ]
+}

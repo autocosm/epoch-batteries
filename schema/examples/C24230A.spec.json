@@ -1,0 +1,1097 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "C24230A",
+ "identity": {
+  "name": "24V 230Ah V2 Elite",
+  "series": "Elite",
+  "family": "V2",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/24v-230ah-v2-elite-lifepo4-battery"
+ },
+ "chemistry": {
+  "type": "LiFePO4",
+  "cellConfiguration": "8S1P",
+  "cellVoltageNominal": {
+   "value": 3.2,
+   "unit": "V",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings"
+   }
+  },
+  "source": {
+   "doc": "c24230a-ds-v02",
+   "page": 1,
+   "section": "01 Overview"
+  }
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 25.6,
+   "unit": "V",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings"
+   }
+  },
+  "capacity": {
+   "value": 230,
+   "unit": "Ah",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings"
+   }
+  },
+  "energy": {
+   "value": 5888,
+   "unit": "Wh",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "5,888 Wh (5.89 kWh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 20.0,
+   "max": 29.2,
+   "unit": "V",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 29.2,
+   "unit": "V",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "29.2 V (3.65 V per cell)"
+   }
+  },
+  "minimumVoltage": {
+   "value": 20.0,
+   "unit": "V",
+   "status": "conflict",
+   "note": "Below the 21.6 V over-discharge trip on p.6.",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "20.0 V (2.5 V per cell)"
+   }
+  },
+  "continuousPower": {
+   "value": 2816,
+   "unit": "W",
+   "note": "DC, before inverter losses",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "qualifier": "max",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 1,
+    "section": "01 Overview",
+    "printed": "≤3% per month"
+   }
+  },
+  "selfConsumption": [
+   {
+    "value": 0.02,
+    "unit": "A",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime"
+    },
+    "conditions": {
+     "text": "powered on"
+    }
+   },
+   {
+    "value": 0.0002,
+    "unit": "A",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "200 µA"
+    },
+    "conditions": {
+     "text": "powered off"
+    }
+   }
+  ]
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 110,
+   "unit": "A",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "110 A (0.48C)"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "text": "short duration (no time printed)"
+    },
+    "status": "conflict",
+    "note": "Above the 280 A / 5 s discharge over-current trip.",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Ratings",
+     "printed": "300 A short duration"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 2,
+    "section": "01 Overview"
+   }
+  }
+ },
+ "charge": {
+  "chargerType": "LiFePO4-compatible CC/CV",
+  "maxCurrent": {
+   "value": 110,
+   "unit": "A",
+   "conditions": {
+    "per": "battery"
+   },
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 200,
+    "unit": "A",
+    "conditions": {
+     "text": "short duration (no time printed)"
+    },
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Ratings",
+     "printed": "200 A short duration"
+    }
+   }
+  ],
+  "profile": {
+   "bulkAbsorbVoltage": {
+    "mode": "value",
+    "value": 28.4,
+    "unit": "V",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating"
+    }
+   },
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "qualifier": "at-least",
+     "conditions": {
+      "per": "battery"
+     },
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 5,
+      "section": "04 Charging and Heating",
+      "printed": "≥ 15 min per battery"
+     }
+    },
+    "rule": "At least 15 min per battery in the bank",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating"
+    }
+   },
+   "float": {
+    "mode": "value",
+    "value": 27.0,
+    "unit": "V",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating"
+    }
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "value": 26.6,
+    "unit": "V",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating"
+    }
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating"
+    }
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "value": 0,
+    "unit": "mV/°C",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating"
+    }
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "value": 29.2,
+    "unit": "V",
+    "text": "BMS high-voltage cutoff",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating"
+    }
+   }
+  },
+  "prohibitedModes": [
+   "equalize",
+   "temperature compensation"
+  ]
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "cell-overvoltage",
+    "trigger": {
+     "value": 3.65,
+     "unit": "V",
+     "conditions": {
+      "per": "cell"
+     },
+     "tolerance": 0.01,
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "3.65 ± 0.01 V/cell (29.2 V)"
+     }
+    },
+    "release": {
+     "value": 3.45,
+     "unit": "V",
+     "conditions": {
+      "per": "cell"
+     },
+     "tolerance": 0.01,
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "3.45 ± 0.01 V/cell (27.6 V)"
+     }
+    },
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime"
+    }
+   },
+   {
+    "kind": "cell-undervoltage",
+    "trigger": {
+     "value": 2.7,
+     "unit": "V",
+     "conditions": {
+      "per": "cell"
+     },
+     "tolerance": 0.05,
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "2.70 ± 0.05 V/cell (21.6 V)"
+     }
+    },
+    "release": {
+     "value": 3.0,
+     "unit": "V",
+     "conditions": {
+      "per": "cell"
+     },
+     "tolerance": 0.05,
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "3.00 ± 0.05 V/cell (24.0 V)"
+     }
+    },
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime"
+    }
+   },
+   {
+    "kind": "charge-overcurrent",
+    "trigger": {
+     "value": 200,
+     "unit": "A",
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime"
+     }
+    },
+    "delay": {
+     "value": 5,
+     "unit": "s",
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "5,000 ms"
+     }
+    },
+    "release": {
+     "value": 125,
+     "unit": "A",
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime"
+     }
+    },
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime"
+    }
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "trigger": {
+     "value": 280,
+     "unit": "A",
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime"
+     }
+    },
+    "delay": {
+     "value": 5,
+     "unit": "s",
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "5,000 ms"
+     }
+    },
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime"
+    }
+   },
+   {
+    "kind": "short-circuit",
+    "trigger": {
+     "value": 1200,
+     "unit": "A",
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime"
+     }
+    },
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime"
+    }
+   },
+   {
+    "kind": "charge-low-temp",
+    "trigger": {
+     "value": 0,
+     "unit": "°C",
+     "conditions": {
+      "basis": "cell"
+     },
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime"
+     }
+    },
+    "release": {
+     "value": 5,
+     "unit": "°C",
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime"
+     }
+    },
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime"
+    }
+   },
+   {
+    "kind": "charge-high-temp",
+    "trigger": {
+     "value": 55,
+     "unit": "°C",
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime"
+     }
+    },
+    "release": {
+     "value": 50,
+     "unit": "°C",
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime"
+     }
+    },
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime"
+    }
+   },
+   {
+    "kind": "discharge-low-temp",
+    "trigger": {
+     "value": -20,
+     "unit": "°C",
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime"
+     }
+    },
+    "release": {
+     "value": -17,
+     "unit": "°C",
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime"
+     }
+    },
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime"
+    }
+   },
+   {
+    "kind": "discharge-high-temp",
+    "trigger": {
+     "value": 55,
+     "unit": "°C",
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime"
+     }
+    },
+    "release": {
+     "value": 50,
+     "unit": "°C",
+     "source": {
+      "doc": "c24230a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime"
+     }
+    },
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime"
+    }
+   }
+  ],
+  "fuse": {
+   "integrated": true,
+   "rating": {
+    "value": 270,
+    "unit": "A",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "270 A rated; 1,200 A transient for 3 s"
+    }
+   },
+   "type": "Internal, UL 60691 (TEX150-R1N-XBZ)",
+   "externalRequired": true,
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 6,
+    "section": "05 Protection and Runtime"
+   }
+  }
+ },
+ "thermal": {
+  "charge": {
+   "min": 0,
+   "max": 55,
+   "unit": "°C",
+   "conditions": {
+    "basis": "cell"
+   },
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 5,
+    "section": "04 Charging and Heating"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 55,
+   "unit": "°C",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 5,
+    "section": "04 Charging and Heating"
+   }
+  },
+  "storage": [
+   {
+    "min": -20,
+    "max": 45,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 1 month"
+    },
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating"
+    }
+   },
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 1 year"
+    },
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating"
+    }
+   }
+  ],
+  "bestPerformance": {
+   "min": 15,
+   "max": 25,
+   "unit": "°C",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 5,
+    "section": "04 Charging and Heating"
+   }
+  },
+  "heating": {
+   "present": true,
+   "lowestAmbientForCharging": {
+    "value": -30,
+    "unit": "°C",
+    "conditions": {
+     "basis": "ambient"
+    },
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating"
+    }
+   },
+   "chargeBlockedBelow": {
+    "value": 0,
+    "unit": "°C",
+    "conditions": {
+     "basis": "cell"
+    },
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating"
+    }
+   },
+   "chargeResumesAt": {
+    "value": 5,
+    "unit": "°C",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating"
+    }
+   },
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 5,
+    "section": "04 Charging and Heating"
+   }
+  }
+ },
+ "configuration": {
+  "series": {
+   "allowed": "yes",
+   "max": 2,
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 7,
+    "section": "06 Communication and DIP Switches"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 16,
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 7,
+    "section": "06 Communication and DIP Switches"
+   }
+  },
+  "seriesParallel": {
+   "allowed": "with-epoch-approval",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 8,
+    "section": "07 System Configurations"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use matched batteries (model, age, capacity, SOC). Rate loads, chargers and fuses for the full string voltage.",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 8,
+     "section": "07 System Configurations"
+    }
+   }
+  ]
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "via": "gauge",
+   "apps": [
+    "Epoch Li-Ion"
+   ],
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 7,
+    "section": "06 Communication and DIP Switches"
+   }
+  },
+  "firmwareUpdate": "ota-app",
+  "ports": [
+   {
+    "bus": "CAN",
+    "connector": "Grey RJ45 to GX",
+    "bitrate": "500 kbit/s",
+    "role": "to Victron GX BMS-CAN or VE.Can",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 7,
+     "section": "06 Communication and DIP Switches"
+    }
+   },
+   {
+    "bus": "CAN",
+    "connector": "Blue / black harness ports",
+    "role": "battery-to-battery chain",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 7,
+     "section": "06 Communication and DIP Switches"
+    }
+   }
+  ],
+  "integrations": [
+   {
+    "platform": "Victron GX (Cerbo GX, Cerbo GX Mk2, Ekrano GX)",
+    "dvcc": true,
+    "roleAssignment": "dip-switch",
+    "dipSwitches": [
+     {
+      "role": "Standalone",
+      "on": [
+       1,
+       2,
+       4
+      ],
+      "off": [
+       3
+      ]
+     },
+     {
+      "role": "Parallel master (#1)",
+      "on": [
+       1
+      ]
+     },
+     {
+      "role": "Parallel middle slave",
+      "on": []
+     },
+     {
+      "role": "Parallel last slave",
+      "on": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "Series master (#1)",
+      "on": [
+       1,
+       3
+      ]
+     },
+     {
+      "role": "Series middle slave",
+      "on": [
+       3
+      ]
+     },
+     {
+      "role": "Series last slave",
+      "on": [
+       2,
+       3,
+       4
+      ]
+     }
+    ],
+    "positionEncoding": "Switches 5-8 = battery number minus 1 in binary, switch 5 = 1s bit",
+    "steps": [
+     "Set DIP switches on every battery.",
+     "Harness plug (with waterproof bung) into the master's blue port; link each black port to the next battery's blue port. Grey RJ45 into GX BMS-CAN (Cerbo GX Mk2: VE.Can 1 or 2 at 500 kbit/s).",
+     "Turn on DVCC; set controlling BMS and battery monitor to Epoch.",
+     "Check all modules are online and installed Ah matches the bank."
+    ],
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 7,
+     "section": "06 Communication and DIP Switches"
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "dimensions": {
+   "length": {
+    "value": 20.86,
+    "unit": "in",
+    "alt": "529.8 mm",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical"
+    }
+   },
+   "width": {
+    "value": 8.65,
+    "unit": "in",
+    "alt": "219.8 mm",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical"
+    }
+   },
+   "height": {
+    "value": 12.06,
+    "unit": "in",
+    "alt": "306.3 mm",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical"
+    }
+   },
+   "heightIncludesTerminals": true
+  },
+  "weight": {
+   "value": 97,
+   "unit": "lb",
+   "alt": "≈44 kg",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical"
+   }
+  },
+  "caseMaterial": "ABS + PC blend",
+  "flammabilityRating": "UL94 V-0",
+  "ipRating": "IP67",
+  "submersible": false,
+  "enclosureNote": "Dust-tight; temporary immersion to 1 m for 30 min. Not for pressure washing.",
+  "terminals": {
+   "type": "M8 threaded",
+   "torque": {
+    "min": 8,
+    "max": 12,
+    "unit": "N·m",
+    "alt": "71–106 lbf·in",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical"
+    }
+   },
+   "torqueStatus": "numeric",
+   "polarity": "Negative left, positive (red) right, top view",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical"
+   }
+  },
+  "mountingOrientation": "upright"
+ },
+ "life": {
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 1,
+     "section": "01 Overview",
+     "printed": "3,500+"
+    }
+   }
+  ]
+ },
+ "runtimePlanning": {
+  "usableFraction": 0.8,
+  "basis": "80% of 5,888 Wh = 4,710 Wh; excludes inverter, cable and temperature losses",
+  "source": {
+   "doc": "c24230a-ds-v02",
+   "page": 6,
+   "section": "05 Protection and Runtime"
+  }
+ },
+ "compliance": [
+  {
+   "standard": "UL 1973",
+   "scope": "battery",
+   "status": "claimed",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision"
+   }
+  },
+  {
+   "standard": "UL 1642",
+   "scope": "cell",
+   "status": "claimed",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision"
+   }
+  },
+  {
+   "standard": "UL 9540A",
+   "scope": "cell",
+   "status": "claimed",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision"
+   }
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "scope": "cell",
+   "status": "claimed",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision"
+   }
+  },
+  {
+   "standard": "UL 60691",
+   "scope": "fuse",
+   "status": "claimed",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision"
+   }
+  },
+  {
+   "standard": "CE",
+   "scope": "battery",
+   "status": "claimed",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision"
+   }
+  },
+  {
+   "standard": "RoHS",
+   "scope": "environmental",
+   "status": "claimed",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision"
+   }
+  },
+  {
+   "standard": "UN 3480 Class 9",
+   "scope": "transport",
+   "status": "claimed",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision"
+   }
+  }
+ ],
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "marine-house",
+   "rv-van",
+   "trolling",
+   "solar-home"
+  ],
+  "notFor": [
+   "Engine starting (not cranking-rated)"
+  ]
+ },
+ "packageContents": [
+  {
+   "item": "Battery"
+  },
+  {
+   "item": "Communication harness"
+  },
+  {
+   "item": "Bluetooth battery gauge (SOC meter)"
+  },
+  {
+   "item": "Mountable ON/OFF switch"
+  }
+ ],
+ "documents": [
+  "c24230a-ds-v02",
+  "c24230a-manual-v02",
+  "c24230a-pp-2026-11-30"
+ ],
+ "guidance": [
+  {
+   "kind": "warning",
+   "topic": "charging",
+   "text": "Use only LiFePO4-compatible chargers set per section 04; never exceed 29.2 V.",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision"
+   }
+  },
+  {
+   "kind": "warning",
+   "topic": "fusing",
+   "text": "Install a DC-rated fuse or breaker near battery positive; the internal 270 A fuse does not replace system protection.",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision"
+   }
+  },
+  {
+   "kind": "instruction",
+   "topic": "charging",
+   "text": "Program every charge source, Victron included, to the same values so charging stays correct if CAN is lost.",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 5,
+    "section": "04 Charging and Heating"
+   }
+  },
+  {
+   "kind": "caution",
+   "topic": "handling",
+   "text": "Lift with two people or a lifting aid (97 lb); install upright.",
+   "source": {
+    "doc": "c24230a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 2399,
+  "availability": "in-stock",
+  "reviews": 6,
+  "observedAt": "2026-11-30"
+ },
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from the V02 PDF, Nov 30 2026; pages from footer markers",
+  "openConflicts": [
+   "I17",
+   "I18",
+   "I19"
+  ],
+  "notes": "Victron step 5 has no text in the PDF. Check the DIP table against the PDF visually before approval."
+ }
+}
