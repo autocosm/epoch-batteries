@@ -37,17 +37,19 @@ const ICONS={
  call:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>',
  mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',
  file:'<path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/>',
+ leaf:'<path d="M5 21c0-9 6-15 15-16-1 9-7 15-15 16Z"/><path d="M5 21 14 12"/>',
  help:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/>'
 };
 const icon=(n,s=20)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>`;
 
 /* What each battery is for (customer language) */
 const USES={
- marine:{short:"boats",label:"Boat & marine", ic:"anchor", skus:["C12460A","C12460A-A","DP12300H","12172A-DP","12105A-H","1250A-ES","C24230A","C24230A-A","C48100A-A","B24100A-C","DP12120H","24230A-H","B24100H-R"]},
+ marine:{short:"boats",label:"Boat & marine", ic:"anchor", skus:["C12460A","C12460A-A","DP12300H","12172A-DP","12105A-H","1250A-ES","C24230A","C24230A-A","C48100A-A","B24100A-C","DP12120H","24230A-H","B24100H-R","C12460C"]},
  trolling:{short:"trolling motors",label:"Trolling motor", ic:"fish", skus:["1250A-ES","12105A-H","DP2460H","3650A-H","B36100A-A","B1250B","B24100A-C","B24100H-R","DP12120H"]},
- rv:{short:"RVs and vans",label:"RV, van & camper", ic:"van", skus:["C12460A","C12460A-A","12460A-H","12300A-H","12334A-MC","12105A-H","12314-ECO","12100-ECO","C24230A","C24230A-A","12334A-H","24230A-H","B24100H-R"]},
- golf:{short:"golf carts",label:"Golf cart", ic:"flag", skus:["BB51105A-Kit","BB5165A-Kit-1","BB51150A-Kit-1","BB51230A-Kit-1","BB51105A_MINI-kit-1","BB51160A-Kit","BB51105A","BB38100A-Kit","BB72105A-Kit","GC2-R-B4830","48V-60Ah-GC2-Kit","48V-90Ah-GC2-Kit","48V-120Ah-GC2-Kit"]},
- home:{short:"home and off-grid solar",label:"Solar & home backup", ic:"home", skus:["SR48100H","48125A-COMM","C48100A","C48100A-A","C24230A","24230A-H","12334A-H"]}
+ rv:{short:"RVs and vans",label:"RV, van & camper", ic:"van", skus:["C12460A","C12460A-A","12460A-H","12300A-H","12334A-MC","12105A-H","12314-ECO","12100-ECO","C24230A","C24230A-A","12334A-H","24230A-H","B24100H-R","C12460C"]},
+ golf:{short:"golf carts",label:"Golf cart", ic:"flag", skus:["BB51105A-Kit","BB5165A-Kit-1","BB51150A-Kit-1","BB51230A-Kit-1","BB51105A_MINI-kit-1","BB51160A-Kit","BB51105A","BB38100A-Kit","BB72105A-Kit","GC2-R-B4830","48V-60Ah-GC2-Kit","48V-90Ah-GC2-Kit","48V-120Ah-GC2-Kit","BB51105A-mini"]},
+ mower:{short:"electric lawn mowers",label:"Lawn mower", ic:"leaf", skus:["Ryobi-48V-30Ah-Kit","Ryobi-48V-60Ah-Kit"]},
+ home:{short:"home and off-grid solar",label:"Solar & home backup", ic:"home", skus:["SR48100H","48125A-COMM","C48100A","C48100A-A","C24230A","24230A-H","12334A-H","C12460C"]}
 };
 function purpose(p){
   if(p.series==="Golf") return /kit/i.test(p.sku)?`A complete lithium conversion kit for ${volt(p)}V golf carts.`:`A ${volt(p)}V lithium golf cart battery${p.sku.startsWith("GC2")?" module":""}, sold without a charger.`;
@@ -132,7 +134,7 @@ V.product=(sku)=>{
   const c=p.charging;
   const maxS=p.maxS===0?"Not allowed. Connect in parallel only.":p.maxS==null?null:`Up to ${p.maxS} (makes ${(p.v*p.maxS).toFixed(1)} V)`;
   const maxP=p.maxP==null?null:`Up to ${p.maxP} (makes ${(p.ah*p.maxP).toLocaleString()} Ah)`;
-  const appLine = p.series==="Elite"?`Use the <b>Epoch Cloud</b> app. Some V2 units connect through the included battery gauge with <b>Epoch Li-Ion</b> instead.`:p.app==="None"?"This model has no Bluetooth app.":p.app.startsWith("None")?"No phone app. It talks to your inverter over CAN or RS485.":`Use the <b>${esc(p.app.replace(/\s*\(.*\)/,"").split(" · ")[0].replace(" / "," or "))}</b> app.`;
+  const appLine = p.series==="Elite"?`Use the <b>Epoch Cloud</b> app. Some V2 units connect through the included battery gauge with <b>Epoch Li-Ion</b> instead.`:p.app==null?"Epoch hasn't published app details for this model yet.":p.app==="None"?"This model has no Bluetooth app.":p.app.startsWith("None")?"No phone app. It talks to your inverter over CAN or RS485.":`Use the <b>${esc(p.app.replace(/\s*\(.*\)/,"").split(" · ")[0].replace(" / "," or "))}</b> app.`;
   return `<button class="back" data-go="find">← All batteries</button>
   <div class="phead"><div class="art">${battSVG(p,80)}</div><div style="min-width:0"><div class="sku">${p.sku} · ${seriesLabel(p.series)}</div><h1>${esc(p.name)}</h1><div class="muted">${esc(purpose(p))}</div>
   <div class="chips" style="margin-top:8px">${p.heat?'<span class="chip on">Self-heating</span>':p.heat===false?'<span class="chip">Not heated</span>':""}${p.bt?'<span class="chip info">Bluetooth app</span>':""}${p.victron?'<span class="chip">Victron compatible</span>':""}${p.crank?'<span class="chip warn">Starts engines</span>':""}</div></div></div>

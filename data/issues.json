@@ -394,5 +394,46 @@
    "winter",
    "soc"
   ]
+ },
+ {
+  "id": "I21",
+  "sev": "Medium",
+  "title": "48V Ryobi kit page prints 12V charger settings",
+  "impact": "A customer programming a 48V charger from the page would set 14.2–14.6 V, about a quarter of the correct voltage, and the mower would never charge.",
+  "a": {
+   "src": "pg-Ryobi-48V-60Ah-Kit",
+   "txt": "Bulk/absorption 14.2–14.6 V; float 13.4–13.8 V; equalization 14.4 V/disabled."
+  },
+  "b": {
+   "src": "pg-Ryobi-48V-30Ah-Kit",
+   "txt": "Same 48V GC2 module: max charge voltage 57.6 V."
+  },
+  "tags": [
+   "ryobi",
+   "mower",
+   "48v",
+   "charger",
+   "gc2"
+  ]
+ },
+ {
+  "id": "I22",
+  "sev": "Medium",
+  "title": "DP12300H also lists a 15.4 V maximum",
+  "impact": "Same pattern as I13 on the current Pro model: a 15.4 V 'maximum' next to a 14.6 V charge ceiling invites overcharging.",
+  "a": {
+   "src": "pg-DP12300H",
+   "txt": "Bulk/absorption 14.2 V recommended (14.2–14.6 V)."
+  },
+  "b": {
+   "src": "pg-DP12300H",
+   "txt": "Max voltage 15.4 V (listed maximum, not a charger target)."
+  },
+  "tags": [
+   "DP12300H",
+   "pro",
+   "charge voltage",
+   "15.4"
+  ]
  }
 ]
