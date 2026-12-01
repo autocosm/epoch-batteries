@@ -1,0 +1,214 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "BB51160A-Kit",
+ "identity": {
+  "name": "48V 160Ah Big Box Golf Kit",
+  "series": "Golf",
+  "lifecycle": "active",
+  "family": "Big Box",
+  "productPage": "https://www.epochbatteries.com/products/48v-160ah-lithium-lifepo4-golf-cart-battery-complete-kit"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 51.2,
+   "unit": "V",
+   "source": {
+    "doc": "bb51160a-kit-pp-2026-11-30"
+   }
+  },
+  "capacity": {
+   "value": 160,
+   "unit": "Ah",
+   "source": {
+    "doc": "bb51160a-kit-pp-2026-11-30"
+   }
+  },
+  "energy": {
+   "value": 8.19,
+   "unit": "kWh",
+   "source": {
+    "doc": "bb51160a-kit-pp-2026-11-30"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 200,
+   "unit": "A",
+   "source": {
+    "doc": "bb51160a-kit-pp-2026-11-30"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300.0,
+    "unit": "A",
+    "conditions": {
+     "durationS": 15.0
+    },
+    "source": {
+     "doc": "bb51160a-kit-pp-2026-11-30"
+    }
+   },
+   {
+    "value": 700.0,
+    "unit": "A",
+    "conditions": {
+     "durationS": 2.0
+    },
+    "source": {
+     "doc": "bb51160a-kit-pp-2026-11-30"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "bb51160a-kit-pp-2026-11-30"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 100,
+   "unit": "A",
+   "source": {
+    "doc": "bb51160a-kit-pp-2026-11-30"
+   }
+  },
+  "profile": {
+   "bulkAbsorbVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb51160a-kit-pp-2026-11-30"
+    },
+    "text": "Included charger (lithium profile)"
+   },
+   "float": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb51160a-kit-pp-2026-11-30"
+    },
+    "text": "Not stated"
+   },
+   "rebulkVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb51160a-kit-pp-2026-11-30"
+    },
+    "text": "Not stated"
+   },
+   "equalization": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb51160a-kit-pp-2026-11-30"
+    },
+    "text": "Do not use (no equalize or desulfate modes)"
+   },
+   "temperatureCompensation": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb51160a-kit-pp-2026-11-30"
+    },
+    "text": "Not used"
+   },
+   "maxVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb51160a-kit-pp-2026-11-30"
+    },
+    "text": "58.4 V"
+   },
+   "absorption": {
+    "rule": "Not stated",
+    "source": {
+     "doc": "bb51160a-kit-pp-2026-11-30"
+    }
+   }
+  }
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 2,
+   "source": {
+    "doc": "bb51160a-kit-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "bb51160a-kit-pp-2026-11-30"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  }
+ },
+ "mechanical": {
+  "ipRating": "IP67",
+  "dimensions": {
+   "length": {
+    "value": 31.5,
+    "unit": "in",
+    "source": {
+     "doc": "bb51160a-kit-pp-2026-11-30"
+    }
+   },
+   "width": {
+    "value": 13.4,
+    "unit": "in",
+    "source": {
+     "doc": "bb51160a-kit-pp-2026-11-30"
+    }
+   },
+   "height": {
+    "value": 9.3,
+    "unit": "in",
+    "source": {
+     "doc": "bb51160a-kit-pp-2026-11-30"
+    }
+   }
+  }
+ },
+ "life": {
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "source": {
+     "doc": "bb51160a-kit-pp-2026-11-30"
+    }
+   }
+  ]
+ },
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Sold out on 2026-11-30. No user manual published; the datasheet is a PNG image.",
+   "source": {
+    "doc": "bb51160a-kit-pp-2026-11-30"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 2999,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "bb51160a-kit-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "Product page values (no datasheet published), 2026-11-30",
+  "notes": "No datasheet is published for this model. Values come from the product page and carry no page numbers."
+ }
+}

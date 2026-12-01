@@ -6,7 +6,7 @@ This folder defines how Epoch product specs will be stored once they are extract
 2. **Assemble standardized documents.** A datasheet template fills in from the record, so every model's datasheet has the same sections, the same units and the same wording.
 3. **Track trust.** Every value records which document and page it came from, whether it has been checked, and any conflict with another document.
 
-The interfaces in this repo still read the simpler `data/products.json`. Moving them onto this schema is the next step, once the schema is agreed.
+The Help Center and Support Desk now read these records directly from `data/specs/`, with the document registry in `data/documents.json` and the conflict register in `data/conflicts.json`. `assets/spec-adapter.js` formats each record for display. Nothing is stored twice: units, ranges and labels are formatted from the record when the page loads.
 
 ## Files
 
@@ -15,7 +15,7 @@ The interfaces in this repo still read the simpler `data/products.json`. Moving 
 | `product-spec.schema.json` | One record per battery model. Also holds the shared definitions (`Quantity`, `SourceRef`, `Document`, `Conflict`, and others). |
 | `documents.schema.json` | The registry of Epoch documents a value can cite: datasheets, manuals, product pages, FAQ, warranty. |
 | `conflicts.schema.json` | The register of contradictions between documents, and how each one was resolved. |
-| `validate.py` | Checks records against the schemas, and checks that every cited document is registered. Run `python3 schema/validate.py`. Needs `pip install jsonschema`. |
+| `validate.py` | Checks records against the schemas, and checks that every cited document is registered. With no arguments it checks the examples and everything the interfaces load (`data/specs/`, `data/documents.json`, `data/conflicts.json`). Run `python3 schema/validate.py`. Needs `pip install jsonschema`. |
 | `examples/` | Three worked records extracted from real Epoch datasheets, plus a sample document registry and conflict register. |
 
 The three examples were picked to cover the range of Epoch's documents:

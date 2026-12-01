@@ -1,0 +1,630 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "GC2-R-B4830",
+ "identity": {
+  "name": "48V 30Ah GC2 module",
+  "series": "Golf",
+  "lifecycle": "active",
+  "family": "GC2",
+  "productPage": "https://www.epochbatteries.com/products/48v-30ah-gc2-lithium-golf-cart-battery"
+ },
+ "chemistry": {
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 51.2,
+   "unit": "V",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Nominal voltage 51.2 V"
+   }
+  },
+  "capacity": {
+   "value": 30,
+   "unit": "Ah",
+   "conditions": {
+    "text": "@0.2C"
+   },
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Nominal capacity@0.2C 30Ah"
+   }
+  },
+  "energy": {
+   "value": 1536,
+   "unit": "Wh",
+   "conditions": {
+    "text": "@0.2C"
+   },
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Nominal energy@0.2C 1536Wh"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 57.6,
+   "unit": "V",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Charge voltage 57.6V"
+   },
+   "status": "conflict",
+   "note": "The capacity test charges to 56.0 V; see I33."
+  },
+  "minimumVoltage": {
+   "min": 40.0,
+   "max": 44.5,
+   "unit": "V",
+   "conditions": {
+    "text": "Load cut off"
+   },
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Load cut off 40.0~44.5V"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "qualifier": "max",
+   "conditions": {
+    "text": "Residual capacity"
+   },
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 3,
+    "section": "2. Battery Pack Specification",
+    "printed": "Residual capacity ≤3%/month | ≤15%/year"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 60,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Allowed MAX discharge current 60A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 30,
+   "unit": "A",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Recommend discharge current 30A"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 100,
+    "unit": "A",
+    "qualifier": "max",
+    "conditions": {
+     "durationS": 10
+    },
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 2,
+     "section": "2. Battery Pack Specification",
+     "printed": "Peak/Surge current limit <100A@10S"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "gc2-r-b4830-pp-2026-11-30"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 30,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Allowed MAX charge current 30A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 20,
+   "unit": "A",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Recommend charge current 20A"
+   }
+  },
+  "profile": {
+   "float": {
+    "mode": "value",
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 2,
+     "section": "2. Battery Pack Specification",
+     "printed": "Float voltage range 55.2V"
+    },
+    "value": 55.2,
+    "unit": "V"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "gc2-r-b4830-pp-2026-11-30"
+    },
+    "text": "55.2–57.6 V"
+   },
+   "rebulkVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "gc2-r-b4830-pp-2026-11-30"
+    },
+    "text": "Not stated"
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "gc2-r-b4830-pp-2026-11-30"
+    }
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "gc2-r-b4830-pp-2026-11-30"
+    }
+   },
+   "maxVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "gc2-r-b4830-pp-2026-11-30"
+    },
+    "text": "57.6 V"
+   },
+   "absorption": {
+    "rule": "Not stated",
+    "source": {
+     "doc": "gc2-r-b4830-pp-2026-11-30"
+    }
+   }
+  },
+  "chargerType": "dedicated lithium battery charger"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 3,
+     "section": "3. Electrical Specification",
+     "printed": "Auto cutoff load when short circuit"
+    },
+    "behavior": "Auto cutoff load when short circuit"
+   },
+   {
+    "kind": "pack-undervoltage",
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 2,
+     "section": "2. Battery Pack Specification",
+     "printed": "Re-connect voltage 51.2V"
+    },
+    "behavior": "Load cut off; re-connect voltage 51.2V"
+   }
+  ]
+ },
+ "thermal": {
+  "discharge": {
+   "min": 0,
+   "max": 55,
+   "unit": "°C",
+   "conditions": {
+    "text": "Operation temperature"
+   },
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Operation temperature1 0～55℃"
+   }
+  },
+  "bestPerformance": {
+   "min": 15,
+   "max": 35,
+   "unit": "°C",
+   "conditions": {
+    "text": "optimum operating temperature range"
+   },
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "The optimum operating temperature range is from 15°C to 35°C"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 30,
+    "unit": "°C",
+    "conditions": {
+     "text": "≤6 months"
+    },
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 3,
+     "section": "2. Battery Pack Specification",
+     "printed": "≤6 months 0℃<T<30℃"
+    }
+   },
+   {
+    "min": -10,
+    "max": 45,
+    "unit": "°C",
+    "conditions": {
+     "text": "≤3 months"
+    },
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 3,
+     "section": "2. Battery Pack Specification",
+     "printed": "≤3 months -10℃<T<45℃"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 10,
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Max. 10 in parallel"
+   }
+  },
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "gc2-r-b4830-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "ports": [
+   {
+    "bus": "CAN",
+    "role": "CAN/RS485 port",
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 2,
+     "section": "2. Battery Pack Specification",
+     "printed": "Port CAN/RS485"
+    }
+   },
+   {
+    "bus": "RS485",
+    "role": "CAN/RS485 port",
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 2,
+     "section": "2. Battery Pack Specification",
+     "printed": "Port CAN/RS485"
+    }
+   }
+  ],
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "gc2-r-b4830-pp-2026-11-30"
+   },
+   "apps": [
+    "Epoch Pro"
+   ]
+  }
+ },
+ "mechanical": {
+  "weight": {
+   "value": 15,
+   "unit": "kg",
+   "qualifier": "approx",
+   "conditions": {
+    "text": "without accessories"
+   },
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Weight (without accessories) ~15kg"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 260,
+    "unit": "mm",
+    "tolerance": 2,
+    "conditions": {
+     "text": "dimension labelled W"
+    },
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 2,
+     "section": "2. Battery Pack Specification",
+     "printed": "W 260±2 mm"
+    }
+   },
+   "width": {
+    "value": 180,
+    "unit": "mm",
+    "tolerance": 2,
+    "conditions": {
+     "text": "dimension labelled D"
+    },
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 2,
+     "section": "2. Battery Pack Specification",
+     "printed": "D 180±2 mm"
+    }
+   },
+   "height": {
+    "value": 272,
+    "unit": "mm",
+    "tolerance": 2,
+    "conditions": {
+     "text": "dimension labelled H"
+    },
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 2,
+     "section": "2. Battery Pack Specification",
+     "printed": "H 272±2 mm"
+    }
+   }
+  },
+  "terminals": {
+   "type": "M8",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Terminal and torque M8"
+   }
+  },
+  "ipRating": "IP67",
+  "caseGroup": "GC2"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "value": 50,
+    "unit": "%",
+    "qualifier": "at-least",
+    "conditions": {
+     "text": "long time storage"
+    },
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 3,
+     "section": "2. Battery Pack Specification",
+     "printed": "we recommend charge the battery over 50% SOC"
+    }
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 4000,
+    "endOfLifeCapacityPct": 60,
+    "conditions": {
+     "depthOfDischargePct": 90,
+     "cRate": "0.2C",
+     "text": "discharge @0.2C current with 90%DOD, until discharge capacity reduces to 60% of initial value"
+    },
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 3,
+     "section": "3. Electrical Specification",
+     "printed": "Cycle life ≥4000 cycles"
+    }
+   }
+  ]
+ },
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Single GC2-size module, the building block of the 60/90/120Ah GC2 kits. Up to 10 in parallel; no series. Sold out on 2026-11-30.",
+   "source": {
+    "doc": "gc2-r-b4830-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "No torque value printed; only M8 is given",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Terminal and torque M8"
+   },
+   "topic": "terminal torque"
+  },
+  {
+   "kind": "note",
+   "text": "Support; max. 10 in parallel",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Parallel and Series connection Support"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "warning",
+   "text": "Battery must be far away from heat source, high voltage, and direct exposed to sunshine.",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 4,
+    "section": "4.3 Warning & Tips",
+    "printed": "Battery must be far away from heat source, high voltage"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never throw the battery into water or fire.",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never throw the battery into water or fire."
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never reverse two terminals when using the battery.",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never reverse two terminals when using the battery."
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never connect the positive and negative of battery with conductor.",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never connect the positive and negative of battery with"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never knock, throw or trample the battery.",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never knock, throw or trample the battery."
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never disassemble the battery without manufacturer's permission and guidance.",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never disassemble the battery without manufacturer"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never mixed battery with different capacity and brand.",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never mixed battery with different capacity and brand;"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not violently shake, impact or squeeze the battery during transportation.",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 4,
+    "section": "4.2 Transport & Storage",
+    "printed": "Do not violently shake, impact or squeeze"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "No fall down, no pile up over 6 layers, and keep face up.",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 4,
+    "section": "4.2 Transport & Storage",
+    "printed": "No fall down, no pile up over 6 layers"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Please read battery specification or manual carefully before use.",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 4,
+    "section": "4.3 Warning & Tips",
+    "printed": "Please read battery specification or manual carefully"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge the battery every 6 months if not used for a long time.",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 4,
+    "section": "4.2 Transport & Storage",
+    "printed": "the battery needs to be charged every 6 months"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Stop using when battery emit peculiar smell, heating, distortion or appear any abnormity",
+   "source": {
+    "doc": "gc2-r-b4830-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Stop using when battery emit peculiar smell"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 799,
+  "reviews": 31,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "gc2-r-b4830-ds-v00",
+  "gc2-r-b4830-manual-2022-04-24",
+  "gc2-r-b4830-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I33",
+   "I35"
+  ]
+ }
+}

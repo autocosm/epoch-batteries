@@ -1,0 +1,241 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "C12460C",
+ "identity": {
+  "name": "12V 460Ah MC V2 Elite (unheated)",
+  "series": "Elite",
+  "lifecycle": "active",
+  "family": "V2",
+  "productPage": "https://www.epochbatteries.com/products/12v-460ah-mc-v2-elite-series-lifepo4-battery-5-89kwh"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 12.8,
+   "unit": "V",
+   "source": {
+    "doc": "c12460c-pp-2026-11-30"
+   }
+  },
+  "capacity": {
+   "value": 460,
+   "unit": "Ah",
+   "source": {
+    "doc": "c12460c-pp-2026-11-30"
+   }
+  },
+  "energy": {
+   "value": 5.89,
+   "unit": "kWh",
+   "source": {
+    "doc": "c12460c-pp-2026-11-30"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 230,
+   "unit": "A",
+   "source": {
+    "doc": "c12460c-pp-2026-11-30"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 500.0,
+    "unit": "A",
+    "conditions": {
+     "durationS": 10.0
+    },
+    "source": {
+     "doc": "c12460c-pp-2026-11-30"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "c12460c-pp-2026-11-30"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 230,
+   "unit": "A",
+   "source": {
+    "doc": "c12460c-pp-2026-11-30"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 230,
+   "unit": "A",
+   "source": {
+    "doc": "c12460c-pp-2026-11-30"
+   }
+  },
+  "profile": {
+   "bulkAbsorbVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "c12460c-pp-2026-11-30"
+    },
+    "text": "14.2 V"
+   },
+   "float": {
+    "mode": "instruction",
+    "source": {
+     "doc": "c12460c-pp-2026-11-30"
+    },
+    "text": "13.5 V"
+   },
+   "rebulkVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "c12460c-pp-2026-11-30"
+    },
+    "text": "Not stated"
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "c12460c-pp-2026-11-30"
+    }
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "c12460c-pp-2026-11-30"
+    }
+   },
+   "maxVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "c12460c-pp-2026-11-30"
+    },
+    "text": "14.6 V"
+   },
+   "absorption": {
+    "rule": "15 min per battery (ends at 0.02C, 9.2 A)",
+    "source": {
+     "doc": "c12460c-pp-2026-11-30"
+    }
+   }
+  }
+ },
+ "thermal": {
+  "heating": {
+   "present": false,
+   "source": {
+    "doc": "c12460c-pp-2026-11-30"
+   }
+  }
+ },
+ "configuration": {
+  "series": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "c12460c-pp-2026-11-30"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 16,
+   "source": {
+    "doc": "c12460c-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "c12460c-pp-2026-11-30"
+   },
+   "apps": [
+    "Epoch Cloud"
+   ]
+  },
+  "integrations": [
+   {
+    "platform": "Victron",
+    "source": {
+     "doc": "c12460c-pp-2026-11-30"
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "ipRating": "IP65",
+  "weight": {
+   "value": 105.8,
+   "unit": "lb",
+   "source": {
+    "doc": "c12460c-pp-2026-11-30"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 23.2,
+    "unit": "in",
+    "source": {
+     "doc": "c12460c-pp-2026-11-30"
+    },
+    "note": "with brackets and terminal covers"
+   },
+   "width": {
+    "value": 7.5,
+    "unit": "in",
+    "source": {
+     "doc": "c12460c-pp-2026-11-30"
+    }
+   },
+   "height": {
+    "value": 15.2,
+    "unit": "in",
+    "source": {
+     "doc": "c12460c-pp-2026-11-30"
+    }
+   }
+  }
+ },
+ "life": {
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "endOfLifeCapacityPct": 70,
+    "source": {
+     "doc": "c12460c-pp-2026-11-30"
+    }
+   }
+  ]
+ },
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "The only Elite with no internal heater: warm it above freezing before charging. Includes Bluetooth SOC meter, remote switch on a 9.8 m cable, comms harness and end brackets. No manual or datasheet is linked from the page.",
+   "source": {
+    "doc": "c12460c-pp-2026-11-30"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 2199,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "c12460c-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "Product page values (no datasheet published), 2026-11-30",
+  "notes": "No datasheet is published for this model. Values come from the product page and carry no page numbers."
+ }
+}

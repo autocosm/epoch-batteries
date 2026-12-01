@@ -1,0 +1,805 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "DP12120H",
+ "identity": {
+  "name": "12V 120Ah Pro Dual Purpose (discontinued)",
+  "series": "Pro",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/12v-120ah-group-27-cranking-deep-cycle-lithium-battery-dual-purpose"
+ },
+ "chemistry": {
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 12.8,
+   "unit": "V",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 3,
+    "section": "2 Battery Pack Specification",
+    "printed": "Nominal voltage 12.8V"
+   }
+  },
+  "capacity": {
+   "value": 120,
+   "unit": "Ah",
+   "qualifier": "nominal",
+   "conditions": {
+    "text": "@0.2C"
+   },
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 3,
+    "section": "2 Battery Pack Specification",
+    "printed": "Nominal capacity@0.2C 120Ah"
+   }
+  },
+  "energy": {
+   "value": 1536,
+   "unit": "Wh",
+   "qualifier": "nominal",
+   "conditions": {
+    "text": "@0.2C"
+   },
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 3,
+    "section": "2 Battery Pack Specification",
+    "printed": "Nominal energy@0.2C 1536Wh"
+   }
+  },
+  "minimumVoltage": {
+   "value": 11.2,
+   "unit": "V",
+   "conditions": {
+    "text": "Inverter/Load cut off"
+   },
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 3,
+    "section": "2 Battery Pack Specification",
+    "printed": "Inverter/Load cut off 11.2V"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "qualifier": "max",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 4,
+    "section": "2 Battery Pack Specification",
+    "printed": "Self-discharge rate2 ≤3%/month"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 150,
+   "unit": "A",
+   "qualifier": "max",
+   "conditions": {
+    "text": "@25°C"
+   },
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 3,
+    "section": "2 Battery Pack Specification",
+    "printed": "Allowed MAX discharge current 150A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 100,
+   "unit": "A",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 3,
+    "section": "2 Battery Pack Specification",
+    "printed": "Recommend discharge current 100A"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 200,
+    "unit": "A",
+    "conditions": {
+     "durationS": 30
+    },
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3,
+     "section": "2 Battery Pack Specification",
+     "printed": "200A/30s"
+    }
+   },
+   {
+    "value": 600,
+    "unit": "A",
+    "conditions": {
+     "durationS": 10,
+     "text": "25°C"
+    },
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3,
+     "section": "2 Battery Pack Specification",
+     "printed": "600A@10s|25°C"
+    }
+   },
+   {
+    "value": 800,
+    "unit": "A",
+    "conditions": {
+     "durationS": 10,
+     "text": "SOC>60%, 25°C"
+    },
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3,
+     "section": "2 Battery Pack Specification",
+     "printed": "800A@10s|25°C(SOC>60%)"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": true,
+   "source": {
+    "doc": "dp12120h-pp-2026-11-30"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 100,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 3,
+    "section": "2 Battery Pack Specification",
+    "printed": "Allowed MAX charge current 100A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 50,
+   "unit": "A",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 3,
+    "section": "2 Battery Pack Specification",
+    "printed": "Recommend charge current 50A"
+   }
+  },
+  "profile": {
+   "float": {
+    "mode": "range",
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3,
+     "section": "2 Battery Pack Specification",
+     "printed": "Float voltage range 13.6~13.8V"
+    },
+    "min": 13.6,
+    "max": 13.8,
+    "unit": "V"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "dp12120h-pp-2026-11-30"
+    },
+    "text": "14.2–14.6 V"
+   },
+   "rebulkVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "dp12120h-pp-2026-11-30"
+    },
+    "text": "Not stated"
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "dp12120h-pp-2026-11-30"
+    }
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "dp12120h-pp-2026-11-30"
+    }
+   },
+   "maxVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "dp12120h-pp-2026-11-30"
+    },
+    "text": "15.4 V as printed (unverified; see doc health)"
+   },
+   "absorption": {
+    "rule": "Not stated",
+    "source": {
+     "doc": "dp12120h-pp-2026-11-30"
+    }
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 165,
+    "unit": "A",
+    "conditions": {
+     "durationS": 60
+    },
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3,
+     "section": "2 Battery Pack Specification",
+     "printed": "Allowed MAX charge current 100A (165A@60s)"
+    }
+   }
+  ],
+  "chargerType": "dedicated lithium battery charger"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3,
+     "section": "2 Battery Pack Specification",
+     "printed": "1000A@500μs"
+    },
+    "trigger": {
+     "value": 1000,
+     "unit": "A",
+     "conditions": {
+      "durationS": 0.0005
+     },
+     "source": {
+      "doc": "dp12120h-ds-v01",
+      "page": 3,
+      "section": "2 Battery Pack Specification",
+      "printed": "1000A@500μs"
+     }
+    },
+    "behavior": "Auto cutoff load when short circuit"
+   },
+   {
+    "kind": "pack-undervoltage",
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3,
+     "section": "2 Battery Pack Specification",
+     "printed": "Re-connect voltage 12.0V"
+    },
+    "release": {
+     "value": 12.0,
+     "unit": "V",
+     "source": {
+      "doc": "dp12120h-ds-v01",
+      "page": 3,
+      "section": "2 Battery Pack Specification",
+      "printed": "Re-connect voltage 12.0V"
+     }
+    }
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": -20,
+   "max": 60,
+   "unit": "°C",
+   "conditions": {
+    "text": "with heating"
+   },
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 4,
+    "section": "2 Battery Pack Specification",
+    "printed": "Charge -20~60℃（with heating）"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 65,
+   "unit": "°C",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 4,
+    "section": "2 Battery Pack Specification",
+    "printed": "Discharge -20～65℃"
+   }
+  },
+  "bestPerformance": {
+   "min": 15,
+   "max": 35,
+   "unit": "°C",
+   "conditions": {
+    "text": "5～75%RH"
+   },
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 4,
+    "section": "2 Battery Pack Specification",
+    "printed": "Recommend environment 15～35℃"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 30,
+    "unit": "°C",
+    "conditions": {
+     "text": "≤6 months"
+    },
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 4,
+     "section": "2 Battery Pack Specification",
+     "printed": "≤6 months 0℃<T<30℃"
+    }
+   },
+   {
+    "min": -10,
+    "max": 45,
+    "unit": "°C",
+    "conditions": {
+     "text": "≤3 months"
+    },
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 4,
+     "section": "2 Battery Pack Specification",
+     "printed": "≤3 months -10℃<T<45℃"
+    }
+   }
+  ],
+  "heating": {
+   "present": true,
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 4,
+    "section": "2 Battery Pack Specification",
+    "printed": "Charge -20～65℃ (with heating)"
+   }
+  }
+ },
+ "configuration": {
+  "series": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 3,
+    "section": "2 Battery Pack Specification",
+    "printed": "Max. 4 in series"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 3,
+    "section": "2 Battery Pack Specification",
+    "printed": "Max. 4 in parallel"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 3,
+    "section": "2 Battery Pack Specification",
+    "printed": "Bluetooth"
+   },
+   "apps": [
+    "Epoch Pro"
+   ]
+  },
+  "ports": [
+   {
+    "bus": "CAN",
+    "role": "yes",
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3,
+     "section": "2 Battery Pack Specification",
+     "printed": "CAN |RS485"
+    }
+   },
+   {
+    "bus": "RS485",
+    "role": "yes",
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3,
+     "section": "2 Battery Pack Specification",
+     "printed": "CAN |RS485"
+    }
+   }
+  ],
+  "integrations": [
+   {
+    "platform": "Victron",
+    "source": {
+     "doc": "dp12120h-pp-2026-11-30"
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "weight": {
+   "value": 12.5,
+   "unit": "kg",
+   "qualifier": "approx",
+   "conditions": {
+    "text": "without accessories"
+   },
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 3,
+    "section": "2 Battery Pack Specification",
+    "printed": "Weight (without accessories) ~12.5kg"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "min": 8,
+    "max": 12,
+    "unit": "N·m",
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3,
+     "section": "2 Battery Pack Specification",
+     "printed": "M8 bolt | 8-12N.m"
+    }
+   },
+   "type": "M8 bolt",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 3,
+    "section": "2 Battery Pack Specification",
+    "printed": "M8 bolt | 8-12N.m"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 308,
+    "unit": "mm",
+    "tolerance": 2,
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3,
+     "section": "2 Battery Pack Specification",
+     "printed": "W 308±2 mm"
+    },
+    "status": "conflict",
+    "note": "The product page gives 12.25 × 6.75 × 9 in; see I38."
+   },
+   "width": {
+    "value": 211,
+    "unit": "mm",
+    "tolerance": 2,
+    "conditions": {
+     "text": "label D (depth) as printed"
+    },
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3,
+     "section": "2 Battery Pack Specification",
+     "printed": "D 211±2 mm"
+    }
+   },
+   "height": {
+    "value": 168,
+    "unit": "mm",
+    "tolerance": 2,
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3,
+     "section": "2 Battery Pack Specification",
+     "printed": "H 168±2 mm"
+    }
+   }
+  },
+  "ipRating": "IP67",
+  "caseGroup": "Group 27"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "min": 50,
+    "unit": "%",
+    "conditions": {
+     "text": "long-time storage, charge over 50% SOC"
+    },
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 4,
+     "section": "2 Battery Pack Specification",
+     "printed": "charge the battery over 50% SOC"
+    }
+   },
+   "rechargeEveryMonths": 6,
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.2 Transport & Storage",
+    "printed": "charged every 6 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 6000,
+    "conditions": {
+     "depthOfDischargePct": 80,
+     "text": "@80%DOD"
+    },
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 4,
+     "section": "2 Battery Pack Specification",
+     "printed": ">6000 cycles @80%DOD"
+    }
+   },
+   {
+    "cycles": 6000,
+    "endOfLifeCapacityPct": 80,
+    "conditions": {
+     "depthOfDischargePct": 80,
+     "text": "80%DOD, repeated until capacity is 80% of initial value"
+    },
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 4,
+     "section": "3 Electrical Specification",
+     "printed": "Cycle life ≥6000 cycles"
+    }
+   }
+  ]
+ },
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "No longer in production. Kept here because owners still call in. Cranks outboards up to 250 hp. Page lists max charge 15.4 V, which conflicts with its 14.6 V bulk (see doc health).",
+   "source": {
+    "doc": "dp12120h-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Support; max. 4 in parallel and max. 4 in series",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 3,
+    "section": "2 Battery Pack Specification",
+    "printed": "Support Max. 4 in parallel and Max. 4 in series"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "warning",
+   "text": "Battery must be far away from heat source, high voltage, and direct sunshine",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.3 Warning & Tips",
+    "printed": "Battery must be far away from heat source"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never throw the battery into water or fire",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never throw the battery into water or fire."
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never reverse two terminals when using the battery",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never reverse two terminals"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never connect the positive and negative of battery with conductor",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never connect the positive and negative"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never knock, throw or trample the battery",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never knock, throw or trample the battery."
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never disassemble the battery without manufacturer's permission and guidance",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never disassemble the battery without"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never mix batteries with different capacity and brand",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never mixed battery with different capacity"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Improper use may cause heat, fire, rupture, damage or capacity deterioration",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.3 Warning & Tips",
+    "printed": "Improper use may cause heat, fire, rupture"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Battery pack will stop work to protect itself when temperature is outside the operation range",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 4,
+    "section": "2 Battery Pack Specification",
+    "printed": "will stop work to protect itself"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Read battery specification or manual carefully before use",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.3 Warning & Tips",
+    "printed": "Please read battery specification or manual carefully"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Fully charge the battery once per month to correct SOC",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.3 Warning & Tips",
+    "printed": "It is suggested to fully charged the battery per month"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge the battery within 2 days when it runs out of power",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.3 Warning & Tips",
+    "printed": "Please charge your battery timely (≤2day)"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Stop using when battery emits peculiar smell, heating, distortion or abnormity",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.3 Warning & Tips",
+    "printed": "Stop using when battery emit peculiar smell"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Keep the battery away from children or pets",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.3 Warning & Tips",
+    "printed": "Please keep the battery far away from children or pets."
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Do not violently shake, impact or squeeze; prevent sun and rain during transport",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 5,
+    "section": "4.2 Transport & Storage",
+    "printed": "Do not violently shake, impact or squeeze"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Store in a dry, clean, dark, well-ventilated indoor environment, 15~35℃ recommended",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 5,
+    "section": "4.2 Transport & Storage",
+    "printed": "recommended storage temperature range is 15~35℃"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "No fall down, no pile up over 6 layers, keep face up",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.2 Transport & Storage",
+    "printed": "No fall down, no pile up over 6 layers"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Use carbon dioxide fire extinguisher rather than liquid to put out fires",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.3 Warning & Tips",
+    "printed": "Please use carbon dioxide fire extinguisher"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Shipped at about 50% state of charge.",
+   "source": {
+    "doc": "dp12120h-ds-v01",
+    "page": 6,
+    "section": "4.2 Transport & Storage",
+    "printed": "close to 50% SOC"
+   },
+   "topic": "shipping"
+  }
+ ],
+ "listing": {
+  "priceUsd": 799,
+  "reviews": 72,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "dp12120h-ds-v01",
+  "dp12120h-manual-v0",
+  "dp12120h-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I13",
+   "I36",
+   "I37",
+   "I38"
+  ]
+ }
+}

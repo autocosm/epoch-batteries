@@ -9,13 +9,16 @@
   "hours": "Mon–Fri, 9 AM – 4 PM Eastern"
  },
  "files": {
-  "products.json": "Products and their verified specs, charger profiles, BMS limits and Victron steps",
-  "sources.json": "Every Epoch document a value can cite",
+  "specs/": "One standardized spec record per product (schema/product-spec.schema.json), each value cited to a document and page",
+  "documents.json": "Registry of every Epoch document a spec record cites: revision, issue date, pages, sections",
+  "conflicts.json": "The conflict register in schema format (same I-numbers as issues.json)",
+  "sources.json": "Other Epoch pages the interfaces link to (FAQ, articles, warranty, product pages)",
   "faqs.json": "FAQ categories and verified answers",
   "flows.json": "Guided troubleshooting flows, plus customer wording overrides",
   "warranty.json": "Warranty groups, exclusions and claim steps",
   "issues.json": "Conflicts found in Epoch’s published documents",
   "articles.json": "Epoch articles indexed for search",
   "bank-rules.json": "Voltage-match tolerances before connecting batteries"
- }
+ },
+ "datasheetsReadDate": "2026-12-01"
 }

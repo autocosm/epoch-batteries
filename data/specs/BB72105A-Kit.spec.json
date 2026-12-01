@@ -1,0 +1,988 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "BB72105A-Kit",
+ "identity": {
+  "name": "72V 105Ah Big Box Golf Kit",
+  "series": "Golf",
+  "lifecycle": "active",
+  "family": "Big Box",
+  "productPage": "https://www.epochbatteries.com/products/72v-105ah-lithium-golf-cart-conversion-kit"
+ },
+ "chemistry": {
+  "cellConfiguration": "22S1P",
+  "source": {
+   "doc": "bb72105a-kit-ds-v01",
+   "page": 2,
+   "section": "01 PRODUCT OVERVIEW",
+   "printed": "Cell configuration 22S1P"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 70.4,
+   "unit": "V",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Nominal voltage 70.4 V (72 V class)"
+   }
+  },
+  "capacity": {
+   "value": 105,
+   "unit": "Ah",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Nominal capacity 105 Ah"
+   }
+  },
+  "energy": {
+   "value": 7.39,
+   "unit": "kWh",
+   "alt": "7,392 Wh",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Stored energy (nominal) 7.39 kWh (7,392 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 55.0,
+   "max": 79.2,
+   "unit": "V",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Operating voltage range 55.0–79.2 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 79.2,
+   "unit": "V",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Maximum charge voltage"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Self-discharge 3% per month"
+   }
+  },
+  "powerDownState": "Any cell below 2.2 V"
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 250,
+   "unit": "A",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Max continuous discharge"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 500,
+    "unit": "A",
+    "conditions": {
+     "durationS": 15
+    },
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Peak discharge 500 A for up to 15 s"
+    }
+   },
+   {
+    "value": 1000,
+    "unit": "A",
+    "conditions": {
+     "durationS": 2
+    },
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "1,000 A for up to 2 s"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "The BB72105A-Kit is not a cranking-rated battery"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 100,
+   "unit": "A",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Max continuous charge 100 A"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "source": {
+      "doc": "bb72105a-kit-ds-v01",
+      "page": 5,
+      "section": "04 CHARGING",
+      "printed": "or 15 min, whichever comes first"
+     }
+    },
+    "rule": "Until 5.25 A (C/20) or 15 min"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 5,
+     "section": "04 CHARGING",
+     "printed": "Bulk / absorption voltage 78.1–79.2 V"
+    },
+    "min": 78.1,
+    "max": 79.2,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 5,
+     "section": "04 CHARGING",
+     "printed": "Disabled (preferred) or 73.3–74.8 V"
+    },
+    "min": 73.3,
+    "max": 74.8,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 5,
+     "section": "04 CHARGING",
+     "printed": "Re-bulk voltage 72.6 V"
+    },
+    "value": 72.6,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 5,
+     "section": "04 CHARGING",
+     "printed": "BMS high-voltage cutoff / SOC recalibration"
+    },
+    "value": 79.2,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 5,
+     "section": "04 CHARGING",
+     "printed": "Temperature compensation / equalization 0 mV/°C (off)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 5,
+     "section": "04 CHARGING",
+     "printed": "0 mV/°C (off) / disabled"
+    }
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 500,
+    "unit": "A",
+    "conditions": {
+     "durationS": 15
+    },
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Peak charge (regenerative braking)"
+    }
+   }
+  ],
+  "chargerType": "72V 15A lithium charger (included)",
+  "restartRule": "Below about 95% SOC, if the charger stays connected"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Cell and pack over-voltage protection"
+    },
+    "behavior": "Cell and pack over-voltage protection"
+   },
+   {
+    "kind": "pack-overvoltage",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Cell and pack over-voltage protection"
+    },
+    "behavior": "Cell and pack over-voltage protection"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Cell and pack under-voltage protection"
+    },
+    "behavior": "Cell and pack under-voltage protection"
+   },
+   {
+    "kind": "pack-undervoltage",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Cell and pack under-voltage protection"
+    },
+    "behavior": "Cell and pack under-voltage protection"
+   },
+   {
+    "kind": "charge-overcurrent",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge overcurrent protection"
+    },
+    "behavior": "Charge and discharge overcurrent protection"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge overcurrent protection"
+    },
+    "behavior": "Charge and discharge overcurrent protection"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Discharge short-circuit protection"
+    },
+    "behavior": "Discharge short-circuit protection"
+   },
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge over/under-temperature"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET over-temperature protection"
+   },
+   {
+    "kind": "charge-high-temp",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge over/under-temperature"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET over-temperature protection"
+   },
+   {
+    "kind": "discharge-low-temp",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge over/under-temperature"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET over-temperature protection"
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge over/under-temperature"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET over-temperature protection"
+   },
+   {
+    "kind": "mosfet-high-temp",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "ambient and MOSFET over-temperature"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET over-temperature protection"
+   }
+  ],
+  "balancing": {
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 6,
+    "section": "05 BMS PROTECTION AND PERFORMANCE",
+    "printed": "Integrated; cell-unbalance alarm"
+   }
+  },
+  "alarmCodes": [
+   {
+    "code": "WARNING2 / 4",
+    "meaning": "Cell / pack low voltage",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING2 / 4 Cell / pack low voltage"
+    }
+   },
+   {
+    "code": "WARNING5",
+    "meaning": "Large cell-voltage difference",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING5 Large cell-voltage difference"
+    }
+   },
+   {
+    "code": "WARNING6",
+    "meaning": "Over-discharge",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING6 Over-discharge"
+    }
+   },
+   {
+    "code": "WARNING7",
+    "meaning": "Charging over-current",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING7 Charging over-current"
+    }
+   },
+   {
+    "code": "WARNING8 / 9",
+    "meaning": "Over-temperature / low temperature",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING8 / 9 Over-temperature / low temperature"
+    }
+   },
+   {
+    "code": "WARNING10",
+    "meaning": "Large temperature difference",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING10 Large temperature difference"
+    }
+   },
+   {
+    "code": "WARNING11",
+    "meaning": "Low SOC: 11–20% alarm; 0–10% protection",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING11 Low SOC: 11–20% alarm; 0–10% protection"
+    }
+   },
+   {
+    "code": "WARNING14",
+    "meaning": "External communication failure",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING14 External communication failure"
+    }
+   },
+   {
+    "code": "No display",
+    "meaning": "Cell or pack over-voltage (no buzzer)",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "No display Cell or pack over-voltage No buzzer"
+    }
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": 0,
+   "max": 55,
+   "unit": "°C",
+   "alt": "32 °F to 131 °F",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Charge temperature 0 °C to 55 °C"
+   }
+  },
+  "discharge": {
+   "min": -10,
+   "max": 55,
+   "unit": "°C",
+   "alt": "14 °F to 131 °F",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Discharge temperature −10 °C to 55 °C"
+   }
+  },
+  "storage": [
+   {
+    "min": -20,
+    "max": 55,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 1 month"
+    },
+    "alt": "−4 °F to 131 °F",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Storage temperature (up to 1 month)"
+    }
+   },
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended; up to 12 months"
+    },
+    "alt": "32 °F to 95 °F",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Storage temperature (recommended)"
+    }
+   }
+  ],
+  "heating": {
+   "present": false,
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 5,
+    "section": "04 CHARGING",
+    "printed": "not self-heated"
+   }
+  }
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 2,
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Max 2 batteries (210 Ah;"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Only matched BB72105A-Kit batteries of similar age, condition and firmware",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 7,
+     "section": "06 SYSTEM CONFIGURATION",
+     "printed": "Use only matched BB72105A-Kit batteries of similar age"
+    }
+   }
+  ],
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "bb72105a-kit-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Yes — Epoch Li-Ion app (iOS and"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  },
+  "firmwareUpdate": "ota-app"
+ },
+ "mechanical": {
+  "weight": {
+   "value": 132,
+   "unit": "lb",
+   "alt": "60 kg",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Weight 132 lb (60 kg)"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 21.7,
+    "unit": "in",
+    "alt": "550 mm",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H)"
+    }
+   },
+   "width": {
+    "value": 13.4,
+    "unit": "in",
+    "alt": "340 mm",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H)"
+    }
+   },
+   "height": {
+    "value": 9.9,
+    "unit": "in",
+    "alt": "250 mm",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H)"
+    }
+   }
+  },
+  "caseMaterial": "Stainless steel",
+  "terminals": {
+   "type": "M8 female",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Terminal type M8 female"
+   }
+  },
+  "ipRating": "IP67",
+  "enclosureNote": "dust-tight; temporary immersion (1 m, 30 min)",
+  "mountingOrientation": "Upright, unless Epoch documentation allows another orientation"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "min": 60,
+    "max": 90,
+    "unit": "%",
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 9,
+     "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+     "printed": "keep the state of charge between 60% and 90%"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "check SOC at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "source": {
+     "doc": "bb72105a-kit-ds-v01",
+     "page": 2,
+     "section": "01 PRODUCT OVERVIEW",
+     "printed": "Cycle life 3,500+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1642",
+   "status": "claimed",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Cell-level certifications UL 1642; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Cell-level certifications UL 1642; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "Product CE",
+   "status": "claimed",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Product CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Product CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UN 38.3",
+   "status": "claimed",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Transport UN 38.3"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "IP67 per IEC 60529",
+   "status": "claimed",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Enclosure IP67 per IEC 60529"
+   },
+   "scope": "battery"
+  }
+ ],
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "golf-cart"
+  ],
+  "notFor": [
+   "Cranking / starting-battery use (not a cranking-rated battery)"
+  ]
+ },
+ "packageContents": [
+  {
+   "item": "Battery"
+  },
+  {
+   "item": "72V 15A lithium charger"
+  },
+  {
+   "item": "Battery gauge"
+  },
+  {
+   "item": "12 V converter"
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "70.4 V nominal for 72V carts, custom carts and utility vehicles. Kit includes a 72V 15A charger; brackets and main fuse not included.",
+   "source": {
+    "doc": "bb72105a-kit-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "No number printed; tighten M8 hardware to the torque specified by Epoch",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Tighten the M8 terminal hardware to the torque"
+   },
+   "topic": "terminal torque"
+  },
+  {
+   "kind": "note",
+   "text": "Series connection not supported; parallel max 2 batteries",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Series connection Not supported — 72 V system"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "Integrated; cell-unbalance alarm",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 6,
+    "section": "05 BMS PROTECTION AND PERFORMANCE",
+    "printed": "Integrated; cell-unbalance alarm"
+   },
+   "topic": "balancing"
+  },
+  {
+   "kind": "note",
+   "text": "Buzzer and flashing gauge below 20% SOC",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 6,
+    "section": "05 BMS PROTECTION AND PERFORMANCE",
+    "printed": "Buzzer and flashing gauge below 20% SOC"
+   },
+   "topic": "low charge warning"
+  },
+  {
+   "kind": "note",
+   "text": "5.25 A (C/20) tail current",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Absorption end (tail current) 5.25 A C/20"
+   },
+   "topic": "absorption end"
+  },
+  {
+   "kind": "note",
+   "text": "About 7 h from empty with the included charger",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 5,
+    "section": "04 CHARGING",
+    "printed": "About 7 h from empty with the included charger"
+   },
+   "topic": "charge time"
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited manufacturer warranty",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "11-year limited manufacturer"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "72 V golf cart conversions and lithium replacement projects",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "72 V golf cart conversions and lithium replacement"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "Short-circuit hazard: never connect the terminals together",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 8,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Short-circuit hazard. Never connect the terminals"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Internal BMS does not replace a correctly rated external fuse or DC breaker",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 8,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "The internal BMS does not replace a correctly rated"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not bypass the BMS, force-charge a protected battery or defeat a low-temperature lockout",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 8,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Do not bypass the BMS, force-charge a protected battery"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Stop use if the battery is swollen, leaking, smoking, unusually hot or damaged",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 8,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Stop use if the battery is swollen, leaking, smoking"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Stop using lead-acid chargers unless specifically approved and programmed for LiFePO4",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Stop using lead-acid chargers unless they are"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not mix this battery with lead-acid batteries in the same bank",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 5,
+    "section": "04 CHARGING",
+    "printed": "Do not mix this battery with lead-acid batteries"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not hot-connect batteries; pre-charge large inverters where required",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 7,
+    "section": "06 SYSTEM CONFIGURATION",
+    "printed": "Do not hot-connect batteries"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge after each day's use, or at least once a week with occasional use; avoid falling below 20% SOC",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 5,
+    "section": "04 CHARGING",
+    "printed": "Charge after each day's use, or at least once a week"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Use the included charger; lead-acid chargers must not be used unless approved and programmed",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 5,
+    "section": "04 CHARGING",
+    "printed": "Use the included charger; lead-acid chargers must not"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Label shows model BB72105A-Kit; charger programmed for LiFePO4",
+   "source": {
+    "doc": "bb72105a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "charger programmed for LiFePO4"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 2999,
+  "reviews": 4,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "bb72105a-kit-ds-v01",
+  "bb72105a-kit-manual",
+  "bb72105a-kit-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I32",
+   "I40"
+  ]
+ }
+}

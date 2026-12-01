@@ -1,0 +1,758 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "12314-ECO",
+ "identity": {
+  "name": "12V 314Ah Eco",
+  "series": "Eco",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/12v-314ah-group-31-lifepo4-battery"
+ },
+ "chemistry": {
+  "cellConfiguration": "4S1P",
+  "source": {
+   "doc": "12314-eco-ds-v02",
+   "page": 3,
+   "section": "Electrical Specifications",
+   "printed": "Cell configuration 4S1P LiFePO4"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 12.8,
+   "unit": "V",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Nominal voltage 12.8 V"
+   }
+  },
+  "capacity": {
+   "value": 314,
+   "unit": "Ah",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Nominal capacity 314 Ah"
+   }
+  },
+  "energy": {
+   "value": 4.02,
+   "unit": "kWh",
+   "alt": "4,019 Wh",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Stored energy 4.02 kWh (4,019 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 10.0,
+   "max": 14.6,
+   "unit": "V",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Operating voltage range 10.0–14.6 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 14.6,
+   "unit": "V",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Maximum charge voltage 14.6 V"
+   }
+  },
+  "minimumVoltage": {
+   "value": 10.0,
+   "unit": "V",
+   "conditions": {
+    "text": "lower limit of operating voltage range"
+   },
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Operating voltage range 10.0–14.6 V"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 250,
+   "unit": "A",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Maximum continuous discharge"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 750,
+    "unit": "A",
+    "conditions": {
+     "durationS": 5
+    },
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 3,
+     "section": "Electrical Specifications",
+     "printed": "Peak discharge 750 A for up to 5 seconds"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Not a cranking battery."
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 250,
+   "unit": "A",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Maximum continuous charge"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 157,
+   "unit": "A",
+   "qualifier": "max",
+   "conditions": {
+    "text": "up to 50% of capacity"
+   },
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "157 A (up to 50% of capacity)"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "qualifier": "max",
+     "alt": "C/20 (15.7 A)",
+     "source": {
+      "doc": "12314-eco-ds-v02",
+      "page": 5,
+      "section": "Charging Settings & Temperature Protection",
+      "printed": "Absorption time ≤ C/20 (15.7 A) or 15 min"
+     }
+    },
+    "rule": "Until ≤ C/20 (15.7 A) or 15 min"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 5,
+     "section": "Charging Settings & Temperature Protection",
+     "printed": "Bulk / absorption 14.2–14.4 V"
+    },
+    "min": 14.2,
+    "max": 14.4,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 5,
+     "section": "Charging Settings & Temperature Protection",
+     "printed": "Float 13.3–13.6 V; off preferred"
+    },
+    "min": 13.3,
+    "max": 13.6,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 5,
+     "section": "Charging Settings & Temperature Protection",
+     "printed": "Re-bulk 13.2 V"
+    },
+    "value": 13.2,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 3,
+     "section": "Electrical Specifications",
+     "printed": "BMS high-voltage cutoff 14.6 V"
+    },
+    "value": 14.6,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 5,
+     "section": "Charging Settings & Temperature Protection",
+     "printed": "0 mV/°C (disabled)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 5,
+     "section": "Charging Settings & Temperature Protection",
+     "printed": "Equalization Disabled"
+    }
+   }
+  },
+  "chargerType": "Programmed LiFePO4 profile chargers, inverter chargers, converters, solar controllers, DC-to-DC chargers"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "Blocked below 0 °C / 32 °F"
+    },
+    "trigger": {
+     "value": 0,
+     "unit": "°C",
+     "alt": "32 °F",
+     "source": {
+      "doc": "12314-eco-ds-v02",
+      "page": 4,
+      "section": "Mechanical & Environmental",
+      "printed": "Blocked below 0 °C / 32 °F"
+     }
+    },
+    "behavior": "Blocks charging below 0 °C / 32 °F; no internal heater"
+   },
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Overcharge Disconnects or limits operation"
+    },
+    "behavior": "Overcharge: disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Over-discharge Disconnects or limits operation"
+    },
+    "behavior": "Over-discharge: disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Protects against sustained loads above the ratings"
+    },
+    "behavior": "Protects against sustained loads above the ratings"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Short circuit Rapid protective cutoff"
+    },
+    "behavior": "Rapid protective cutoff"
+   },
+   {
+    "kind": "ambient-temp",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Disconnects outside the operating range"
+    },
+    "behavior": "Disconnects outside the operating range; high-temperature reconnect at 50 °C / 122 °F"
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": 0,
+   "max": 55,
+   "unit": "°C",
+   "alt": "32 to 131 °F",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Charge temperature 0 to 55 °C / 32 to 131 °F"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 60,
+   "unit": "°C",
+   "alt": "−4 to 140 °F",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Discharge temperature −20 to 60 °C / −4 to 140 °F"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended"
+    },
+    "alt": "32 to 95 °F",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "Storage temperature 0 to 35 °C / 32 to 95 °F, recommended"
+    }
+   }
+  ],
+  "heating": {
+   "present": false,
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Self-heating No"
+   }
+  }
+ },
+ "configuration": {
+  "series": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Series connection Maximum 4 batteries"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 16,
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Parallel connection Maximum 16 batteries"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use only matched batteries of the same age, condition and state of charge",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 7,
+     "section": "System Configurations",
+     "printed": "Use only matched 12314-ECO batteries of the same age"
+    }
+   }
+  ]
+ },
+ "communication": {
+  "bluetooth": {
+   "present": false,
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Bluetooth No — use an external battery monitor"
+   }
+  }
+ },
+ "mechanical": {
+  "weight": {
+   "value": 57,
+   "unit": "lb",
+   "alt": "25.85 kg",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Weight 57 lb / 25.85 kg"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "min": 8,
+    "max": 12,
+    "unit": "N·m",
+    "alt": "71–106 in-lb",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "Terminal torque 8–12 Nm (71–106 in-lb)"
+    }
+   },
+   "type": "M8 female",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Terminals M8 female"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 13.75,
+    "unit": "in",
+    "conditions": {
+     "text": "overall"
+    },
+    "alt": "349 mm",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "Overall: 13.75 in L × 7.63 in W × 10 in H"
+    }
+   },
+   "width": {
+    "value": 7.63,
+    "unit": "in",
+    "alt": "194 mm",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "Overall: 13.75 in L × 7.63 in W × 10 in H"
+    }
+   },
+   "height": {
+    "value": 10,
+    "unit": "in",
+    "conditions": {
+     "text": "overall"
+    },
+    "alt": "254 mm",
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "Overall: 13.75 in L × 7.63 in W × 10 in H"
+    }
+   }
+  },
+  "caseMaterial": "ABS and PC blend",
+  "flammabilityRating": "UL94-V0",
+  "ipRating": "IP54",
+  "enclosureNote": "Dust-protected and splash resistant; not waterproof, not submersible",
+  "mountingOrientation": "Upright, unless Epoch documentation for this model allows otherwise",
+  "caseGroup": "BCI Group 31"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "value": 50,
+    "unit": "%",
+    "qualifier": "approx",
+    "conditions": {
+     "text": "long-term storage"
+    },
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 9,
+     "section": "Safety, Storage & Commissioning",
+     "printed": "keep about 50% state of charge"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Check state of charge at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 4500,
+    "source": {
+     "doc": "12314-eco-ds-v02",
+     "page": 3,
+     "section": "Electrical Specifications",
+     "printed": "Cycle life 4,500+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1642",
+   "status": "claimed",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Cell certification UL 1642 (cells)"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "UL 9540A",
+   "status": "claimed",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Thermal runaway testing UL 9540A (cells)"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Battery certification IEC 62619:2022"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "CE, RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Compliance marks CE, RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UN 38.3, Class 9",
+   "status": "claimed",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Transport UN 38.3, Class 9"
+   },
+   "scope": "transport"
+  }
+ ],
+ "warranty": {
+  "group": "eco",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "marine-house",
+   "rv-van",
+   "solar-home"
+  ],
+  "notFor": [
+   "Cranking/starting use (not a cranking battery); submersion (not submersible)"
+  ]
+ },
+ "components": [
+  {
+   "name": "BMS: 250 A smart BMS; 750 A for up to 5 s surge; 20+ safety features",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 2,
+    "section": "Overview",
+    "printed": "250 A smart BMS"
+   }
+  },
+  {
+   "name": "Cells: prismatic LiFePO4, 4S1P",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Prismatic LiFePO4, 4S1P"
+   }
+  },
+  {
+   "name": "Main fuse: place as close as practical to the battery positive terminal",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 7,
+    "section": "System Configurations",
+    "printed": "Place the main fuse as close as practical"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "text": "Series max 4; parallel max 16; matched batteries; max configuration 4S16P",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Maximum configuration 4S16P, matched batteries"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "6-year manufacturer warranty; register within 90 days of purchase",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Warranty 6-year manufacturer warranty; register"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Victron SmartShunt 500A/50mV sold by Epoch (shunt-based monitor)",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 6,
+    "section": "Protection, Monitoring & Runtime",
+    "printed": "Victron SmartShunt 500A/50mV sold by Epoch"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "RV solar, off-grid, marine house power and 12V battery banks",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 1,
+    "section": "Cover",
+    "printed": "battery for RV solar, off-grid, marine house power"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "750 A rating is a short-duration peak of up to 5 seconds only; do not design continuous loads above 250 A",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 1,
+    "section": "Cover",
+    "printed": "The 750 A rating is a short-duration peak of up to 5"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Series banks above 12V can exceed touch-safe voltages; max 4 series, 16 parallel",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 8,
+    "section": "Battery Bank Wiring",
+    "printed": "Series banks above 12V can exceed touch-safe voltages."
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never reverse polarity or connect positive and negative terminals with a conductor",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Never reverse polarity or connect the positive and negative"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never open the case: cells and BMS are not user-serviceable",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Never open the case"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not hot-connect batteries; pre-charge large inverters where required",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 8,
+    "section": "Battery Bank Wiring",
+    "printed": "Do not hot-connect batteries."
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Use only LiFePO4-compatible charging with equalization disabled",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Use only LiFePO4-compatible charging with equalization"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Confirm polarity with a multimeter and torque terminals to 8–12 Nm (71–106 in-lb)",
+   "source": {
+    "doc": "12314-eco-ds-v02",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Confirm polarity with a multimeter and torque terminals"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 849,
+  "reviews": 9,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "12314-eco-ds-v02",
+  "12314-eco-manual-v02",
+  "12314-eco-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I24"
+  ]
+ }
+}

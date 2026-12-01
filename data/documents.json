@@ -1,0 +1,2764 @@
+[
+ {
+  "id": "article-inverter-shutdown-2026-06-22",
+  "kind": "article",
+  "title": "Why your lithium battery shuts down when connected to an inverter",
+  "url": "https://www.epochbatteries.com/pages/why-your-lithium-battery-shuts-down-when-connected-to-an-inverter",
+  "issued": "2026-06-22",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "article-parallel-startup-2026-06-22",
+  "kind": "article",
+  "title": "Article: parallel startup (2026-06-22)",
+  "url": "https://www.epochbatteries.com/pages/why-parallel-lithium-batteries-shut-down-on-startup",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "epoch-about",
+  "kind": "article",
+  "title": "About page",
+  "url": "https://www.epochbatteries.com/pages/about-us",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "epoch-coll",
+  "kind": "article",
+  "title": "12V collection page",
+  "url": "https://www.epochbatteries.com/collections/12v-lithium-batteries",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "epoch-panbo",
+  "kind": "article",
+  "title": "Panbo review",
+  "url": "https://panbo.com/epoch-batteries-elegant-drop-in-lifepo4/",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "epoch-res",
+  "kind": "article",
+  "title": "Resources page",
+  "url": "https://www.epochbatteries.com/resources",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12100-eco-ds-v02",
+  "kind": "datasheet",
+  "title": "Technical Data Sheet: 12V 100Ah LiFePO4 Battery (Eco Series, Model 12100-ECO)",
+  "skus": [
+   "12100-ECO"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12100-ECO_Technical_Data_Sheet_V02.pdf?v=1791010009",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-10-01",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-06-20",
+    "note": "Initial release"
+   },
+   {
+    "revision": "V02",
+    "date": "2026-10-01",
+    "note": "New document format; specs reconciled with product page and V01 manual; storage check every 3 months; 50 °C high-temp reconnect added"
+   }
+  ],
+  "sections": [
+   {
+    "title": "Overview",
+    "page": 2
+   },
+   {
+    "title": "Electrical Ratings",
+    "page": 3
+   },
+   {
+    "title": "Mechanical & Environmental",
+    "page": 4
+   },
+   {
+    "title": "Charger Settings & Temperature Protection",
+    "page": 5
+   },
+   {
+    "title": "Protection, Monitoring & Runtime",
+    "page": 6
+   },
+   {
+    "title": "12V System & Bank Tables",
+    "page": 7
+   },
+   {
+    "title": "Series & Series-Parallel",
+    "page": 8
+   },
+   {
+    "title": "Storage, Compliance & Service",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "12105a-h-ds-v02",
+  "kind": "datasheet",
+  "title": "ESSENTIAL SERIES 12V 105Ah HEATED BLUETOOTH LiFePO4 BATTERY - Technical Data Sheet",
+  "skus": [
+   "12105A-H"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12105A-H_Technical_Data_Sheet-3-1.pdf?v=1790661485",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-09-27",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-06-20",
+    "note": "Initial release."
+   },
+   {
+    "revision": "V02",
+    "date": "2026-09-27",
+    "note": "New document format; specifications reconciled with product page and V01 documents; recommended discharge 52.5 A (was 80 A)"
+   }
+  ],
+  "sections": [
+   {
+    "title": "01 Product Overview",
+    "page": 2
+   },
+   {
+    "title": "02 Electrical Specifications",
+    "page": 3
+   },
+   {
+    "title": "03 Mechanical and Installation",
+    "page": 4
+   },
+   {
+    "title": "04 Charging and Thermal Management",
+    "page": 5
+   },
+   {
+    "title": "05 BMS Protection and Performance",
+    "page": 6
+   },
+   {
+    "title": "06 System Configuration",
+    "page": 7
+   },
+   {
+    "title": "07 Safety, Storage and Compliance",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "12172a-dp-ds-v01",
+  "kind": "datasheet",
+  "title": "12V 172Ah LiFePO4 Battery Technical Data Sheet",
+  "skus": [
+   "12172A-DP"
+  ],
+  "revision": "V01",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12172A-DP_Technical_Data_Sheet_V01.pdf?v=1791024226",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-10-01",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V00",
+    "date": "2026-06-20",
+    "note": "Initial release."
+   },
+   {
+    "revision": "V01",
+    "date": "2026-10-01",
+    "note": "New document format; specs reconciled with product page and V00 manual/datasheet; absorption end condition, 15.0 V max input rating, 3-month storage check and 4P energy figure clarified."
+   }
+  ],
+  "sections": [
+   {
+    "title": "Master Ratings",
+    "page": 1
+   },
+   {
+    "title": "Overview",
+    "page": 2
+   },
+   {
+    "title": "Electrical Specifications",
+    "page": 3
+   },
+   {
+    "title": "Mechanical & Environmental",
+    "page": 4
+   },
+   {
+    "title": "Charging Settings & Temperature Protection",
+    "page": 5
+   },
+   {
+    "title": "Protection, Monitoring & Runtime",
+    "page": 6
+   },
+   {
+    "title": "System Configurations",
+    "page": 7
+   },
+   {
+    "title": "Parallel Banks & Dual-Purpose Layout",
+    "page": 8
+   },
+   {
+    "title": "Safety, Storage & Commissioning",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "12300a-h-ds-v02",
+  "kind": "datasheet",
+  "title": "Essential Series 12V 300Ah Heated Bluetooth LiFePO4 Battery Technical Data Sheet",
+  "skus": [
+   "12300A-H"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12300A-H_Technical_Data_Sheet-4.pdf?v=1790661960",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-09-27",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-06-20",
+    "note": "Initial release."
+   },
+   {
+    "revision": "V02",
+    "date": "2026-09-27",
+    "note": "Specs reconciled; recommended discharge 150 A (was 100 A); recommended charge 100 A (was 50 A); compliance updated; storage SOC check every 3 months."
+   }
+  ],
+  "sections": [
+   {
+    "title": "01 Product Overview",
+    "page": 2
+   },
+   {
+    "title": "02 Electrical Specifications",
+    "page": 3
+   },
+   {
+    "title": "03 Mechanical and Installation",
+    "page": 4
+   },
+   {
+    "title": "04 Charging and Thermal Management",
+    "page": 5
+   },
+   {
+    "title": "05 BMS Protection and Performance",
+    "page": 6
+   },
+   {
+    "title": "06 System Configuration",
+    "page": 7
+   },
+   {
+    "title": "07 Safety, Storage and Compliance",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "12314-eco-ds-v02",
+  "kind": "datasheet",
+  "title": "12V 314Ah LiFePO4 Battery - Eco Series Technical Data Sheet",
+  "skus": [
+   "12314-ECO"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12314-ECO_Technical_Data_Sheet_V02.pdf?v=1791010986",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-10-01",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-06-20",
+    "note": "Initial release."
+   },
+   {
+    "revision": "V02",
+    "date": "2026-10-01",
+    "note": "New document format; specs reconciled with product page and V01 manual; storage check every 3 months; bank energy as 12.8 V x Ah."
+   }
+  ],
+  "sections": [
+   {
+    "title": "Cover",
+    "page": 1
+   },
+   {
+    "title": "Overview",
+    "page": 2
+   },
+   {
+    "title": "Electrical Specifications",
+    "page": 3
+   },
+   {
+    "title": "Mechanical & Environmental",
+    "page": 4
+   },
+   {
+    "title": "Charging Settings & Temperature Protection",
+    "page": 5
+   },
+   {
+    "title": "Protection, Monitoring & Runtime",
+    "page": 6
+   },
+   {
+    "title": "System Configurations",
+    "page": 7
+   },
+   {
+    "title": "Battery Bank Wiring",
+    "page": 8
+   },
+   {
+    "title": "Safety, Storage & Commissioning",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "12334a-h-ds-v02",
+  "kind": "datasheet",
+  "title": "ESSENTIAL SERIES 12V 334Ah HEATED BLUETOOTH LiFePO4 BATTERY",
+  "skus": [
+   "12334A-H"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12334A-H_Technical_Data_Sheet_V02.pdf?v=1790668595",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-09-27",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-06-20",
+    "note": "Initial release."
+   },
+   {
+    "revision": "V02",
+    "date": "2026-09-27",
+    "note": "New document format; specs reconciled with product page and V01; 167 A (0.5C) recommended charge/discharge current added; heating logic, shunt, PIN and lid labels added; storage check at least every 3 months."
+   }
+  ],
+  "sections": [
+   {
+    "title": "MASTER RATINGS AT 25 °C UNLESS NOTED",
+    "page": 1
+   },
+   {
+    "title": "01 PRODUCT OVERVIEW",
+    "page": 2
+   },
+   {
+    "title": "02 ELECTRICAL SPECIFICATIONS",
+    "page": 3
+   },
+   {
+    "title": "03 MECHANICAL AND INSTALLATION",
+    "page": 4
+   },
+   {
+    "title": "04 CHARGING AND THERMAL MANAGEMENT",
+    "page": 5
+   },
+   {
+    "title": "05 BMS PROTECTION AND PERFORMANCE",
+    "page": 6
+   },
+   {
+    "title": "06 SYSTEM CONFIGURATION",
+    "page": 7
+   },
+   {
+    "title": "06 SYSTEM CONFIGURATION",
+    "page": 8
+   },
+   {
+    "title": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "12334a-mc-ds-rev8",
+  "kind": "datasheet",
+  "title": "12V 334Ah LiFePO4 Battery Technical Data Sheet (Model 12334A-MC)",
+  "skus": [
+   "12334A-MC"
+  ],
+  "revision": "Rev8",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12334A-MC_Technical_Data_Sheet_Rev8.pdf?v=1790849242",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-10-01",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "Rev 7",
+    "note": "Previous user manual. Date printed as 2026-07 with no day."
+   },
+   {
+    "revision": "Rev 8",
+    "date": "2026-10-01",
+    "note": "New document set (user manual, technical data sheet, spec sheet); reconciled with the product page."
+   }
+  ],
+  "sections": [
+   {
+    "title": "OVERVIEW",
+    "page": 2
+   },
+   {
+    "title": "ELECTRICAL SPECIFICATIONS",
+    "page": 3
+   },
+   {
+    "title": "MECHANICAL & ENVIRONMENTAL",
+    "page": 4
+   },
+   {
+    "title": "CHARGING",
+    "page": 5
+   },
+   {
+    "title": "PROTECTION & PLANNING",
+    "page": 6
+   },
+   {
+    "title": "SYSTEM CONFIGURATIONS",
+    "page": 7
+   },
+   {
+    "title": "PARALLEL BANKS & VICTRON CAN",
+    "page": 8
+   },
+   {
+    "title": "SAFETY",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "12460a-h-ds-v02",
+  "kind": "datasheet",
+  "title": "Essential Series 12V 460Ah Heated Bluetooth LiFePO4 Battery",
+  "skus": [
+   "12460A-H"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12460A-H_Technical_Data_Sheet_V02.pdf?v=1790666200",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-09-27",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-06-20",
+    "note": "Initial release."
+   },
+   {
+    "revision": "V02",
+    "date": "2026-09-27",
+    "note": "New format; specs reconciled with product page and V01; 138 A (0.3C) recommended current added; compliance and heating/shunt/PIN details updated."
+   }
+  ],
+  "sections": [
+   {
+    "title": "01 Product Overview",
+    "page": 2
+   },
+   {
+    "title": "02 Electrical Specifications",
+    "page": 3
+   },
+   {
+    "title": "03 Mechanical and Installation",
+    "page": 4
+   },
+   {
+    "title": "04 Charging and Thermal Management",
+    "page": 5
+   },
+   {
+    "title": "05 BMS Protection and Performance",
+    "page": 6
+   },
+   {
+    "title": "06 System Configuration",
+    "page": 7
+   },
+   {
+    "title": "07 Safety, Storage and Compliance",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "1250a-es-ds-v03",
+  "kind": "datasheet",
+  "title": "12V 50Ah Essential Series LiFePO4 Battery",
+  "skus": [
+   "1250A-ES"
+  ],
+  "revision": "V03",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_1250A-ES_Technical_Data_Sheet_V03.pdf?v=1792619998",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-10-21",
+  "pages": 4,
+  "revisionHistory": [
+   {
+    "revision": "V03",
+    "date": "2026-10-21",
+    "note": "Exterior dimensions corrected to 9 x 6 x 8.5 in overall, terminals included; BCI Group 22NF reference removed"
+   },
+   {
+    "revision": "V02",
+    "note": "Dimensions revised; V02 had listed 9 x 5 5/8 x 8 1/4 in (8 5/8 in with terminal bolts). V01 listed 7.7 x 6.5 x 6.9 in"
+   }
+  ],
+  "sections": [
+   {
+    "title": "Applications",
+    "page": 1
+   },
+   {
+    "title": "Dimensions",
+    "page": 1
+   },
+   {
+    "title": "Specifications",
+    "page": 1
+   },
+   {
+    "title": "VOLTAGE AND CAPACITY",
+    "page": 2
+   },
+   {
+    "title": "CURRENT RATINGS",
+    "page": 2
+   },
+   {
+    "title": "SERIES AND PARALLEL CONFIGURATION",
+    "page": 2
+   },
+   {
+    "title": "DIMENSIONS AND WEIGHT",
+    "page": 2
+   },
+   {
+    "title": "MECHANICAL AND ENVIRONMENTAL",
+    "page": 3
+   },
+   {
+    "title": "RECOMMENDED CHARGING SETTINGS",
+    "page": 3
+   },
+   {
+    "title": "PROTECTION AND COMPLIANCE",
+    "page": 3
+   },
+   {
+    "title": "Runtime planning",
+    "page": 4
+   },
+   {
+    "title": "Series and parallel configurations",
+    "page": 4
+   },
+   {
+    "title": "Bluetooth monitoring",
+    "page": 4
+   },
+   {
+    "title": "Revision history",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "24230a-h-ds-v02",
+  "kind": "datasheet",
+  "title": "Epoch 24V 230Ah Heated Bluetooth LiFePO4 Battery Technical Data Sheet",
+  "skus": [
+   "24230A-H"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_24230A-H_Technical_Data_Sheet_V02.pdf?v=1790668595",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-09-27",
+  "pages": 8,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-06-20",
+    "note": "Initial release."
+   },
+   {
+    "revision": "V02",
+    "date": "2026-09-27",
+    "note": "New document format; specs reconciled with product page and V01 documents. Recommended charge/discharge current 115 A (0.5C), replacing the 100 A charge setting. Heating logic, shunt, PIN and lid labels added. Storage check at least every 3 months."
+   }
+  ],
+  "sections": [
+   {
+    "title": "01 Product Overview",
+    "page": 2
+   },
+   {
+    "title": "02 Electrical Specifications",
+    "page": 3
+   },
+   {
+    "title": "03 Mechanical and Installation",
+    "page": 4
+   },
+   {
+    "title": "04 Charging and Thermal Management",
+    "page": 5
+   },
+   {
+    "title": "05 BMS Protection and Performance",
+    "page": 6
+   },
+   {
+    "title": "06 System Configuration",
+    "page": 7
+   },
+   {
+    "title": "07 Safety, Storage and Compliance",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "3650a-h-ds-v02",
+  "kind": "datasheet",
+  "title": "36V 50Ah Heated Bluetooth LiFePO4 Battery, Model 3650A-H, Essential Series Technical Data Sheet",
+  "skus": [
+   "3650A-H"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_3650A-H_Technical_Data_Sheet_V02.pdf?v=1791006372",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-09-27",
+  "pages": 8,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "note": "Previous data sheet. Undated."
+   },
+   {
+    "revision": "V02",
+    "date": "2026-09-27",
+    "note": "New document set; specs reconciled with product page and previous data sheet. Continuous charge 50 A per product label; recommended charge and discharge 25 A (0.5C); heating logic, shunt, PIN and lid labels added."
+   }
+  ],
+  "sections": [
+   {
+    "title": "01 PRODUCT OVERVIEW",
+    "page": 2
+   },
+   {
+    "title": "02 ELECTRICAL SPECIFICATIONS",
+    "page": 3
+   },
+   {
+    "title": "03 MECHANICAL AND INSTALLATION",
+    "page": 4
+   },
+   {
+    "title": "04 CHARGING AND THERMAL MANAGEMENT",
+    "page": 5
+   },
+   {
+    "title": "05 BMS PROTECTION AND PERFORMANCE",
+    "page": 6
+   },
+   {
+    "title": "06 SYSTEM CONFIGURATION",
+    "page": 7
+   },
+   {
+    "title": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "48125a-comm-ds-v01",
+  "kind": "datasheet",
+  "title": "48V 125Ah LiFePO4 BATTERY",
+  "skus": [
+   "48125A-COMM"
+  ],
+  "revision": "V01",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_48125A-COMM_Technical_Data_Sheet_V01.pdf?v=1792092969",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-10-15",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-10-15",
+    "note": "First release: user manual, technical data sheet and spec sheet for the 48125A-COMM."
+   }
+  ],
+  "sections": [
+   {
+    "title": "Cover / Master ratings",
+    "page": 1
+   },
+   {
+    "title": "Overview",
+    "page": 2
+   },
+   {
+    "title": "Electrical specifications",
+    "page": 3
+   },
+   {
+    "title": "Mechanical & environmental",
+    "page": 4
+   },
+   {
+    "title": "Charging settings & temperature protection",
+    "page": 5
+   },
+   {
+    "title": "Protection, monitoring & runtime",
+    "page": 6
+   },
+   {
+    "title": "System configurations / 48V system & bank tables",
+    "page": 7
+   },
+   {
+    "title": "Parallel banks & Victron CAN",
+    "page": 8
+   },
+   {
+    "title": "Safety, storage & commissioning",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "b36100a-a-ds-v02",
+  "kind": "datasheet",
+  "title": "Marine Trolling Motor Battery 36V 100Ah Heated Bluetooth LiFePO4 Battery (Technical Data Sheet)",
+  "skus": [
+   "B36100A-A"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_B36100A-A_Technical_Data_Sheet_V02.pdf?v=1791037547",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-10-03",
+  "pages": 8,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "note": "Undated. Previous data sheet (B36100A)."
+   },
+   {
+    "revision": "V02",
+    "date": "2026-10-03",
+    "note": "New document set for B36100A-A; specifications reconciled with product page and previous data sheet."
+   }
+  ],
+  "sections": [
+   {
+    "title": "01 PRODUCT OVERVIEW",
+    "page": 2
+   },
+   {
+    "title": "02 ELECTRICAL SPECIFICATIONS",
+    "page": 3
+   },
+   {
+    "title": "03 MECHANICAL AND INSTALLATION",
+    "page": 4
+   },
+   {
+    "title": "04 CHARGING AND THERMAL MANAGEMENT",
+    "page": 5
+   },
+   {
+    "title": "05 BMS PROTECTION AND PERFORMANCE",
+    "page": 6
+   },
+   {
+    "title": "06 SYSTEM CONFIGURATION",
+    "page": 7
+   },
+   {
+    "title": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "bb38100a-kit-ds-v01",
+  "kind": "datasheet",
+  "title": "Epoch Batteries Technical Data Sheet: BIG BOX SERIES 36V 100Ah Golf Cart Lithium Battery Kit",
+  "skus": [
+   "BB38100A-Kit"
+  ],
+  "revision": "V01",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB38100A-Kit_Technical_Data_Sheet.pdf?v=1790853691",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-09-28",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-09-28",
+    "note": "Initial release; specifications reconciled with the product page and the battery user manual."
+   }
+  ],
+  "sections": [
+   {
+    "title": "01 PRODUCT OVERVIEW",
+    "page": 2
+   },
+   {
+    "title": "02 ELECTRICAL SPECIFICATIONS",
+    "page": 3
+   },
+   {
+    "title": "03 MECHANICAL AND INSTALLATION",
+    "page": 4
+   },
+   {
+    "title": "04 CHARGING",
+    "page": 5
+   },
+   {
+    "title": "05 BMS PROTECTION AND PERFORMANCE",
+    "page": 6
+   },
+   {
+    "title": "06 SYSTEM CONFIGURATION",
+    "page": 7
+   },
+   {
+    "title": "07 WARNINGS AND ALARM CODES",
+    "page": 8
+   },
+   {
+    "title": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "bb51105a-kit-ds-v02",
+  "kind": "datasheet",
+  "title": "Big Box Series 48V 105Ah Golf Cart Lithium Battery Kit — Technical Data Sheet",
+  "skus": [
+   "BB51105A-Kit"
+  ],
+  "revision": "V02",
+  "issued": "2026-09-28",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB51105A-Kit_Technical_Data_Sheet_V02.pdf?v=1790759296",
+  "retrieved": "2026-11-30",
+  "pages": 9,
+  "status": "current",
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-09-28",
+    "note": "Initial release"
+   },
+   {
+    "revision": "V02",
+    "date": "2026-09-28",
+    "note": "Product render; 12 V converter figures, rating and wire colors added"
+   }
+  ],
+  "related": [
+   "User Manual (Letter and 5x7)",
+   "Product Spec Sheet",
+   "Safety Data Sheet",
+   "11-year warranty terms"
+  ],
+  "sections": [
+   {
+    "title": "Cover",
+    "page": 1
+   },
+   {
+    "number": "01",
+    "title": "Product",
+    "page": 2
+   },
+   {
+    "number": "02",
+    "title": "Electrical",
+    "page": 3
+   },
+   {
+    "number": "03",
+    "title": "Mechanical and Installation",
+    "page": 4
+   },
+   {
+    "number": "04",
+    "title": "Charging and 12 V Converter",
+    "page": 5
+   },
+   {
+    "number": "05",
+    "title": "BMS Protection and Performance",
+    "page": 6
+   },
+   {
+    "number": "06",
+    "title": "System Configuration",
+    "page": 7
+   },
+   {
+    "number": "07",
+    "title": "Warnings and Alarm Codes",
+    "page": 8
+   },
+   {
+    "number": "08",
+    "title": "Safety, Storage and Compliance",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "bb51105a_mini-kit-1-ds-v01",
+  "kind": "datasheet",
+  "title": "48V 105Ah MINI GOLF CART LITHIUM BATTERY KIT - Technical Data Sheet",
+  "skus": [
+   "BB51105A_MINI-kit-1"
+  ],
+  "revision": "V01",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB51105A_MINI-kit-1_Technical_Data_Sheet.pdf?v=1790778105",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-09-28",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-09-28",
+    "note": "Initial release; specs reconciled with product page and battery user manual"
+   }
+  ],
+  "sections": [
+   {
+    "title": "01 Product Overview",
+    "page": 2
+   },
+   {
+    "title": "02 Electrical Specifications",
+    "page": 3
+   },
+   {
+    "title": "03 Mechanical and Installation",
+    "page": 4
+   },
+   {
+    "title": "04 Charging",
+    "page": 5
+   },
+   {
+    "title": "05 BMS Protection and Performance",
+    "page": 6
+   },
+   {
+    "title": "06 System Configuration",
+    "page": 7
+   },
+   {
+    "title": "07 Warnings and Alarm Codes",
+    "page": 8
+   },
+   {
+    "title": "08 Safety, Storage and Compliance",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "bb5165a-kit-1-ds-v01",
+  "kind": "datasheet",
+  "title": "48V 65Ah GOLF CART LITHIUM BATTERY KIT",
+  "skus": [
+   "BB5165A-Kit-1"
+  ],
+  "revision": "V01",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB5165A-Kit-1_Technical_Data_Sheet.pdf?v=1790852351",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-09-28",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-09-28",
+    "note": "Initial release; specifications reconciled with the product page and the battery user manual."
+   }
+  ],
+  "sections": [
+   {
+    "title": "Cover",
+    "page": 1
+   },
+   {
+    "title": "01 PRODUCT OVERVIEW",
+    "page": 2
+   },
+   {
+    "title": "02 ELECTRICAL SPECIFICATIONS",
+    "page": 3
+   },
+   {
+    "title": "03 MECHANICAL AND INSTALLATION",
+    "page": 4
+   },
+   {
+    "title": "04 CHARGING",
+    "page": 5
+   },
+   {
+    "title": "05 BMS PROTECTION AND PERFORMANCE",
+    "page": 6
+   },
+   {
+    "title": "06 SYSTEM CONFIGURATION",
+    "page": 7
+   },
+   {
+    "title": "07 WARNINGS AND ALARM CODES",
+    "page": 8
+   },
+   {
+    "title": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "bb72105a-kit-ds-v01",
+  "kind": "datasheet",
+  "title": "BIG BOX SERIES 72V 105Ah GOLF CART LITHIUM BATTERY KIT",
+  "skus": [
+   "BB72105A-Kit"
+  ],
+  "revision": "V01",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB72105A-Kit_Technical_Data_Sheet.pdf?v=1790855360",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-09-28",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-09-28",
+    "note": "Initial release; specifications reconciled with the product page and the battery user manual."
+   }
+  ],
+  "sections": [
+   {
+    "title": "01 PRODUCT OVERVIEW",
+    "page": 2
+   },
+   {
+    "title": "02 ELECTRICAL SPECIFICATIONS",
+    "page": 3
+   },
+   {
+    "title": "03 MECHANICAL AND INSTALLATION",
+    "page": 4
+   },
+   {
+    "title": "04 CHARGING",
+    "page": 5
+   },
+   {
+    "title": "05 BMS PROTECTION AND PERFORMANCE",
+    "page": 6
+   },
+   {
+    "title": "06 SYSTEM CONFIGURATION",
+    "page": 7
+   },
+   {
+    "title": "07 WARNINGS AND ALARM CODES",
+    "page": 8
+   },
+   {
+    "title": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "c12460a-a-ds-v03",
+  "kind": "datasheet",
+  "title": "Elite Series V2-T 12V 460Ah LiFePO4 Battery, Model C12460A-A Technical Data Sheet",
+  "skus": [
+   "C12460A-A"
+  ],
+  "revision": "V03",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C12460A-A_Technical_Data_Sheet_V03.pdf?v=1792706098",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-10-22",
+  "pages": 10,
+  "revisionHistory": [
+   {
+    "revision": "C28YM",
+    "date": "2026-03-18",
+    "note": "Installation Manual, initial controlled issue."
+   },
+   {
+    "revision": "V02",
+    "date": "2026-09-27",
+    "note": "New document set; specs reconciled with the technical bulletin, product page and FCC report."
+   },
+   {
+    "revision": "V03",
+    "date": "2026-10-22",
+    "note": "Peak discharge rating changed to 500 A for up to 10 s (was 30 s); 1,300 A for 1 s rating removed."
+   }
+  ],
+  "sections": [
+   {
+    "title": "01 Product Overview",
+    "page": 2
+   },
+   {
+    "title": "02 Electrical Specifications",
+    "page": 3
+   },
+   {
+    "title": "03 Mechanical and Installation",
+    "page": 4
+   },
+   {
+    "title": "04 Charging and Thermal Management",
+    "page": 5
+   },
+   {
+    "title": "05 BMS Protection and Performance",
+    "page": 6
+   },
+   {
+    "title": "06 System Configuration",
+    "page": 7
+   },
+   {
+    "title": "06 System Configuration",
+    "page": 8
+   },
+   {
+    "title": "07 Communications and Fuse",
+    "page": 9
+   },
+   {
+    "title": "08 Safety, Storage and Compliance",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "c12460a-ds-v02",
+  "kind": "datasheet",
+  "title": "C12460A Technical Data Sheet",
+  "skus": [
+   "C12460A"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C12460A_Technical_Data_Sheet_V02.pdf?v=1791014442",
+  "retrieved": "2026-11-30",
+  "status": "current",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2024-12-11",
+    "note": "User Guide C12460A; Elite Series data sheet and quick spec sheet"
+   },
+   {
+    "revision": "V02",
+    "date": "2026-10-03",
+    "note": "New document set; specs reconciled with product page, firmware/setup page and Battery System Confirmation (2024-11-27); recommended continuous current 230 A (0.5C)"
+   }
+  ],
+  "sections": [
+   {
+    "title": "Cover",
+    "page": 1
+   },
+   {
+    "title": "01 OVERVIEW",
+    "page": 2
+   },
+   {
+    "title": "02 ELECTRICAL RATINGS",
+    "page": 3
+   },
+   {
+    "title": "03 MECHANICAL",
+    "page": 4
+   },
+   {
+    "title": "04 CHARGING AND HEATING",
+    "page": 5
+   },
+   {
+    "title": "05 PROTECTION AND RUNTIME",
+    "page": 6
+   },
+   {
+    "title": "06 COMMUNICATION AND DIP SWITCHES",
+    "page": 7
+   },
+   {
+    "title": "07 SYSTEM CONFIGURATIONS",
+    "page": 8
+   },
+   {
+    "title": "08 SAFETY, COMPLIANCE AND REVISION",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "c24230a-a-ds-v02",
+  "kind": "datasheet",
+  "title": "24V 230Ah V2-T ELITE LiFePO4 BATTERY Technical Data Sheet",
+  "skus": [
+   "C24230A-A"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C24230A-A_Technical_Data_Sheet_V02.pdf?v=1791025453",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-10-03",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "note": "Elite Series V2-T installation manual (controlled issue)"
+   },
+   {
+    "revision": "V02",
+    "date": "2026-10-03",
+    "note": "New document set for the C24230A-A, built from the manual values published on the product page"
+   }
+  ],
+  "sections": [
+   {
+    "title": "01 OVERVIEW",
+    "page": 2
+   },
+   {
+    "title": "02 ELECTRICAL RATINGS",
+    "page": 3
+   },
+   {
+    "title": "03 MECHANICAL",
+    "page": 4
+   },
+   {
+    "title": "04 CHARGING AND HEATING",
+    "page": 5
+   },
+   {
+    "title": "05 PROTECTION AND RUNTIME",
+    "page": 6
+   },
+   {
+    "title": "06 COMMUNICATION AND DIP SWITCHES",
+    "page": 7
+   },
+   {
+    "title": "07 SYSTEM CONFIGURATIONS",
+    "page": 8
+   },
+   {
+    "title": "08 SAFETY, COMPLIANCE AND REVISION",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "c24230a-ds-v02",
+  "kind": "datasheet",
+  "title": "V2 Elite LiFePO4 Battery 24V 230Ah — Technical Data Sheet",
+  "skus": [
+   "C24230A"
+  ],
+  "revision": "V02",
+  "issued": "2026-10-03",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C24230A_Technical_Data_Sheet_V02.pdf?v=1791016658",
+  "retrieved": "2026-11-30",
+  "pages": 9,
+  "status": "current",
+  "supersedes": [
+   "c24230a-user-guide-v01"
+  ],
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2024-12-06",
+    "note": "User Guide C24230A, doc no. C24230AC05-000026"
+   },
+   {
+    "revision": "V02",
+    "date": "2026-10-03",
+    "note": "New document set; where current ratings conflicted, the user-guide values matching BMS limits are printed"
+   }
+  ],
+  "sections": [
+   {
+    "title": "Cover and About this data sheet",
+    "page": 1
+   },
+   {
+    "number": "01",
+    "title": "Overview",
+    "page": 1
+   },
+   {
+    "number": "02",
+    "title": "Electrical Ratings",
+    "page": 3
+   },
+   {
+    "number": "03",
+    "title": "Mechanical",
+    "page": 4
+   },
+   {
+    "number": "04",
+    "title": "Charging and Heating",
+    "page": 5
+   },
+   {
+    "number": "05",
+    "title": "Protection and Runtime",
+    "page": 6
+   },
+   {
+    "number": "06",
+    "title": "Communication and DIP Switches",
+    "page": 7
+   },
+   {
+    "number": "07",
+    "title": "System Configurations",
+    "page": 8
+   },
+   {
+    "number": "08",
+    "title": "Safety, Compliance and Revision",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "c48100a-a-ds-v03",
+  "kind": "datasheet",
+  "title": "48V 100Ah V2-T Elite Series LiFePO4 Battery (Technical Data Sheet)",
+  "skus": [
+   "C48100A-A"
+  ],
+  "revision": "V03",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C48100A-A_Technical_Data_Sheet_V03.pdf?v=1792661054",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-10-22",
+  "pages": 5,
+  "revisionHistory": [
+   {
+    "revision": "V03",
+    "date": "2026-10-22",
+    "note": "Current ratings revised (V02 values in brackets): max continuous discharge 80A, about 4,096W DC (150A, about 7,680W); peak discharge 250A for up to 10 seconds (300A for up to 30 seconds); max continuous charge 80A, all sources combined (100A); max short-duration charge 90A for up to 5 seconds (300A for up to 10 seconds). Runtime planning lists only loads within the continuous rating. UL 1973 no longer listed for the battery pack."
+   },
+   {
+    "revision": "V02",
+    "note": "Superseded V01 (Elite Series V2-T installation manual and product-page specifications). Printed date is 'October 2026' with no day."
+   }
+  ],
+  "sections": [
+   {
+    "title": "Key features",
+    "page": 1
+   },
+   {
+    "title": "Specifications",
+    "page": 2
+   },
+   {
+    "title": "DIMENSIONS AND WEIGHT",
+    "page": 3
+   },
+   {
+    "title": "RECOMMENDED CHARGING SETTINGS",
+    "page": 3
+   },
+   {
+    "title": "PROTECTION AND COMPLIANCE",
+    "page": 4
+   },
+   {
+    "title": "Runtime planning",
+    "page": 4
+   },
+   {
+    "title": "Parallel configurations",
+    "page": 5
+   },
+   {
+    "title": "Victron communication",
+    "page": 5
+   },
+   {
+    "title": "Bluetooth monitoring",
+    "page": 5
+   },
+   {
+    "title": "Revision history",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "c48100a-ds-v02",
+  "kind": "datasheet",
+  "title": "48V 100Ah V2 Elite Series LiFePO4 Battery - Technical Data Sheet (C48100A)",
+  "skus": [
+   "C48100A"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C48100A_Technical_Data_Sheet_V02.pdf?v=1791018424",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-10-03",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2024-11-27",
+    "note": "User Guide C48100A (C48100AC05-000027); Battery System Confirmation; Elite Series data sheet."
+   },
+   {
+    "revision": "V02",
+    "date": "2026-10-03",
+    "note": "New document set; specs reconciled; parallel-only banks; 150 A discharge limited to 20 minutes."
+   }
+  ],
+  "sections": [
+   {
+    "title": "Cover",
+    "page": 1
+   },
+   {
+    "title": "01 Overview",
+    "page": 2
+   },
+   {
+    "title": "02 Electrical Ratings",
+    "page": 3
+   },
+   {
+    "title": "03 Mechanical",
+    "page": 4
+   },
+   {
+    "title": "04 Charging and Heating",
+    "page": 5
+   },
+   {
+    "title": "05 Protection and Runtime",
+    "page": 6
+   },
+   {
+    "title": "06 Communication and DIP Switches",
+    "page": 7
+   },
+   {
+    "title": "07 System Configurations",
+    "page": 8
+   },
+   {
+    "title": "08 Safety, Compliance and Revision",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "dp12300h-ds-v01",
+  "kind": "datasheet",
+  "title": "12V 300Ah LiFePO4 Battery Technical Data Sheet",
+  "skus": [
+   "DP12300H"
+  ],
+  "revision": "V01",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_DP12300H_Technical_Data_Sheet_V01.pdf?v=1791025453",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-10-01",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-10-01",
+    "note": "New DP12300H-specific document set; reconciled with product page"
+   }
+  ],
+  "sections": [
+   {
+    "title": "Overview",
+    "page": 2
+   },
+   {
+    "title": "Electrical specifications",
+    "page": 3
+   },
+   {
+    "title": "Mechanical & environmental",
+    "page": 4
+   },
+   {
+    "title": "Charging",
+    "page": 5
+   },
+   {
+    "title": "Protection, monitoring & runtime",
+    "page": 6
+   },
+   {
+    "title": "System configurations",
+    "page": 7
+   },
+   {
+    "title": "Wiring",
+    "page": 8
+   },
+   {
+    "title": "Safety, storage & compliance",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "dp2460h-ds-v01",
+  "kind": "datasheet",
+  "title": "Technical Data Sheet, Pro Series DP2460H (24V 60Ah LiFePO4)",
+  "skus": [
+   "DP2460H"
+  ],
+  "revision": "V01",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_DP2460H_Technical_Data_Sheet_V01.pdf?v=1791025453",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-10-01",
+  "pages": 9,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "date": "2026-10-01",
+    "note": "New DP2460H-specific document set (user manual, technical data sheet, spec sheet); reconciled with the product page"
+   }
+  ],
+  "sections": [
+   {
+    "title": "Cover, Master Ratings",
+    "page": 1
+   },
+   {
+    "title": "Overview",
+    "page": 2
+   },
+   {
+    "title": "Specifications, Electrical Ratings",
+    "page": 3
+   },
+   {
+    "title": "Specifications, Mechanical & Environmental",
+    "page": 4
+   },
+   {
+    "title": "Charging, Charger Settings & Temperature Protection",
+    "page": 5
+   },
+   {
+    "title": "Protection & Planning, BMS, Monitoring & Runtime",
+    "page": 6
+   },
+   {
+    "title": "Wiring, System Configurations & 24V System & Bank Tables",
+    "page": 7
+   },
+   {
+    "title": "Wiring, Parallel Banks & Dual-Purpose Layout",
+    "page": 8
+   },
+   {
+    "title": "Safety, Storage, Compliance & Service",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "sr48100h-ds-v02",
+  "kind": "datasheet",
+  "title": "SELF-HEATING ENERGY STORAGE BATTERY 48V 100Ah SERVER RACK LiFePO4 BATTERY",
+  "skus": [
+   "SR48100H"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_SR48100H_Technical_Data_Sheet_V02.pdf?v=1791039823",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2026-10-03",
+  "pages": 10,
+  "revisionHistory": [
+   {
+    "revision": "V01",
+    "note": "Previous operation and maintenance manual (V-01) and specification (V02)."
+   },
+   {
+    "revision": "V02",
+    "date": "2026-10-03",
+    "note": "New Epoch document set for SR48100H: specifications reconciled with the product page; front panel, inverter communication, DIP settings, heating logic and troubleshooting rewritten."
+   }
+  ],
+  "sections": [
+   {
+    "title": "01 PRODUCT OVERVIEW",
+    "page": 2
+   },
+   {
+    "title": "02 ELECTRICAL SPECIFICATIONS",
+    "page": 3
+   },
+   {
+    "title": "03 MECHANICAL AND INSTALLATION",
+    "page": 4
+   },
+   {
+    "title": "04 CHARGING AND THERMAL MANAGEMENT",
+    "page": 5
+   },
+   {
+    "title": "05 BMS PROTECTION AND PERFORMANCE",
+    "page": 6
+   },
+   {
+    "title": "06 SYSTEM CONFIGURATION",
+    "page": 7
+   },
+   {
+    "title": "07 FRONT PANEL AND COMMUNICATION",
+    "page": 8
+   },
+   {
+    "title": "08 INVERTER SETTINGS AND PERFORMANCE",
+    "page": 9
+   },
+   {
+    "title": "09 SAFETY, STORAGE AND COMPLIANCE",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "epoch-faq",
+  "kind": "faq",
+  "title": "Epoch FAQ",
+  "url": "https://www.epochbatteries.com/faqs",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "epoch-llms",
+  "kind": "llms.txt",
+  "title": "llms.txt",
+  "url": "https://www.epochbatteries.com/llms.txt",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12100-eco-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 100Ah Eco product page",
+  "skus": [
+   "12100-ECO"
+  ],
+  "url": "https://www.epochbatteries.com/products/12v-100ah-group-24-lifepo4-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12172a-dp-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 172Ah Dual Purpose product page",
+  "skus": [
+   "12172A-DP"
+  ],
+  "url": "https://www.epochbatteries.com/products/12v-172ah-cranking-lithium-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12300a-h-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 300Ah Essential product page",
+  "skus": [
+   "12300A-H"
+  ],
+  "url": "https://www.epochbatteries.com/products/12v-300ah-group-31-lithium-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12314-eco-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 314Ah Eco product page",
+  "skus": [
+   "12314-ECO"
+  ],
+  "url": "https://www.epochbatteries.com/products/12v-314ah-group-31-lifepo4-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12334a-h-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 334Ah Essential product page",
+  "skus": [
+   "12334A-H"
+  ],
+  "url": "https://www.epochbatteries.com/products/12v-334ah-lifepo4-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12334a-mc-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 334Ah MC product page",
+  "skus": [
+   "12334A-MC"
+  ],
+  "url": "https://www.epochbatteries.com/products/12v-334ah-rv-lithium-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12460a-h-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 460Ah Essential product page",
+  "skus": [
+   "12460A-H"
+  ],
+  "url": "https://www.epochbatteries.com/products/12v-460ah-essentials-rv-lithium-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "1250a-es-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 50Ah Essential product page",
+  "skus": [
+   "1250A-ES"
+  ],
+  "url": "https://www.epochbatteries.com/products/12v-50ah-marine-lithium-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "24230a-h-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "24V 230Ah Essential product page",
+  "skus": [
+   "24230A-H"
+  ],
+  "url": "https://www.epochbatteries.com/products/24v-230ah-rv-solar-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "3650a-h-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "36V 50Ah Essential product page",
+  "skus": [
+   "3650A-H"
+  ],
+  "url": "https://www.epochbatteries.com/products/36v-50ah-lithium-trolling-motor-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "48125a-comm-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 125Ah Essential product page",
+  "skus": [
+   "48125A-COMM"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-125ah-lithium-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "48v-120ah-gc2-kit-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 120Ah GC2 kit product page",
+  "skus": [
+   "48V-120Ah-GC2-Kit"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-120ah-gc2-golf-cart-lifepo4-lithium-battery-complete-kit",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "48v-60ah-gc2-kit-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 60Ah GC2 kit product page",
+  "skus": [
+   "48V-60Ah-GC2-Kit"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-60ah-gc2-golf-cart-lifepo4-lithium-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "48v-90ah-gc2-kit-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 90Ah GC2 kit product page",
+  "skus": [
+   "48V-90Ah-GC2-Kit"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-90ah-gc2-golf-cart-lifepo4-lithium-battery-complete-kit",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "b1250b-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 50Ah trolling product page",
+  "skus": [
+   "B1250B"
+  ],
+  "url": "https://www.epochbatteries.com/products/lithium-trolling-motor-battery-12v-50ah",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "b24100a-c-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "24V 100Ah product page",
+  "skus": [
+   "B24100A-C"
+  ],
+  "url": "https://www.epochbatteries.com/products/24v-100ah-marine-lithium-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "b24100h-r-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "Recertified 24V 100Ah product page",
+  "skus": [
+   "B24100H-R"
+  ],
+  "url": "https://www.epochbatteries.com/products/recertified-24v-100ah-2-56kwh-lifepo4-lithium-battery-bluetooth-heating-waterproof",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "b36100a-a-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "36V 100Ah product page",
+  "skus": [
+   "B36100A-A"
+  ],
+  "url": "https://www.epochbatteries.com/products/36v-100ah-trolling-motor-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb38100a-kit-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "36V 100Ah golf kit product page",
+  "skus": [
+   "BB38100A-Kit"
+  ],
+  "url": "https://www.epochbatteries.com/products/36v-100ah-golf-cart-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb51105a-kit-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 105Ah golf kit product page",
+  "skus": [
+   "BB51105A-Kit"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-105ah-lithium-golf-cart-kit",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb51105a-mini-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 105Ah MINI battery only product page",
+  "skus": [
+   "BB51105A-mini"
+  ],
+  "url": "https://www.epochbatteries.com/products/36v-105ah-lithium-lifepo4-golf-cart-battery-battery-only-copy",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb51105a-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 105Ah golf battery only product page",
+  "skus": [
+   "BB51105A"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-105ah-limax-series-lithium-lifepo4-golf-cart-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb51105a_mini-kit-1-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 105Ah MINI golf kit product page",
+  "skus": [
+   "BB51105A_MINI-kit-1"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-105ah-club-car-ds-lithium-conversion-kit",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb51150a-kit-1-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 150Ah golf kit product page",
+  "skus": [
+   "BB51150A-Kit-1"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-150ah-lithium-golf-cart-battery-kit",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb51160a-kit-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 160Ah golf kit product page",
+  "skus": [
+   "BB51160A-Kit"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-160ah-lithium-lifepo4-golf-cart-battery-complete-kit",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb51230a-kit-1-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 230Ah golf kit product page",
+  "skus": [
+   "BB51230A-Kit-1"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-230ah-lithium-golf-cart-battery-kit",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb5165a-kit-1-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 65Ah golf kit product page",
+  "skus": [
+   "BB5165A-Kit-1"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-65ah-lithium-golf-cart-battery-kit",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb72105a-kit-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "72V 105Ah golf kit product page",
+  "skus": [
+   "BB72105A-Kit"
+  ],
+  "url": "https://www.epochbatteries.com/products/72v-105ah-lithium-golf-cart-conversion-kit",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c12460a-a-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 460Ah V2-T Elite product page",
+  "skus": [
+   "C12460A-A"
+  ],
+  "url": "https://www.epochbatteries.com/products/12v-460ah-v2-t-lifepo4-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c12460a-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 460Ah V2 Elite product page",
+  "skus": [
+   "C12460A"
+  ],
+  "url": "https://www.epochbatteries.com/products/12v-460ah-v2-elite-lifepo4-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c12460c-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 460Ah MC V2 Elite product page",
+  "skus": [
+   "C12460C"
+  ],
+  "url": "https://www.epochbatteries.com/products/12v-460ah-mc-v2-elite-series-lifepo4-battery-5-89kwh",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c24230a-a-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "24V 230Ah V2-T Elite product page",
+  "skus": [
+   "C24230A-A"
+  ],
+  "url": "https://www.epochbatteries.com/products/24v-230ah-v2-t-elite-lifepo4-5-89kwh",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c24230a-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "24V 230Ah V2 Elite product page",
+  "skus": [
+   "C24230A"
+  ],
+  "url": "https://www.epochbatteries.com/products/24v-230ah-v2-elite-lifepo4-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c48100a-a-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 100Ah V2-T Elite product page",
+  "skus": [
+   "C48100A-A"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-100ah-victron-marine-lithium",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c48100a-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 100Ah V2 Elite product page",
+  "skus": [
+   "C48100A"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-100ah-v2-elite-lifepo4-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "dp12120h-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 120Ah Pro (legacy) product page",
+  "skus": [
+   "DP12120H"
+  ],
+  "url": "https://www.epochbatteries.com/products/12v-120ah-group-27-cranking-deep-cycle-lithium-battery-dual-purpose",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "dp12300h-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "12V 300Ah Pro Dual Purpose product page",
+  "skus": [
+   "DP12300H"
+  ],
+  "url": "https://www.epochbatteries.com/products/12v-300ah-group-8d-lifepo4",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "dp2460h-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "24V 60Ah Pro product page",
+  "skus": [
+   "DP2460H"
+  ],
+  "url": "https://www.epochbatteries.com/products/24v-60ah-trolling-motor-lithium-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "gc2-r-b4830-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 30Ah GC2 module product page",
+  "skus": [
+   "GC2-R-B4830"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-30ah-gc2-lithium-golf-cart-battery",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "ryobi-48v-30ah-kit-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 30Ah Ryobi mower kit product page",
+  "skus": [
+   "Ryobi-48V-30Ah-Kit"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-30ah-ryobi-electric-lawn-motor-replacement-lithium-battery-kit",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "ryobi-48v-60ah-kit-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 60Ah Ryobi mower kit product page",
+  "skus": [
+   "Ryobi-48V-60Ah-Kit"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-60ah-ryobi-electric-lawn-motor-replacement-lithium-battery-kit",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "sr48100h-pp-2026-11-30",
+  "kind": "product-page",
+  "title": "48V 100Ah server rack product page",
+  "skus": [
+   "SR48100H"
+  ],
+  "url": "https://www.epochbatteries.com/products/48v-100ah-self-heating-server-rack",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "48v-120ah-gc2-kit-ds-v00",
+  "kind": "spec-sheet",
+  "title": "LiFePO4 Battery Specification",
+  "skus": [
+   "48V-120Ah-GC2-Kit"
+  ],
+  "revision": "V00",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/4_modules_Epoch_Golf_Module_GC2-R-B4830_battery_specification_V00.pdf",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "pages": 5,
+  "sections": [
+   {
+    "title": "1. General Information",
+    "page": 2
+   },
+   {
+    "title": "2. Battery Pack Specification",
+    "page": 2
+   },
+   {
+    "title": "3. Electrical Specification",
+    "page": 3
+   },
+   {
+    "title": "4. Battery quick guide",
+    "page": 4
+   },
+   {
+    "title": "4.2 Transport & Storage",
+    "page": 4
+   },
+   {
+    "title": "4.3 Warning & Tips.",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "48v-60ah-gc2-kit-ds-v00",
+  "kind": "spec-sheet",
+  "title": "LiFePO4 Battery Specification",
+  "skus": [
+   "48V-60Ah-GC2-Kit"
+  ],
+  "revision": "V00",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/2_modules_Epoch_Golf_Module_GC2-R-B4830_battery_specification_V00.pdf",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "pages": 5,
+  "sections": [
+   {
+    "title": "1. General Information",
+    "page": 2
+   },
+   {
+    "title": "2. Battery Pack Specification",
+    "page": 2
+   },
+   {
+    "title": "3. Electrical Specification",
+    "page": 3
+   },
+   {
+    "title": "4. Battery quick guide",
+    "page": 4
+   },
+   {
+    "title": "4.2 Transport & Storage",
+    "page": 4
+   },
+   {
+    "title": "4.3 Warning & Tips",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "48v-90ah-gc2-kit-ds-v00",
+  "kind": "spec-sheet",
+  "title": "LiFePO4 Battery Specification",
+  "skus": [
+   "48V-90Ah-GC2-Kit"
+  ],
+  "revision": "V00",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/3_modules_Epoch_Golf_Module_GC2-R-B4830_battery_specification_V00.pdf",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "pages": 5,
+  "sections": [
+   {
+    "title": "1. General Information",
+    "page": 2
+   },
+   {
+    "title": "2. Battery Pack Specification",
+    "page": 2
+   },
+   {
+    "title": "3. Electrical Specification",
+    "page": 3
+   },
+   {
+    "title": "4. Battery quick guide",
+    "page": 4
+   },
+   {
+    "title": "4.2 Transport & Storage",
+    "page": 4
+   },
+   {
+    "title": "4.3 Warning & Tips",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "dp12120h-ds-v01",
+  "kind": "spec-sheet",
+  "title": "LiFePO4 Battery Specification",
+  "skus": [
+   "DP12120H"
+  ],
+  "revision": "V01",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_DP12120H_Product_specification_V01_1.pdf?v=1787883976",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "issued": "2023-11-08",
+  "pages": 6,
+  "revisionHistory": [
+   {
+    "revision": "V00",
+    "date": "2023-02-07",
+    "note": "First release"
+   },
+   {
+    "revision": "V01",
+    "date": "2023-11-08",
+    "note": "Modify peak current parameters"
+   }
+  ],
+  "sections": [
+   {
+    "title": "1. General Information",
+    "page": 3
+   },
+   {
+    "title": "2. Battery Pack Specification",
+    "page": 3
+   },
+   {
+    "title": "3. Electrical Specification",
+    "page": 4
+   },
+   {
+    "title": "4. Battery quick guide",
+    "page": 5
+   },
+   {
+    "title": "4.2 Transport & Storage",
+    "page": 5
+   },
+   {
+    "title": "4.3 Warning & Tips",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "gc2-r-b4830-ds-v00",
+  "kind": "spec-sheet",
+  "title": "LiFePO4 Battery Specification",
+  "skus": [
+   "GC2-R-B4830"
+  ],
+  "revision": "V00",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_Golf_Module_GC2-R-B4830_battery_specification_V00.pdf",
+  "retrieved": "2026-12-01",
+  "status": "current",
+  "pages": 5,
+  "sections": [
+   {
+    "title": "1. General Information",
+    "page": 2
+   },
+   {
+    "title": "2. Battery Pack Specification",
+    "page": 2
+   },
+   {
+    "title": "3. Electrical Specification",
+    "page": 3
+   },
+   {
+    "title": "4. Battery quick guide",
+    "page": 4
+   },
+   {
+    "title": "4.3 Warning & Tips",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "12100-eco-manual-v02",
+  "kind": "user-manual",
+  "title": "12100-ECO User Manual V02",
+  "skus": [
+   "12100-ECO"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12100-ECO_User_Manual_Letter_V02.pdf?v=1791010009",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12105a-h-manual",
+  "kind": "user-manual",
+  "title": "12105A-H User Manual",
+  "skus": [
+   "12105A-H"
+  ],
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12105A-H_User_Manual_Letter-3-1.pdf?v=1790661458",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12172a-dp-manual-v01",
+  "kind": "user-manual",
+  "title": "12172A-DP User Manual V01",
+  "skus": [
+   "12172A-DP"
+  ],
+  "revision": "V01",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12172A-DP_User_Manual_Letter_V01.pdf?v=1791024227",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12300a-h-manual",
+  "kind": "user-manual",
+  "title": "12300A-H User Manual",
+  "skus": [
+   "12300A-H"
+  ],
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12300A-H_User_Manual_Letter-3-1.pdf?v=1790661960",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12314-eco-manual-v02",
+  "kind": "user-manual",
+  "title": "12314-ECO User Manual V02",
+  "skus": [
+   "12314-ECO"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12314-ECO_User_Manual_Letter_V02.pdf?v=1791010986",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12334a-h-manual-v02",
+  "kind": "user-manual",
+  "title": "12334A-H User Manual V02",
+  "skus": [
+   "12334A-H"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12334A-H_User_Manual_Letter_V02.pdf?v=1790668595",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12334a-mc-manual-rev8",
+  "kind": "user-manual",
+  "title": "12334A-MC User Manual REV8",
+  "skus": [
+   "12334A-MC"
+  ],
+  "revision": "REV8",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12334A-MC_User_Manual_Letter_Rev8.pdf?v=1790849242",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "12460a-h-manual-v02",
+  "kind": "user-manual",
+  "title": "12460A-H User Manual V02",
+  "skus": [
+   "12460A-H"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12460A-H_User_Manual_Letter_V02.pdf?v=1790666200",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "1250a-es-manual-v03",
+  "kind": "user-manual",
+  "title": "1250A-ES User Manual V03",
+  "skus": [
+   "1250A-ES"
+  ],
+  "revision": "V03",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_1250A-ES_User_Manual_Letter_V03.pdf?v=1792619997",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "24230a-h-manual-v02",
+  "kind": "user-manual",
+  "title": "24230A-H User Manual V02",
+  "skus": [
+   "24230A-H"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_24230A-H_User_Manual_Letter_V02.pdf?v=1790668595",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "3650a-h-manual-v02",
+  "kind": "user-manual",
+  "title": "3650A-H User Manual V02",
+  "skus": [
+   "3650A-H"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_3650A-H_User_Manual_Letter_V02.pdf?v=1791006372",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "48125a-comm-manual-v01",
+  "kind": "user-manual",
+  "title": "48125A-COMM User Manual V01",
+  "skus": [
+   "48125A-COMM"
+  ],
+  "revision": "V01",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_48125A-COMM_User_Manual_Letter_V01.pdf?v=1792092969",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "b36100a-a-manual-v02",
+  "kind": "user-manual",
+  "title": "B36100A-A User Manual V02",
+  "skus": [
+   "B36100A-A"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_B36100A-A_User_Manual_Letter_V02.pdf?v=1791037547",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb38100a-kit-manual",
+  "kind": "user-manual",
+  "title": "BB38100A-Kit User Manual",
+  "skus": [
+   "BB38100A-Kit"
+  ],
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB38100A-Kit_User_Manual_Letter.pdf?v=1790853691",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb51105a-kit-manual-v02",
+  "kind": "user-manual",
+  "title": "BB51105A-Kit User Manual (Letter)",
+  "skus": [
+   "BB51105A-Kit"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB51105A-Kit_User_Manual_Letter_V02.pdf?v=1790759296",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb51105a_mini-kit-1-manual",
+  "kind": "user-manual",
+  "title": "BB51105A_MINI-kit-1 User Manual",
+  "skus": [
+   "BB51105A_MINI-kit-1"
+  ],
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB51105A_MINI-kit-1_User_Manual_Letter.pdf?v=1790778105",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb5165a-kit-1-manual",
+  "kind": "user-manual",
+  "title": "BB5165A-Kit-1 User Manual",
+  "skus": [
+   "BB5165A-Kit-1"
+  ],
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB5165A-Kit-1_User_Manual_Letter.pdf?v=1790852351",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "bb72105a-kit-manual",
+  "kind": "user-manual",
+  "title": "BB72105A-Kit User Manual",
+  "skus": [
+   "BB72105A-Kit"
+  ],
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB72105A-Kit_User_Manual_Letter.pdf?v=1790855360",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c12460a-a-manual-v03",
+  "kind": "user-manual",
+  "title": "C12460A-A User Manual V03",
+  "skus": [
+   "C12460A-A"
+  ],
+  "revision": "V03",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C12460A-A_User_Manual_Letter_V03.pdf?v=1792706098",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c12460a-manual-v02",
+  "kind": "user-manual",
+  "title": "C12460A User Manual (Letter)",
+  "skus": [
+   "C12460A"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C12460A_User_Manual_Letter_V02.pdf?v=1791014442",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c24230a-a-manual-v02",
+  "kind": "user-manual",
+  "title": "C24230A-A User Manual V02",
+  "skus": [
+   "C24230A-A"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C24230A-A_User_Manual_Letter_V02.pdf?v=1791025453",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c24230a-manual-v02",
+  "kind": "user-manual",
+  "title": "C24230A User Manual (Letter)",
+  "skus": [
+   "C24230A"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C24230A_User_Manual_Letter_V02.pdf?v=1791016658",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c48100a-a-manual-v03",
+  "kind": "user-manual",
+  "title": "C48100A-A User Manual V03",
+  "skus": [
+   "C48100A-A"
+  ],
+  "revision": "V03",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C48100A-A_User_Manual_Letter_V03.pdf?v=1792661054",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "c48100a-manual-v02",
+  "kind": "user-manual",
+  "title": "C48100A User Manual V02",
+  "skus": [
+   "C48100A"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C48100A_User_Manual_Letter_V02.pdf?v=1791018423",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "dp12120h-manual-v0",
+  "kind": "user-manual",
+  "title": "DP12120H User Manual V0",
+  "skus": [
+   "DP12120H"
+  ],
+  "revision": "V0",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_DP12120H_User_Manual-V0_ENG.pdf?v=1787883976",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "dp12300h-manual-v01",
+  "kind": "user-manual",
+  "title": "DP12300H User Manual V01",
+  "skus": [
+   "DP12300H"
+  ],
+  "revision": "V01",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_DP12300H_User_Manual_Letter_V01.pdf?v=1791025453",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "dp2460h-manual-v01",
+  "kind": "user-manual",
+  "title": "DP2460H User Manual V01",
+  "skus": [
+   "DP2460H"
+  ],
+  "revision": "V01",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_DP2460H_User_Manual_Letter_V01.pdf?v=1791025453",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "epoch-product-manual-2022-11-30",
+  "kind": "user-manual",
+  "title": "Product Manual: Li-ion Battery Systems (updated 11/30/22)",
+  "skus": [
+   "B1250B",
+   "B12100B",
+   "B2450B",
+   "B24100B",
+   "B36100B",
+   "B3650B"
+  ],
+  "issued": "2022-11-30",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/EB_ProductMaunal_221130.pdf?v=1669835549",
+  "retrieved": "2026-12-01",
+  "pages": 16,
+  "status": "current"
+ },
+ {
+  "id": "gc2-r-b4830-manual-2022-04-24",
+  "kind": "user-manual",
+  "title": "GC2-R-B4830 module manual (2022-04-24)",
+  "skus": [
+   "GC2-R-B4830"
+  ],
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/EB_GC2-R-B4830_220424.pdf?v=1787881567",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "sr48100h-manual-v02",
+  "kind": "user-manual",
+  "title": "SR48100H User Manual V02",
+  "skus": [
+   "SR48100H"
+  ],
+  "revision": "V02",
+  "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_SR48100H_User_Manual_Letter_V02.pdf?v=1791039823",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ },
+ {
+  "id": "warranty-2026-10-17",
+  "kind": "warranty",
+  "title": "11-Year Warranty (effective 2026-10-17)",
+  "url": "https://www.epochbatteries.com/pages/11-year-warranty",
+  "issued": "2026-10-17",
+  "retrieved": "2026-11-30",
+  "status": "current"
+ }
+]

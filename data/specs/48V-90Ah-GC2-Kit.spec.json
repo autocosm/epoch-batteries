@@ -1,0 +1,601 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "48V-90Ah-GC2-Kit",
+ "identity": {
+  "name": "48V 90Ah GC2 Golf Kit (3 modules)",
+  "series": "Golf",
+  "lifecycle": "active",
+  "family": "GC2",
+  "productPage": "https://www.epochbatteries.com/products/48v-90ah-gc2-golf-cart-lifepo4-lithium-battery-complete-kit"
+ },
+ "chemistry": {
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 51.2,
+   "unit": "V",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Nominal voltage 51.2 V"
+   }
+  },
+  "capacity": {
+   "value": 90,
+   "unit": "Ah",
+   "conditions": {
+    "text": "total"
+   },
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "90Ah total | 30Ah per module"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 57.6,
+   "unit": "V",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Charge voltage 57.6V"
+   },
+   "status": "conflict",
+   "note": "The capacity test charges to 56.0 V; see I33."
+  },
+  "minimumVoltage": {
+   "min": 40.0,
+   "max": 44.5,
+   "unit": "V",
+   "conditions": {
+    "text": "Load cut off (end discharge, low SOC 10%)"
+   },
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Load cut off 40.0~44.5V"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "qualifier": "max",
+   "conditions": {
+    "text": "residual capacity"
+   },
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Residual capacity ≤3%/month"
+   }
+  },
+  "energy": {
+   "value": 4.61,
+   "unit": "kWh",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 180,
+   "unit": "A",
+   "conditions": {
+    "text": "total"
+   },
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "180A total | 60A per module"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 90,
+   "unit": "A",
+   "conditions": {
+    "text": "total; for lifespan"
+   },
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "90A total | 30A per module"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 10,
+     "text": "total"
+    },
+    "source": {
+     "doc": "48v-90ah-gc2-kit-ds-v00",
+     "page": 2,
+     "section": "2. Battery Pack Specification",
+     "printed": "300A@10S total"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 30,
+   "unit": "A",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Allowed MAX charge current 30A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 20,
+   "unit": "A",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Recommend charge current 20A"
+   }
+  },
+  "profile": {
+   "float": {
+    "mode": "value",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-ds-v00",
+     "page": 2,
+     "section": "2. Battery Pack Specification",
+     "printed": "Float voltage range 55.2V"
+    },
+    "value": 55.2,
+    "unit": "V"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+    },
+    "text": "Included 48V 15A charger"
+   },
+   "rebulkVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+    },
+    "text": "Not stated"
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+    }
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+    }
+   },
+   "maxVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+    },
+    "text": "57.6 V"
+   },
+   "absorption": {
+    "rule": "Not stated",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+    }
+   }
+  },
+  "chargerType": "dedicated lithium battery charger"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-ds-v00",
+     "page": 3,
+     "section": "3. Electrical Specification",
+     "printed": "Auto cutoff load when short circuit"
+    },
+    "behavior": "Auto cutoff load when short circuit; short circuit protection: Yes"
+   }
+  ]
+ },
+ "thermal": {
+  "bestPerformance": {
+   "min": 15,
+   "max": 35,
+   "unit": "°C",
+   "conditions": {
+    "text": "optimum operating temperature range (Note 1)"
+   },
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 3,
+    "section": "2. Battery Pack Specification",
+    "printed": "optimum operating temperature range"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 30,
+    "unit": "°C",
+    "conditions": {
+     "text": "≤6 months; strict inequality as printed"
+    },
+    "source": {
+     "doc": "48v-90ah-gc2-kit-ds-v00",
+     "page": 3,
+     "section": "2. Battery Pack Specification",
+     "printed": "≤6 months 0℃<T<30℃"
+    }
+   },
+   {
+    "min": -10,
+    "max": 45,
+    "unit": "°C",
+    "conditions": {
+     "text": "≤3 months; strict inequality as printed"
+    },
+    "source": {
+     "doc": "48v-90ah-gc2-kit-ds-v00",
+     "page": 3,
+     "section": "2. Battery Pack Specification",
+     "printed": "≤3 months -10℃<T<45℃"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 10,
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Max. 10 in parallel"
+   }
+  }
+ },
+ "communication": {
+  "ports": [
+   {
+    "bus": "CAN",
+    "role": "CAN/RS485 port (CAN)",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-ds-v00",
+     "page": 2,
+     "section": "2. Battery Pack Specification",
+     "printed": "Port CAN/RS485"
+    }
+   },
+   {
+    "bus": "RS485",
+    "role": "CAN/RS485 port (RS485)",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-ds-v00",
+     "page": 2,
+     "section": "2. Battery Pack Specification",
+     "printed": "Port CAN/RS485"
+    }
+   }
+  ],
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+   },
+   "apps": [
+    "Epoch Pro"
+   ]
+  }
+ },
+ "mechanical": {
+  "terminals": {
+   "type": "M8",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 2,
+    "section": "2. Battery Pack Specification",
+    "printed": "Terminal and torque M8"
+   }
+  },
+  "ipRating": "IP67",
+  "mountingOrientation": "keep face up",
+  "dimensions": {
+   "length": {
+    "value": 10.25,
+    "unit": "in",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+    },
+    "note": "per module; 3 modules"
+   },
+   "width": {
+    "value": 7.0,
+    "unit": "in",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+    }
+   },
+   "height": {
+    "value": 11.0,
+    "unit": "in",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+    }
+   }
+  },
+  "caseGroup": "GC2"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "value": 50,
+    "unit": "%",
+    "qualifier": "at-least",
+    "conditions": {
+     "text": "long-time storage (Note 3)"
+    },
+    "source": {
+     "doc": "48v-90ah-gc2-kit-ds-v00",
+     "page": 3,
+     "section": "2. Battery Pack Specification",
+     "printed": "charge the battery over 50% SOC"
+    }
+   },
+   "rechargeEveryMonths": 6,
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 4,
+    "section": "4.2 Transport & Storage",
+    "printed": "charged every 6 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 4000,
+    "endOfLifeCapacityPct": 60,
+    "conditions": {
+     "depthOfDischargePct": 90,
+     "cRate": "0.2C",
+     "text": "90%DOD at 0.2C; repeated until discharge capacity reduces to 60% of initial value"
+    },
+    "source": {
+     "doc": "48v-90ah-gc2-kit-ds-v00",
+     "page": 3,
+     "section": "3. Electrical Specification",
+     "printed": "≥4000 cycles"
+    }
+   }
+  ]
+ },
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "3 × 48V 30Ah GC2 modules with a 48V 15A charger, Bluetooth gauge, 48V-to-12V 25A converter, parallel busbar and lifting strap. Drop-in for Trojan T-105 trays. Sold out on 2026-11-30.",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Keep far from heat source, high voltage and direct sunshine",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 4,
+    "section": "4.3 Warning & Tips",
+    "printed": "Battery must be far away from heat source"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never throw the battery into water or fire",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never throw the battery into water or fire."
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never reverse the two terminals",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never reverse two terminals"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never connect positive and negative terminals with a conductor",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never connect the positive and negative of battery"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never knock, throw or trample the battery",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never knock, throw or trample the battery"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never disassemble without manufacturer permission and guidance",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never disassemble the battery without manufacturer"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never mix batteries of different capacity and brand",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Never mixed battery with different capacity and brand"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Read the battery specification or manual carefully before use",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 4,
+    "section": "4.3 Warning & Tips",
+    "printed": "Please read battery specification or manual carefully"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Store in a dry, clean, dark, well-ventilated indoor environment",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 4,
+    "section": "4.2 Transport & Storage",
+    "printed": "dry, clean, dark, and well-ventilated indoor environment"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Do not violently shake, impact or squeeze during transport",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 4,
+    "section": "4.2 Transport & Storage",
+    "printed": "Do not violently shake, impact or squeeze"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "No fall down; no pile up over 6 layers",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 4,
+    "section": "4.2 Transport & Storage",
+    "printed": "no pile up over 6 layers"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Fully charge the battery monthly to correct SOC",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "fully charged the battery per month"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge the battery within 2 days when it runs out of power",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Please charge your battery timely (≤2day)"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Stop using if battery emits peculiar smell, heats, distorts or is abnormal",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Stop using when battery emit peculiar smell"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Keep the battery away from children or pets",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "keep the battery far away from children or pets"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Electrolyte leak, eye contact: flush with clean water 15 min and seek aid",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Flush your eye with clean and flowing water for 15 min"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Fire: use carbon dioxide extinguisher, not liquid",
+   "source": {
+    "doc": "48v-90ah-gc2-kit-ds-v00",
+    "page": 5,
+    "section": "4.3 Warning & Tips",
+    "printed": "Please use carbon dioxide fire extinguisher"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 2599,
+  "reviews": 76,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "48v-90ah-gc2-kit-ds-v00",
+  "gc2-r-b4830-manual-2022-04-24",
+  "48v-90ah-gc2-kit-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I33",
+   "I34",
+   "I35"
+  ]
+ }
+}

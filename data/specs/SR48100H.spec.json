@@ -1,0 +1,1042 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "SR48100H",
+ "identity": {
+  "name": "48V 100Ah Server Rack",
+  "series": "Rack",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/48v-100ah-self-heating-server-rack"
+ },
+ "chemistry": {
+  "cellConfiguration": "16S1P",
+  "source": {
+   "doc": "sr48100h-ds-v02",
+   "page": 2,
+   "section": "01 PRODUCT OVERVIEW",
+   "printed": "Cell configuration 16S1P"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 51.2,
+   "unit": "V",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Nominal voltage 51.2 V"
+   }
+  },
+  "capacity": {
+   "value": 100,
+   "unit": "Ah",
+   "qualifier": "nominal",
+   "conditions": {
+    "text": "0.2C, 25 °C"
+   },
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Nominal capacity 100 Ah (0.2C, 25 °C)"
+   }
+  },
+  "energy": {
+   "value": 5120,
+   "unit": "Wh",
+   "qualifier": "nominal",
+   "alt": "5.12 kWh",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Stored energy (nominal) 5.12 kWh (5,120 Wh at 0.2C)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 48.0,
+   "max": 56.0,
+   "unit": "V",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Operating voltage range 48.0–56.0 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 56.0,
+   "unit": "V",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Maximum charge voltage"
+   }
+  },
+  "minimumVoltage": {
+   "value": 48.0,
+   "unit": "V",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "End of discharge 48.0 V cut-off; 52.0 V restart"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "qualifier": "max",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Self-discharge ≤ 3% per month; ≤ 15% per year"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 100,
+   "unit": "A",
+   "qualifier": "max",
+   "conditions": {
+    "text": "starting temperature ≤ 30 °C"
+   },
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Max continuous discharge 100 A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 50,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Recommended discharge current 50 A or less"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 119,
+    "unit": "A",
+    "qualifier": "max",
+    "conditions": {
+     "durationS": 300
+    },
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Peak discharge 119 A for up to 5 min"
+    }
+   },
+   {
+    "value": 200,
+    "unit": "A",
+    "conditions": {
+     "durationS": 15
+    },
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "200 A for up to 15 s"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 1,
+    "section": "Cover",
+    "printed": "The SR48100H is not a cranking-rated battery"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 70,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Max continuous charge 70 A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 50,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Recommended charge current 50 A or less"
+   }
+  },
+  "profile": {
+   "bulkAbsorbVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 5,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "Bulk / absorption voltage"
+    },
+    "value": 56.0,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "value",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 5,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "Float voltage 54.6 V"
+    },
+    "value": 54.6,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 5,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "Re-bulk voltage 50.0 V (re-charge / generator start)"
+    },
+    "value": 50.0,
+    "unit": "V"
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 5,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "Equalization Disabled"
+    }
+   },
+   "temperatureCompensation": {
+    "mode": "instruction",
+    "source": {
+     "doc": "sr48100h-pp-2026-11-30"
+    },
+    "text": "Not stated"
+   },
+   "maxVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "sr48100h-pp-2026-11-30"
+    },
+    "text": "56.0 V"
+   },
+   "absorption": {
+    "rule": "Until 0.02C (2 A)",
+    "source": {
+     "doc": "sr48100h-pp-2026-11-30"
+    }
+   }
+  },
+  "chargerType": "LiFePO4 profile; no lead-acid, AGM or gel profiles"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Overcharge (COVP / POVP)"
+    },
+    "behavior": "Stops charging (COVP)"
+   },
+   {
+    "kind": "pack-overvoltage",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Overcharge (COVP / POVP)"
+    },
+    "behavior": "Stops charging (POVP)"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Over-discharge (CUVP /"
+    },
+    "behavior": "Stops discharging (CUVP)"
+   },
+   {
+    "kind": "pack-undervoltage",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Over-discharge (CUVP /"
+    },
+    "behavior": "Stops discharging (PUVP)"
+   },
+   {
+    "kind": "charge-overcurrent",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Over-current (COCP /"
+    },
+    "behavior": "Stops charging or discharging (COCP)"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Over-current (COCP /"
+    },
+    "behavior": "Stops charging or discharging (DOCP)"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Short circuit / reverse polarity"
+    },
+    "behavior": "Stops the output"
+   },
+   {
+    "kind": "charge-high-temp",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "High temperature Stops charging, discharging or"
+    },
+    "behavior": "Stops charging, discharging or both"
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "High temperature Stops charging, discharging or"
+    },
+    "behavior": "Stops charging, discharging or both"
+   },
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Low temperature Stops charging, discharging or"
+    },
+    "behavior": "Stops charging, discharging or both; heater warms the cells"
+   },
+   {
+    "kind": "discharge-low-temp",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Low temperature Stops charging, discharging or"
+    },
+    "behavior": "Stops charging, discharging or both; heater warms the cells"
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": -25,
+   "max": 50,
+   "unit": "°C",
+   "conditions": {
+    "text": "with heating"
+   },
+   "alt": "−13 °F to 122 °F",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Charge temperature (with heating)"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 50,
+   "unit": "°C",
+   "conditions": {
+    "text": "with communication"
+   },
+   "alt": "−4 °F to 122 °F",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Discharge temperature −20 °C to 50 °C"
+   }
+  },
+  "bestPerformance": {
+   "min": 15,
+   "max": 35,
+   "unit": "°C",
+   "alt": "59 °F to 95 °F",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Optimum 15 °C to 35 °C (59 °F to 95 °F)"
+   }
+  },
+  "heating": {
+   "lowestAmbientForCharging": {
+    "value": -25,
+    "unit": "°C",
+    "alt": "−13 °F",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Heater start −25 °C to 5 °C"
+    }
+   },
+   "present": true,
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Internal heating Yes — warms the cells for coldweather"
+   }
+  },
+  "storage": [
+   {
+    "min": 15,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended"
+    },
+    "alt": "59 °F to 95 °F",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Storage temperature (recommended)"
+    }
+   },
+   {
+    "min": 0,
+    "max": 30,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 6 months"
+    },
+    "alt": "32 °F to 86 °F",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Up to 6 months: 0 °C to 30 °C"
+    }
+   },
+   {
+    "min": -10,
+    "max": 45,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 3 months"
+    },
+    "alt": "14 °F to 113 °F",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "up to 3 months: −10 °C to 45 °C"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 32,
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Max 32, plug and play"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use only matched SR48100H batteries of similar age, condition and firmware",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 7,
+     "section": "06 SYSTEM CONFIGURATION",
+     "printed": "Use only matched SR48100H batteries of similar age"
+    }
+   }
+  ],
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "sr48100h-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": false,
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "no Bluetooth"
+   }
+  },
+  "integrations": [
+   {
+    "platform": "Victron",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 8,
+     "section": "07 FRONT PANEL AND COMMUNICATION",
+     "printed": "CAN: Victron, SMA, Studer Innotec, Sofar."
+    }
+   }
+  ],
+  "ports": [
+   {
+    "bus": "CAN",
+    "role": "CAN and RS485 to the inverter via RJ45 Link IN / Link OUT; protocol set by DIP switches",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 2,
+     "section": "01 PRODUCT OVERVIEW",
+     "printed": "Monitoring CAN / RS485 to the inverter"
+    }
+   },
+   {
+    "bus": "RS485",
+    "role": "Selected by DIP 6/7 (ID0 OFF OFF, ID1 ON OFF, ID2 OFF ON); DIP 1 sets the RS485 baud rate (ON = 115,200; OFF = 9,600)",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 8,
+     "section": "07 FRONT PANEL AND COMMUNICATION",
+     "printed": "DIP 1 sets the RS485 baud rate"
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "weight": {
+   "value": 101,
+   "unit": "lb",
+   "conditions": {
+    "text": "without accessories"
+   },
+   "alt": "46 kg",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Weight 101 lb (46 kg), without accessories"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 17.4,
+    "unit": "in",
+    "alt": "442 mm",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "17.4 × 18.1 × 5.2 in (442 × 460 × 133.5 mm)"
+    },
+    "note": "3U, 19 in rack"
+   },
+   "width": {
+    "value": 18.1,
+    "unit": "in",
+    "alt": "460 mm",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "17.4 × 18.1 × 5.2 in (442 × 460 × 133.5 mm)"
+    }
+   },
+   "height": {
+    "value": 5.2,
+    "unit": "in",
+    "alt": "133.5 mm",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "17.4 × 18.1 × 5.2 in (442 × 460 × 133.5 mm)"
+    }
+   }
+  },
+  "caseMaterial": "Metal 3U chassis with front handles and rack ears",
+  "terminals": {
+   "type": "Plug-in power connectors: 2 positive, 2 negative",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Plug-in power connectors: 2 positive, 2 negative"
+   }
+  },
+  "ipRating": "IP20",
+  "enclosureNote": "IP20 gives no protection against water: keep the battery indoors and dry",
+  "mountingOrientation": "Upright unless Epoch documentation for this model allows another orientation"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "value": 50,
+    "unit": "%",
+    "qualifier": "approx",
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 10,
+     "section": "09 SAFETY, STORAGE AND COMPLIANCE",
+     "printed": "keep the battery near 50% state of charge"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 10,
+    "section": "09 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "check SOC at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 6000,
+    "endOfLifeCapacityPct": 60,
+    "conditions": {
+     "depthOfDischargePct": 90,
+     "cRate": "0.2C",
+     "text": "0.2C, 90% DoD, 25 °C, to 60% of initial capacity"
+    },
+    "source": {
+     "doc": "sr48100h-ds-v02",
+     "page": 2,
+     "section": "01 PRODUCT OVERVIEW",
+     "printed": "Cycle life 6,000+ cycles (0.2C, 90% DoD,"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1973 (ANSI/CAN/UL 1973:2018)",
+   "status": "claimed",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 10,
+    "section": "09 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Product UL 1973 (ANSI/CAN/UL"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "ETL",
+   "status": "claimed",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 10,
+    "section": "09 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "ETL, pack level"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UL 9540",
+   "status": "pending",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 10,
+    "section": "09 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "UL 9540 pending"
+   }
+  },
+  {
+   "standard": "UN 38.3",
+   "status": "claimed",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 10,
+    "section": "09 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Transport UN 38.3; Class 9 lithium battery"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "IEC 60529",
+   "status": "claimed",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 10,
+    "section": "09 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Enclosure IP20 per IEC 60529 — indoor use"
+   },
+   "scope": "enclosure"
+  }
+ ],
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "rv-van",
+   "solar-home",
+   "backup"
+  ],
+  "notFor": [
+   "Cranking or starter use (not a cranking-rated battery)",
+   "Outdoor or wet locations (IP20, indoor use only)"
+  ]
+ },
+ "components": [
+  {
+   "name": "Link IN / Link OUT: RJ45 communication ports; only the master battery's Link IN connects to the inverter",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 8,
+    "section": "07 FRONT PANEL AND COMMUNICATION",
+    "printed": "Only the master battery's Link IN connects to the inverter"
+   }
+  },
+  {
+   "name": "Dry contact: charge and discharge enable outputs; rapid-shutdown input (optional, U.S. market)",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 8,
+    "section": "07 FRONT PANEL AND COMMUNICATION",
+    "printed": "Dry contact: charge and discharge enable outputs"
+   }
+  },
+  {
+   "name": "Heater power: incoming charge current (not in the BMS current reading)",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Heater power Incoming charge current (not in the"
+   }
+  },
+  {
+   "name": "Main fuse or DC-rated breaker: as close as practical to the battery positive terminal",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Place the main fuse or DC-rated breaker as close as"
+   }
+  },
+  {
+   "name": "Grounding point on the front panel",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Grounding point on the front panel"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Indoor IP20 only. Heats from −25 °C with at least 8 A incoming, to 12 °C. Closed-loop CAN with Victron, SMA, Sol-Ark, Schneider and others; RS485 for Voltronic, MPP and others. Inverter LVD 48.0 V, restart 52.0 V. UL 1973 (ETL); UL 9540 pending.",
+   "source": {
+    "doc": "sr48100h-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "No torque value printed; tighten ring-terminal and grounding connections securely, without over-tightening",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Tighten ring-terminal and grounding connections securely"
+   },
+   "topic": "terminal torque"
+  },
+  {
+   "kind": "note",
+   "text": "CAN, DIP ID0 (OFF OFF): Victron, SMA, Studer Innotec, Sofar; RS485, DIP ID0: Voltronic, RCT, MPP Solar, Alpha-Outback, Phocos",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 8,
+    "section": "07 FRONT PANEL AND COMMUNICATION",
+    "printed": "CAN: Victron, SMA, Studer Innotec, Sofar."
+   },
+   "topic": "victron"
+  },
+  {
+   "kind": "instruction",
+   "text": "DIP 6/7 select protocol: OFF OFF = ID0; ON OFF = ID1 (CAN Sol-Ark, Solis, Goodwe, Deye, Growatt and others); OFF ON = ID2 (CAN Schneider); DIP 1 = RS485 baud; DIP 2–5 reserved",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 8,
+    "section": "07 FRONT PANEL AND COMMUNICATION",
+    "printed": "DIP 2–5 are reserved"
+   },
+   "topic": "dip switches"
+  },
+  {
+   "kind": "note",
+   "text": "Parallel only; max 32 (3,200 Ah, 163.84 kWh); series connection not supported; stacking max 4 per stack",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Series connection Not supported — do not connect"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited manufacturer warranty",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "11-year limited manufacturer"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Excludes storage above 60 °C (140 °F) or below −40 °C (−40 °F), and batteries left uncharged for more than three months",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 10,
+    "section": "09 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Warranty excludes storage above 60 °C (140 °F)"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Stack (max 4), wall or floor kits (not included)",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "stack (max 4), wall or floor kits (not included)"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "Mounting: M6 cage nuts and screws for 19-inch racks",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Mounting: M6 cage nuts and screws for 19-inch racks"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "Battery-to-battery parallel power, grounding and communication cables",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Battery-to-battery parallel power, grounding and"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "Inverter cables: 2,000 mm power cable pair, grounding cable and communication cable (Version I, II or III)",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Inverter cables: 2,000 mm power cable pair"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "Home energy storage and whole-house backup with compatible 48 V hybrid inverters; off-grid solar; protected 48 V RV rack installations; ham radio and communications backup; commercial fleet and specialty 48 V systems",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Home energy storage and whole-house backup with"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "Never connect the terminals together or allow tools or jewelry to bridge them (short-circuit hazard)",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 10,
+    "section": "09 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Never connect the terminals together"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "The internal BMS does not replace a correctly rated external fuse or DC circuit breaker",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 10,
+    "section": "09 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "The internal BMS does not replace a correctly rated"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not bypass the BMS, force-charge a protected battery or defeat a low-temperature lockout",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 10,
+    "section": "09 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Do not bypass the BMS, force-charge a protected battery"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Stop use if the battery is swollen, leaking, smoking, unusually hot or damaged",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 10,
+    "section": "09 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Stop use if the battery is swollen, leaking, smoking"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not use water directly on a damaged or burning lithium battery unless directed by emergency responders",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 10,
+    "section": "09 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Do not use water directly on a damaged or burning"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Size continuous loads, conductors and overcurrent protection to the 100 A continuous rating (119 A and 200 A apply only for up to 300 s and 15 s)",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Size continuous loads, conductors and overcurrent"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Verify tray fitment, terminal clearance, cable size, overcurrent protection, charger profile and load requirements before replacing a lead-acid or AGM battery",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Verify tray fitment, terminal clearance, cable size"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Switch batteries off before connecting; never hot-connect",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 7,
+    "section": "06 SYSTEM CONFIGURATION",
+    "printed": "Switch batteries off before connecting; never hot-connect."
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Use closed-loop CAN or RS485 communication so the BMS sets the inverter's charge and discharge limits",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Use closed-loop CAN or RS485 communication so the BMS"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Without communication, program 56.0 V absorption and 54.6 V float",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Without communication, program 56.0 V absorption"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge each battery fully and bring all to the same state of charge before connecting",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 7,
+    "section": "06 SYSTEM CONFIGURATION",
+    "printed": "Charge each battery fully and bring all to the same"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Push each plug-in power connector into its socket until it clicks",
+   "source": {
+    "doc": "sr48100h-ds-v02",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Push each plug-in power connector into its socket"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 1499,
+  "reviews": 1,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "sr48100h-ds-v02",
+  "sr48100h-manual-v02",
+  "sr48100h-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01"
+ }
+}

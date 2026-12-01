@@ -1,0 +1,819 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "24230A-H",
+ "identity": {
+  "name": "24V 230Ah Essential",
+  "series": "Essential",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/24v-230ah-rv-solar-battery"
+ },
+ "chemistry": {
+  "cellConfiguration": "8S1P",
+  "source": {
+   "doc": "24230a-h-ds-v02",
+   "page": 2,
+   "section": "01 Product Overview",
+   "printed": "Cell configuration 8S1P"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 25.6,
+   "unit": "V",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Nominal voltage 25.6 V"
+   }
+  },
+  "capacity": {
+   "value": 230,
+   "unit": "Ah",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Nominal capacity 230 Ah"
+   }
+  },
+  "energy": {
+   "value": 5888,
+   "unit": "Wh",
+   "alt": "5.89 kWh",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Stored energy (nominal) 5.89 kWh (5,888 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 20.0,
+   "max": 29.2,
+   "unit": "V",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Operating voltage range 20.0–29.2 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 29.2,
+   "unit": "V",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Maximum charge voltage 29.2 V"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 200,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Max continuous discharge 200 A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 115,
+   "unit": "A",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Recommended discharge current 115 A"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "qualifier": "max",
+    "conditions": {
+     "durationS": 10
+    },
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Peak discharge 300 A for up to 10 s"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 1,
+    "printed": "is not a cranking-rated battery"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 200,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Max continuous charge 200 A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 115,
+   "unit": "A",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Recommended charge current 115 A"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "qualifier": "max",
+     "conditions": {
+      "text": "Charge current ≤ C/20 (11.5 A) or 15 min, whichever comes first"
+     },
+     "source": {
+      "doc": "24230a-h-ds-v02",
+      "page": 5,
+      "section": "04 Charging and Thermal Management",
+      "printed": "or 15 min, whichever comes first"
+     }
+    },
+    "rule": "Until ≤ C/20 (11.5 A) or 15 min"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Bulk / absorption voltage 28.4–28.8 V"
+    },
+    "min": 28.4,
+    "max": 28.8,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "26.6–27.2 V float (opt.)"
+    },
+    "min": 26.6,
+    "max": 27.2,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Re-bulk voltage 26.4 V"
+    },
+    "value": 26.4,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "BMS high-voltage cutoff 29.2 V"
+    },
+    "value": 29.2,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "0 mV/°C (off)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Equalization Disabled"
+    }
+   }
+  },
+  "chargerType": "LiFePO4 profile only; no lead-acid, AGM or gel profiles"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Low-temperature charge cut-off 0 °C (32 °F)"
+    },
+    "trigger": {
+     "value": 0,
+     "unit": "°C",
+     "source": {
+      "doc": "24230a-h-ds-v02",
+      "page": 3,
+      "section": "02 Electrical Specifications",
+      "printed": "Low-temperature charge cut-off 0 °C (32 °F)"
+     }
+    },
+    "release": {
+     "value": 5,
+     "unit": "°C",
+     "source": {
+      "doc": "24230a-h-ds-v02",
+      "page": 3,
+      "section": "02 Electrical Specifications",
+      "printed": "Automatically at 5 °C (41 °F)"
+     }
+    },
+    "behavior": "Charging disabled; resumes after heating"
+   },
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Overcharge Disconnects or limits operation to"
+    },
+    "behavior": "Overcharge: disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Over-discharge Disconnects or limits operation"
+    },
+    "behavior": "Over-discharge: disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Protects against sustained loads above ratings"
+    },
+    "behavior": "Protects against sustained loads above ratings"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Short circuit Rapid BMS cutoff"
+    },
+    "behavior": "Rapid BMS cutoff"
+   },
+   {
+    "kind": "charge-high-temp",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Disconnects outside the operating range"
+    },
+    "behavior": "Disconnects outside the operating range"
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "High temperature Disconnects outside the"
+    },
+    "behavior": "Disconnects outside the operating range"
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": -20,
+   "max": 55,
+   "unit": "°C",
+   "conditions": {
+    "text": "with heating"
+   },
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "−20 °C to 55 °C (−4 °F to 131 °F)"
+   },
+   "status": "conflict",
+   "note": "Charging is disabled below 0 °C at the cell; see I23."
+  },
+  "discharge": {
+   "min": -20,
+   "max": 60,
+   "unit": "°C",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Discharge temperature −20 °C to 60 °C (−4 °F to 140 °F)"
+   }
+  },
+  "heating": {
+   "lowestAmbientForCharging": {
+    "value": -40,
+    "unit": "°C",
+    "conditions": {
+     "text": "Rated external ambient"
+    },
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Rated external ambient Down to −40 °C (−40 °F)"
+    }
+   },
+   "chargeBlockedBelow": {
+    "value": 0,
+    "unit": "°C",
+    "conditions": {
+     "text": "charging is disabled"
+    },
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Low-temperature charge cut-off 0 °C (32 °F)"
+    }
+   },
+   "chargeResumesAt": {
+    "value": 5,
+    "unit": "°C",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Automatically at 5 °C (41 °F)"
+    }
+   },
+   "present": true,
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 5,
+    "section": "04 Charging and Thermal Management",
+    "printed": "Heater power source Incoming charge current only"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended"
+    },
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "0 °C to 35 °C (32 °F to 95 °F)"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Planning examples up to 4 batteries (920 Ah)"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use only matched 24230A-H batteries of similar age, condition and firmware",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 7,
+     "section": "06 System Configuration",
+     "printed": "Use only matched 24230A-H batteries"
+    }
+   }
+  ],
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "24230a-h-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Bluetooth Yes — Epoch Li-Ion app (iOS and"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  }
+ },
+ "mechanical": {
+  "weight": {
+   "value": 84,
+   "unit": "lb",
+   "alt": "38.1 kg",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Weight 84 lb (38.1 kg)"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "min": 8,
+    "max": 12,
+    "unit": "N·m",
+    "alt": "71–106 in-lb",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "Terminal torque 8–12 N·m (71–106 in-lb)"
+    }
+   },
+   "type": "M8 female",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Terminal type M8 female"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 20.55,
+    "unit": "in",
+    "alt": "522.0 mm",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "Dimensions (L × W × H) 20.55 × 9.45 × 8.60 in"
+    }
+   },
+   "width": {
+    "value": 9.45,
+    "unit": "in",
+    "alt": "240.0 mm",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "Dimensions (L × W × H) 20.55 × 9.45 × 8.60 in"
+    }
+   },
+   "height": {
+    "value": 8.6,
+    "unit": "in",
+    "alt": "218.4 mm",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "Dimensions (L × W × H) 20.55 × 9.45 × 8.60 in"
+    }
+   }
+  },
+  "caseMaterial": "Battery-grade ABS/PC housing",
+  "ipRating": "IP54",
+  "enclosureNote": "Dust-protected, splash-resistant; not submersible",
+  "mountingOrientation": "Upright unless Epoch documentation for this model allows another orientation",
+  "caseGroup": "BCI Group 8D"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "min": 50,
+    "unit": "%",
+    "qualifier": "at-least",
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 8,
+     "section": "07 Safety, Storage and Compliance",
+     "printed": "at about 50% SOC or higher"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 8,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "check SOC at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 4000,
+    "source": {
+     "doc": "24230a-h-ds-v02",
+     "page": 2,
+     "section": "01 Product Overview",
+     "printed": "Cycle life 4,000+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "CE",
+   "status": "claimed",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 8,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Label markings CE; RoHS; UN 38.3"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 8,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Label markings CE; RoHS; UN 38.3"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UN 38.3",
+   "status": "claimed",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 8,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Label markings CE; RoHS; UN 38.3"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "IEC 60529",
+   "status": "claimed",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 8,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Enclosure IP54 per IEC 60529"
+   },
+   "scope": "battery"
+  }
+ ],
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "marine-house",
+   "rv-van",
+   "solar-home",
+   "backup"
+  ],
+  "notFor": [
+   "Cranking (engine starting) loads; the battery is not a cranking-rated battery"
+  ]
+ },
+ "components": [
+  {
+   "name": "BMS-integrated shunt: 0.2 A accuracy on discharge; no external shunt needed",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "BMS-integrated shunt; 0.2 A accuracy on discharge"
+   }
+  },
+  {
+   "name": "Internal heating pads: powered only by incoming charge current; warm the battery to 5 °C before charging resumes",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 5,
+    "section": "04 Charging and Thermal Management",
+    "printed": "Pads warm the battery"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Suits 24V inverters in the 3,000–4,000 W class. Series not approved. Heater needs at least 0.5 A from the charger.",
+   "source": {
+    "doc": "24230a-h-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Series not approved in current Epoch documentation; parallel planning examples up to 4 batteries (920 Ah), confirm maximum with Epoch",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Series connection Not approved"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited manufacturer warranty; register within 90 days of purchase; excludes storage above 60 °C or below −40 °C and batteries left uncharged for more than three months",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 8,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Battery registered within 90 days of purchase."
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Epoch 24V 15A lithium battery charger",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Epoch 24V 15A lithium battery charger"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "Epoch battery tray for 12460A-H / 24230A-H",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Epoch battery tray for 12460A-H / 24230A-H"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "RV, marine house-power, solar, off-grid, backup, van, camper and auxiliary 24 V deep-cycle systems",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Designed for RV, marine house-power, solar"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "DANGER, short-circuit hazard: never connect the terminals together or let tools or jewelry bridge them",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 8,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Short-circuit hazard. Never connect the terminals"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "The internal BMS does not replace a correctly rated external fuse or DC circuit breaker; do not bypass the BMS, force-charge a protected battery or defeat a low-temperature lockout",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 8,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "The internal BMS does not replace a correctly rated"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Stop use if swollen, leaking, smoking, unusually hot or damaged; do not use water directly on a damaged or burning lithium battery unless directed by emergency responders",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 8,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Stop use if the battery is swollen, leaking"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Deep-cycle load application: size continuous loads, conductors and overcurrent protection to the 200 A continuous rating; the 300 A rating applies for up to 10 seconds only",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 1,
+    "printed": "Deep-cycle load application. The 24230A-H is not"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Tighten M8 terminal hardware to 8–12 N·m (71–106 in-lb); do not over-tighten",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Tighten the M8 terminal hardware to 8–12 N·m"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Place the main fuse or DC-rated breaker as close as practical to the battery positive terminal",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Place the main fuse or DC-rated breaker as close as practical"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Secure with a tray, strap, bracket or enclosure rated for 84 lb (38.1 kg); it must not slide, tip or strike nearby equipment",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Choose mounting hardware rated for the battery's weight"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Do not hot-connect batteries; pre-charge large inverters where required",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 7,
+    "section": "06 System Configuration",
+    "printed": "Do not hot-connect batteries."
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Store clean and dry at 0 °C to 35 °C where practical, at about 50% SOC or higher; disconnect loads and chargers; check SOC at least every 3 months",
+   "source": {
+    "doc": "24230a-h-ds-v02",
+    "page": 8,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Store clean and dry, 0 °C to 35 °C"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 1599,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "24230a-h-ds-v02",
+  "24230a-h-manual-v02",
+  "24230a-h-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I23"
+  ]
+ }
+}

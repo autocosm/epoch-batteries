@@ -1,0 +1,790 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "12172A-DP",
+ "identity": {
+  "name": "12V 172Ah Dual Purpose",
+  "series": "Essential",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/12v-172ah-cranking-lithium-battery"
+ },
+ "chemistry": {
+  "cellConfiguration": "4S1P",
+  "source": {
+   "doc": "12172a-dp-ds-v01",
+   "page": 3,
+   "section": "Electrical Specifications",
+   "printed": "Cell configuration 4S1P LiFePO4"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 12.8,
+   "unit": "V",
+   "qualifier": "nominal",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Nominal voltage 12.8 V"
+   }
+  },
+  "capacity": {
+   "value": 172,
+   "unit": "Ah",
+   "qualifier": "nominal",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Nominal capacity 172 Ah"
+   }
+  },
+  "energy": {
+   "value": 2.2,
+   "unit": "kWh",
+   "alt": "Wh",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Stored energy 2.20 kWh (2,202 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 10.0,
+   "max": 14.6,
+   "unit": "V",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Operating voltage range 10.0–14.6 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 15.0,
+   "unit": "V",
+   "qualifier": "max",
+   "conditions": {
+    "text": "maximum input rating, not a charger target"
+   },
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "15.0 V maximum input rating — not a charger target"
+   }
+  },
+  "continuousPower": {
+   "value": 2560,
+   "unit": "W",
+   "qualifier": "approx",
+   "conditions": {
+    "text": "at 200 A"
+   },
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "200 A ≈ 2,560 W"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 200,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Maximum continuous discharge"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 1000,
+    "unit": "A",
+    "conditions": {
+     "durationS": 5,
+     "text": "cranking only"
+    },
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 3,
+     "section": "Electrical Specifications",
+     "printed": "Peak discharge 1,000 A for up to 5 seconds"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": true,
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Approx. 1,000 CCA equivalent"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 200,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Maximum continuous charge"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 86,
+   "unit": "A",
+   "qualifier": "max",
+   "conditions": {
+    "text": "up to 50% of capacity"
+   },
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Recommended charge current"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "qualifier": "max",
+     "conditions": {
+      "text": "limit given as ≤ C/20 or 15 min max"
+     },
+     "source": {
+      "doc": "12172a-dp-ds-v01",
+      "page": 5,
+      "section": "Charging Settings & Temperature Protection",
+      "printed": "Absorption time ≤ C/20 or 15 min max"
+     }
+    },
+    "rule": "Until ≤ C/20 (8.6 A) or 15 min"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 5,
+     "section": "Charging Settings & Temperature Protection",
+     "printed": "Bulk / absorption 14.2–14.6 V"
+    },
+    "min": 14.2,
+    "max": 14.6,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 5,
+     "section": "Charging Settings & Temperature Protection",
+     "printed": "Float 13.4–13.8 V; off preferred"
+    },
+    "min": 13.4,
+    "max": 13.8,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 5,
+     "section": "Charging Settings & Temperature Protection",
+     "printed": "Re-bulk 13.2 V"
+    },
+    "value": 13.2,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 3,
+     "section": "Electrical Specifications",
+     "printed": "BMS high-voltage cutoff"
+    },
+    "value": 14.6,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 5,
+     "section": "Charging Settings & Temperature Protection",
+     "printed": "0 mV/°C (disabled)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 5,
+     "section": "Charging Settings & Temperature Protection",
+     "printed": "Equalization Disabled"
+    }
+   }
+  },
+  "chargerType": "12V LiFePO4 or programmable-profile chargers, solar controllers, DC-DC chargers, alternator regulation, converters/inverter chargers"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Overcharge Disconnects or limits operation to protect"
+    },
+    "behavior": "Overcharge: disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Over-discharge Disconnects or limits operation to protect"
+    },
+    "behavior": "Over-discharge: disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Protects against sustained loads above the ratings"
+    },
+    "behavior": "Over-current: protects against sustained loads above the ratings"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Rapid protective cutoff"
+    },
+    "behavior": "Rapid protective cutoff"
+   },
+   {
+    "kind": "charge-high-temp",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Disconnects when outside the operating"
+    },
+    "behavior": "High/low temperature: disconnects when outside the operating range"
+   },
+   {
+    "kind": "discharge-low-temp",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Disconnects when outside the operating"
+    },
+    "behavior": "High/low temperature: disconnects when outside the operating range"
+   },
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 5,
+     "section": "Charging Settings & Temperature Protection",
+     "printed": "Below the charge rating, the BMS blocks charging"
+    },
+    "behavior": "Low-temperature charge protection enabled; BMS blocks charging below the charge rating"
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": -5,
+   "max": 55,
+   "unit": "°C",
+   "conditions": {
+    "text": "battery rating"
+   },
+   "alt": "°F",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Charge temperature −5 to 55 °C"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 60,
+   "unit": "°C",
+   "alt": "°F",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Discharge temperature −20 to 60 °C"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended"
+    },
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "Storage temperature 0 to 35 °C"
+    }
+   }
+  ],
+  "heating": {
+   "present": false,
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Self-heating No"
+   }
+  }
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Maximum 4 batteries"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use only matched batteries of the same age, condition and state of charge",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 7,
+     "section": "System Configurations",
+     "printed": "Use only matched 12172A-DP batteries of the same age"
+    }
+   }
+  ],
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "12172a-dp-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Yes — Epoch Li-Ion app, iOS and Android"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  }
+ },
+ "mechanical": {
+  "weight": {
+   "value": 40,
+   "unit": "lb",
+   "alt": "18.14 kg",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Weight 40 lb / 18.14 kg"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "min": 8,
+    "max": 12,
+    "unit": "N·m",
+    "alt": "71–106 in-lb",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "Terminal torque 8–12 Nm (71–106 in-lb)"
+    }
+   },
+   "type": "M8 female",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Terminals M8 female"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 12.91,
+    "unit": "in",
+    "alt": "328 mm",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "12.91 × 6.22 × 8.46 in (328 × 158 × 215 mm)"
+    }
+   },
+   "width": {
+    "value": 6.22,
+    "unit": "in",
+    "alt": "158 mm",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "12.91 × 6.22 × 8.46 in (328 × 158 × 215 mm)"
+    }
+   },
+   "height": {
+    "value": 8.46,
+    "unit": "in",
+    "alt": "215 mm",
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "12.91 × 6.22 × 8.46 in (328 × 158 × 215 mm)"
+    }
+   }
+  },
+  "caseMaterial": "Group 31 case, ABS and PC blend",
+  "flammabilityRating": "UL94-V0",
+  "ipRating": "IP65",
+  "enclosureNote": "Dust-tight and water-jet resistant; not submersible; do not install where standing water can collect",
+  "mountingOrientation": "Upright (face-up), unless Epoch provides written guidance for another orientation",
+  "caseGroup": "BCI Group 31"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "value": 50,
+    "unit": "%",
+    "qualifier": "approx",
+    "conditions": {
+     "text": "long-term storage, loads disconnected"
+    },
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 9,
+     "section": "Safety, Storage & Commissioning",
+     "printed": "keep about 50% state of charge"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Check state of charge at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 4000,
+    "source": {
+     "doc": "12172a-dp-ds-v01",
+     "page": 3,
+     "section": "Electrical Specifications",
+     "printed": "Cycle life 4,000+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1642",
+   "status": "claimed",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Cell certification UL 1642 (cells)"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "UL 9540A",
+   "status": "claimed",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Thermal runaway testing UL 9540A (cells)"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Battery certification IEC 62619:2022"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UN 38.3, Class 9",
+   "status": "claimed",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Transport UN 38.3, Class 9"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "IEC 60529",
+   "status": "claimed",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Enclosure IP65 (IEC 60529)"
+   },
+   "scope": "enclosure"
+  },
+  {
+   "standard": "CE",
+   "status": "claimed",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Compliance marks CE, RoHS"
+   }
+  },
+  {
+   "standard": "RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Compliance marks CE, RoHS"
+   }
+  }
+ ],
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "marine-house",
+   "rv-van",
+   "solar-home",
+   "cranking"
+  ],
+  "notFor": [
+   "Series wiring for 24V, 36V or 48V systems unless Epoch gives written approval"
+  ]
+ },
+ "components": [
+  {
+   "name": "Main fuse and disconnect: rating not stated; place as close as practical to the battery positive terminal",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 7,
+    "section": "System Configurations",
+    "printed": "Place the main fuse as close as practical"
+   }
+  },
+  {
+   "name": "Built-in BMS: overcharge, over-discharge, over-current, short-circuit and temperature protection; not a substitute for correctly sized fuses or breakers",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 6,
+    "section": "Protection, Monitoring & Runtime",
+    "printed": "The BMS is not a substitute for"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Cranks outboards up to 250 hp (about 1,000 A for 5 s). No heater: chargers should be set for 0–55 °C. Parallel only, up to 4. Recommended charge 86 A (0.5C); 200 A max from all sources.",
+   "source": {
+    "doc": "12172a-dp-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Series connection not approved for this model; parallel up to 4 matched batteries",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 3,
+    "section": "Electrical Specifications",
+    "printed": "Series connection Not approved for this model"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "Marine engine starting plus deep-cycle house power; 12V RV, solar and replacement systems",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Marine engine starting plus deep-cycle house"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "No series wiring; series connection is not approved unless Epoch provides written model-specific guidance",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 7,
+    "section": "System Configurations",
+    "printed": "No series wiring. Series connection is not approved"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not hot-connect batteries; confirm charger settings and overcurrent protection before energizing",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 8,
+    "section": "Parallel Banks & Dual-Purpose Layout",
+    "printed": "Do not hot-connect batteries"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not mix batteries of different model, age, capacity or state of charge",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Do not mix batteries of different model, age"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never reverse polarity or connect the positive and negative terminals together with a conductor",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Never reverse polarity or connect the positive and"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Stop use and disconnect if the battery emits odor, becomes abnormally hot, is damaged or submerged",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Stop use and disconnect if the battery emits odor"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never open the case: cells and BMS are not user-serviceable",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "Never open the case"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "The 1,000 A rating is for engine cranking only, up to 5 seconds; design continuous loads, cables, busbars, switches and fuses around the 200 A limit",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 1,
+    "section": "Master Ratings",
+    "printed": "The 1,000 A rating is a pulse of up to 5 seconds"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Verify the engine manufacturer's battery requirements before replacing a starting battery",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Verify the engine manufacturer's battery requirements"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Fully charge each battery before connecting it into a bank; fuse each battery and verify cable ampacity",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 7,
+    "section": "System Configurations",
+    "printed": "Fully charge each battery before connecting it into a bank."
+   }
+  },
+  {
+   "kind": "note",
+   "text": "11-year manufacturer warranty; register within 90 days of purchase",
+   "source": {
+    "doc": "12172a-dp-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage & Commissioning",
+    "printed": "11-year manufacturer warranty; register"
+   },
+   "topic": "warranty"
+  }
+ ],
+ "listing": {
+  "priceUsd": 899,
+  "reviews": 3,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "12172a-dp-ds-v01",
+  "12172a-dp-manual-v01",
+  "12172a-dp-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01"
+ }
+}

@@ -1,0 +1,1278 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "C48100A",
+ "identity": {
+  "name": "48V 100Ah V2 Elite",
+  "series": "Elite",
+  "lifecycle": "active",
+  "family": "V2",
+  "productPage": "https://www.epochbatteries.com/products/48v-100ah-v2-elite-lifepo4-battery"
+ },
+ "chemistry": {
+  "cellVoltageNominal": {
+   "value": 3.2,
+   "unit": "V",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "Nominal voltage 51.2 V (3.2 V per cell)"
+   }
+  },
+  "cellConfiguration": "16S1P",
+  "source": {
+   "doc": "c48100a-ds-v02",
+   "page": 2,
+   "section": "01 Overview",
+   "printed": "Cell configuration 16S1P (100 Ah cells)"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 51.2,
+   "unit": "V",
+   "alt": "3.2 V per cell",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "Nominal voltage 51.2 V (3.2 V per cell)"
+   }
+  },
+  "capacity": {
+   "value": 100,
+   "unit": "Ah",
+   "conditions": {
+    "text": "0.5C, 25 °C"
+   },
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "Nominal capacity 100 Ah (0.5C, 25 °C)"
+   }
+  },
+  "energy": {
+   "value": 5120,
+   "unit": "Wh",
+   "alt": "5.12 kWh",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "Stored energy 5,120 Wh (5.12 kWh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 40.0,
+   "max": 58.4,
+   "unit": "V",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "Operating voltage range 40.0–58.4 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 58.4,
+   "unit": "V",
+   "alt": "3.65 V per cell",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "58.4 V (3.65 V per cell)"
+   }
+  },
+  "minimumVoltage": {
+   "value": 40.0,
+   "unit": "V",
+   "alt": "2.5 V per cell",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "Minimum voltage 40.0 V (2.5 V per cell)"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "qualifier": "max",
+   "conditions": {
+    "text": "100% SOC, 25 °C"
+   },
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 2,
+    "section": "01 Overview",
+    "printed": "≤ 3% per month (100% SOC, 25 °C)"
+   }
+  },
+  "continuousPower": {
+   "value": 7680,
+   "unit": "W",
+   "conditions": {
+    "text": "DC, before inverter losses"
+   },
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "7,680 W DC (before inverter losses)"
+   }
+  },
+  "selfConsumption": [
+   {
+    "value": 0.02,
+    "unit": "A",
+    "conditions": {
+     "text": "powered on"
+    },
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "Self-consumption 20 mA powered on"
+    }
+   },
+   {
+    "value": 0.0002,
+    "unit": "A",
+    "conditions": {
+     "text": "powered off"
+    },
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "200 µA powered off"
+    }
+   }
+  ]
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 150,
+   "unit": "A",
+   "conditions": {
+    "text": "up to 20 min at 150 A; not for cycling"
+   },
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "150 A (up to 20 min at 150 A; not for cycling)"
+   },
+   "status": "conflict",
+   "note": "Limited to 20 minutes; see I30."
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 30
+    },
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Ratings",
+     "printed": "Peak discharge 300 A for 30 s"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 2,
+    "section": "01 Overview",
+    "printed": "It is not a cranking battery."
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 100,
+   "unit": "A",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "Maximum continuous charge 100 A"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "qualifier": "at-least",
+     "conditions": {
+      "per": "battery"
+     },
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 5,
+      "section": "04 Charging and Heating",
+      "printed": "At least 15 min per battery in the bank"
+     }
+    },
+    "rule": "At least 15 min per battery"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating",
+     "printed": "Bulk / absorption voltage 56.8 V"
+    },
+    "value": 56.8,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "value",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating",
+     "printed": "Float voltage 54.0 V"
+    },
+    "value": 54.0,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating",
+     "printed": "Re-bulk voltage 53.2 V"
+    },
+    "value": 53.2,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating",
+     "printed": "BMS high-voltage cutoff 58.4 V"
+    },
+    "value": 58.4,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating",
+     "printed": "Disabled (0 mV/°C)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating",
+     "printed": "Equalization Disabled"
+    }
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 5
+    },
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Ratings",
+     "printed": "Maximum charge, short duration 300 A for 5 s"
+    }
+   }
+  ],
+  "chargerType": "Lithium (LiFePO4) compatible, CC/CV"
+ },
+ "bms": {
+  "fuse": {
+   "rating": {
+    "value": 270,
+    "unit": "A",
+    "conditions": {
+     "text": "1,200 A transient overload for 3 s; UL 60691"
+    },
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "Internal fuse 270 A rated"
+    }
+   }
+  },
+  "protections": [
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "Overcharge 3.65 ± 0.01 V per cell (58.4 V)"
+    },
+    "trigger": {
+     "value": 3.65,
+     "unit": "V",
+     "tolerance": 0.01,
+     "conditions": {
+      "per": "cell"
+     },
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "Overcharge 3.65 ± 0.01 V per cell (58.4 V)"
+     }
+    },
+    "release": {
+     "value": 3.45,
+     "unit": "V",
+     "tolerance": 0.01,
+     "conditions": {
+      "per": "cell"
+     },
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "release 3.45 ± 0.01 V per cell (55.2 V)"
+     }
+    }
+   },
+   {
+    "kind": "pack-overvoltage",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "Overcharge 3.65 ± 0.01 V per cell (58.4 V)"
+    },
+    "trigger": {
+     "value": 58.4,
+     "unit": "V",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "Overcharge 3.65 ± 0.01 V per cell (58.4 V)"
+     }
+    },
+    "release": {
+     "value": 55.2,
+     "unit": "V",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "release 3.45 ± 0.01 V per cell (55.2 V)"
+     }
+    }
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "Over-discharge 2.70 ± 0.05 V per cell (43.2 V)"
+    },
+    "trigger": {
+     "value": 2.7,
+     "unit": "V",
+     "tolerance": 0.05,
+     "conditions": {
+      "per": "cell"
+     },
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "Over-discharge 2.70 ± 0.05 V per cell (43.2 V)"
+     }
+    },
+    "release": {
+     "value": 3.0,
+     "unit": "V",
+     "tolerance": 0.05,
+     "conditions": {
+      "per": "cell"
+     },
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "release 3.00 ± 0.05 V per cell (48.0 V)"
+     }
+    }
+   },
+   {
+    "kind": "pack-undervoltage",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "2.70 ± 0.05 V per cell (43.2 V)"
+    },
+    "trigger": {
+     "value": 43.2,
+     "unit": "V",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "2.70 ± 0.05 V per cell (43.2 V)"
+     }
+    },
+    "release": {
+     "value": 48.0,
+     "unit": "V",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "3.00 ± 0.05 V per cell (48.0 V)"
+     }
+    }
+   },
+   {
+    "kind": "charge-overcurrent",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "Charge over-current 110 A, 5,000 ms delay"
+    },
+    "trigger": {
+     "value": 110,
+     "unit": "A",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "Charge over-current 110 A, 5,000 ms delay"
+     }
+    },
+    "delay": {
+     "value": 5.0,
+     "unit": "s",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "Charge over-current 110 A, 5,000 ms delay"
+     }
+    },
+    "release": {
+     "value": 90,
+     "unit": "A",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "release 90 A"
+     }
+    }
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "Discharge over-current 350 A, 5,000 ms delay"
+    },
+    "trigger": {
+     "value": 350,
+     "unit": "A",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "Discharge over-current 350 A, 5,000 ms delay"
+     }
+    },
+    "delay": {
+     "value": 5.0,
+     "unit": "s",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "Discharge over-current 350 A, 5,000 ms delay"
+     }
+    }
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "Short circuit 1,200 A"
+    },
+    "trigger": {
+     "value": 1200,
+     "unit": "A",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "Short circuit 1,200 A"
+     }
+    }
+   },
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "Charge temperature Low 0 °C, release 5 °C"
+    },
+    "trigger": {
+     "value": 0,
+     "unit": "°C",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "Charge temperature Low 0 °C, release 5 °C"
+     }
+    },
+    "release": {
+     "value": 5,
+     "unit": "°C",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "Charge temperature Low 0 °C, release 5 °C"
+     }
+    },
+    "behavior": "BMS holds off normal charging and uses the internal heater to warm the cells"
+   },
+   {
+    "kind": "charge-high-temp",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "high 55 °C, release 50 °C"
+    },
+    "trigger": {
+     "value": 55,
+     "unit": "°C",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "high 55 °C, release 50 °C"
+     }
+    },
+    "release": {
+     "value": 50,
+     "unit": "°C",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "high 55 °C, release 50 °C"
+     }
+    }
+   },
+   {
+    "kind": "discharge-low-temp",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "Discharge temperature Low −20 °C, release −17 °C"
+    },
+    "trigger": {
+     "value": -20,
+     "unit": "°C",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "Discharge temperature Low −20 °C, release −17 °C"
+     }
+    },
+    "release": {
+     "value": -17,
+     "unit": "°C",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "Discharge temperature Low −20 °C, release −17 °C"
+     }
+    }
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime",
+     "printed": "high 55 °C, release 50 °C"
+    },
+    "trigger": {
+     "value": 55,
+     "unit": "°C",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "high 55 °C, release 50 °C"
+     }
+    },
+    "release": {
+     "value": 50,
+     "unit": "°C",
+     "source": {
+      "doc": "c48100a-ds-v02",
+      "page": 6,
+      "section": "05 Protection and Runtime",
+      "printed": "high 55 °C, release 50 °C"
+     }
+    }
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": 0,
+   "max": 55,
+   "unit": "°C",
+   "conditions": {
+    "text": "cell temperature"
+   },
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 5,
+    "section": "04 Charging and Heating",
+    "printed": "0 to 55 °C (32 to 131 °F)"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 55,
+   "unit": "°C",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 5,
+    "section": "04 Charging and Heating",
+    "printed": "−20 to 55 °C (−4 to 131 °F)"
+   }
+  },
+  "bestPerformance": {
+   "min": 15,
+   "max": 25,
+   "unit": "°C",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 5,
+    "section": "04 Charging and Heating",
+    "printed": "15 to 25 °C (59 to 77 °F)"
+   }
+  },
+  "heating": {
+   "lowestAmbientForCharging": {
+    "value": -30,
+    "unit": "°C",
+    "alt": "−22 °F",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating",
+     "printed": "charging is supported from −30 °C (−22 °F)"
+    }
+   },
+   "chargeBlockedBelow": {
+    "value": 0,
+    "unit": "°C",
+    "conditions": {
+     "text": "cells must not be charged below this; heater warms cells"
+    },
+    "alt": "32 °F",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating",
+     "printed": "must not be charged below 0 °C (32 °F)"
+    }
+   },
+   "chargeResumesAt": {
+    "value": 5,
+    "unit": "°C",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating",
+     "printed": "protection releases at 5 °C"
+    }
+   },
+   "present": true,
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 2,
+    "section": "01 Overview",
+    "printed": "Warms the cells from incoming charge power"
+   }
+  },
+  "storage": [
+   {
+    "min": -20,
+    "max": 45,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 1 month"
+    },
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating",
+     "printed": "−20 to 45 °C (−4 to 113 °F)"
+    }
+   },
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 1 year"
+    },
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating",
+     "printed": "0 to 35 °C (32 to 95 °F)"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 16,
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 7,
+    "section": "06 Communication and DIP Switches",
+    "printed": "Parallel connection Up to 16 batteries (1,600 Ah)"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use matched batteries of the same model, age, capacity and state of charge",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 8,
+     "section": "07 System Configurations",
+     "printed": "Use matched batteries of the same model, age"
+    }
+   }
+  ],
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "c48100a-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 7,
+    "section": "06 Communication and DIP Switches",
+    "printed": "Bluetooth 4.0 through the included"
+   },
+   "via": "gauge",
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  },
+  "firmwareUpdate": "ota-app",
+  "integrations": [
+   {
+    "platform": "Victron",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Heating",
+     "printed": "DVCC on; controlling BMS and battery"
+    },
+    "precharge": {
+     "resistor": "22 Ω, 100 W min (150 W rec.)",
+     "hold": {
+      "value": 15.0,
+      "unit": "s",
+      "note": "15–30 s",
+      "source": {
+       "doc": "article-inverter-shutdown-2026-06-22"
+      }
+     },
+     "expectedInrush": "several thousand A",
+     "validatedWith": [
+      "three Quattro 48/10000"
+     ],
+     "source": {
+      "doc": "article-inverter-shutdown-2026-06-22"
+     }
+    }
+   }
+  ],
+  "ports": [
+   {
+    "bus": "CAN",
+    "role": "500 kbit/s; Victron GX BMS-CAN or VE.Can",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 7,
+     "section": "06 Communication and DIP Switches",
+     "printed": "CAN bus 500 kbit/s; Victron GX BMS-CAN or VE.Can"
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "weight": {
+   "value": 97,
+   "unit": "lb",
+   "alt": "approx. 44 kg",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical",
+    "printed": "97 lb (approx. 44 kg)"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "min": 8,
+    "max": 12,
+    "unit": "N·m",
+    "alt": "71–106 lbf·in",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical",
+     "printed": "8–12 N·m (71–106 lbf·in)"
+    }
+   },
+   "type": "M8 threaded",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical",
+    "printed": "Terminals M8 threaded"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 20.86,
+    "unit": "in",
+    "alt": "529.8 mm",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical",
+     "printed": "L 20.86 in (529.8 mm)"
+    }
+   },
+   "width": {
+    "value": 8.65,
+    "unit": "in",
+    "alt": "219.8 mm",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical",
+     "printed": "W 8.65 in (219.8 mm)"
+    }
+   },
+   "height": {
+    "value": 12.06,
+    "unit": "in",
+    "alt": "306.3 mm",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical",
+     "printed": "H 12.06 in (306.3 mm)"
+    }
+   }
+  },
+  "caseMaterial": "ABS + PC blend",
+  "flammabilityRating": "UL94 V-0",
+  "ipRating": "IP67",
+  "enclosureNote": "Dust-tight; temporary immersion to 1 m for 30 min; does not cover pressure washing",
+  "mountingOrientation": "Upright"
+ },
+ "life": {
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "endOfLifeCapacityPct": 70,
+    "conditions": {
+     "cRate": "0.5C",
+     "text": "to 70% remaining capacity; 25 °C, 0.5C charge, 1C discharge"
+    },
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 2,
+     "section": "01 Overview",
+     "printed": "3,500+ cycles to 70% remaining capacity"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1973",
+   "status": "claimed",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision",
+    "printed": "Battery pack UL 1973"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UL 1642",
+   "status": "claimed",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision",
+    "printed": "Cells UL 1642; UL 9540A; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "UL 9540A",
+   "status": "claimed",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision",
+    "printed": "Cells UL 1642; UL 9540A; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision",
+    "printed": "Cells UL 1642; UL 9540A; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "UL 60691 (TEX150-R1N-XBZ)",
+   "status": "claimed",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision",
+    "printed": "Internal fuse UL 60691 (TEX150-R1N-XBZ)"
+   },
+   "scope": "fuse"
+  },
+  {
+   "standard": "CE, RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision",
+    "printed": "Other CE, RoHS"
+   }
+  },
+  {
+   "standard": "UN 3480, Class 9",
+   "status": "claimed",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision",
+    "printed": "Transport UN 3480, Class 9"
+   },
+   "scope": "transport"
+  }
+ ],
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [],
+  "notFor": [
+   "Engine starting: not a cranking battery",
+   "150 A discharge is not for cycling (limited to 20 min at 150 A)"
+  ]
+ },
+ "packageContents": [
+  {
+   "item": "C48100A battery"
+  },
+  {
+   "item": "Battery gauge (Bluetooth meter S4855SW-H), mountable"
+  },
+  {
+   "item": "Gauge connection harness"
+  },
+  {
+   "item": "Mountable ON/OFF switch"
+  },
+  {
+   "item": "Battery and gauge manuals"
+  }
+ ],
+ "components": [
+  {
+   "name": "Battery gauge: Bluetooth meter S4855SW-H, mountable; connector pinout CANL, CANH, 5V, GND",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 8,
+    "section": "07 System Configurations",
+    "printed": "Battery gauge (Bluetooth meter S4855SW-H), mountable"
+   }
+  },
+  {
+   "name": "Internal fuse: 270 A rated; 1,200 A transient overload for 3 s; UL 60691",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 6,
+    "section": "05 Protection and Runtime",
+    "printed": "Internal fuse 270 A rated; 1,200 A transient"
+   }
+  },
+  {
+   "name": "Harness: waterproof bung in Master's blue port; black port to next battery; grey RJ45 to GX BMS-CAN",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 7,
+    "section": "06 Communication and DIP Switches",
+    "printed": "Fit the harness plug with the waterproof bung"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "150 A continuous for 20 min. UL 1642 / UL 9540A / IEC 62619.",
+   "source": {
+    "doc": "c48100a-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Native Victron CAN; DVCC on; controlling BMS and battery monitor set to Epoch",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 5,
+    "section": "04 Charging and Heating",
+    "printed": "DVCC on; controlling BMS and battery"
+   },
+   "topic": "victron"
+  },
+  {
+   "kind": "instruction",
+   "text": "Positions 1-4 set role (standalone, master, slave); 5-8 set position in chain (binary 1, 2, 4, 8)",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 7,
+    "section": "06 Communication and DIP Switches",
+    "printed": "POSITION SWITCHES 5–8 (BATTERY #N IS SLAVE N − 1)"
+   },
+   "topic": "dip switches"
+  },
+  {
+   "kind": "note",
+   "text": "Series connection not supported; parallel up to 16 batteries",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 7,
+    "section": "06 Communication and DIP Switches",
+    "printed": "Series connection Not supported (native 48 V battery)"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited manufacturer warranty",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 2,
+    "section": "01 Overview",
+    "printed": "11-year limited manufacturer warranty"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Epoch V2 & V2-T Mounting Hardware (8D battery bracket), sold separately",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 2,
+    "section": "01 Overview",
+    "printed": "Epoch V2 & V2-T Mounting Hardware (8D battery bracket)"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "High-capacity 48 V deep-cycle energy storage and house power",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 2,
+    "section": "01 Overview",
+    "printed": "designed for high-capacity 48 V deep-cycle energy storage"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "Use only LiFePO4-compatible chargers set to section 04 values; never exceed 58.4 V",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision",
+    "printed": "never exceed 58.4 V"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not connect it in series",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 8,
+    "section": "07 System Configurations",
+    "printed": "Do not connect it in series."
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Lift with two people or a lifting aid (97 lb, approx. 44 kg); install upright",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision",
+    "printed": "Lift with two people or a lifting aid"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Install a DC-rated fuse or breaker close to the battery positive",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision",
+    "printed": "Install a DC-rated fuse or breaker close to the battery"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Tighten M8 terminals to 8-12 N·m and keep terminal covers fitted",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision",
+    "printed": "Tighten M8 terminals to 8–12 N·m"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "For fire, use a Class D extinguisher (sand or dry powder as stated in the user manual)",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 9,
+    "section": "08 Safety, Compliance and Revision",
+    "printed": "For fire, use a Class D extinguisher"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Program every charge source to the same values, including Victron equipment",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 5,
+    "section": "04 Charging and Heating",
+    "printed": "Program every charge source"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Shipped at about 30% state of charge.",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "30% ± 3%"
+   },
+   "topic": "shipping"
+  },
+  {
+   "kind": "note",
+   "text": "Insulation resistance: ≥ 20 MΩ at 1,000 V DC",
+   "source": {
+    "doc": "c48100a-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Ratings",
+    "printed": "≥ 20 MΩ at 1,000 V DC"
+   },
+   "topic": "insulation"
+  }
+ ],
+ "listing": {
+  "priceUsd": 2399,
+  "reviews": 14,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "c48100a-ds-v02",
+  "c48100a-manual-v02",
+  "c48100a-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I28",
+   "I30"
+  ]
+ }
+}

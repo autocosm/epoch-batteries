@@ -1,0 +1,754 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "48125A-COMM",
+ "identity": {
+  "name": "48V 125Ah Essential",
+  "series": "Essential",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/48v-125ah-lithium-battery"
+ },
+ "chemistry": {
+  "cellConfiguration": "16S1P",
+  "source": {
+   "doc": "48125a-comm-ds-v01",
+   "page": 3,
+   "section": "Electrical specifications",
+   "printed": "Cell configuration 16S1P LiFePO4"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 51.2,
+   "unit": "V",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Nominal voltage 51.2 V"
+   }
+  },
+  "capacity": {
+   "value": 125,
+   "unit": "Ah",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Nominal capacity 125 Ah"
+   }
+  },
+  "energy": {
+   "value": 6.4,
+   "unit": "kWh",
+   "alt": "6,400 Wh",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Stored energy 6.40 kWh (6,400 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 41.6,
+   "max": 58.0,
+   "unit": "V",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "41.6–58.0 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 58.0,
+   "unit": "V",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Maximum charge voltage"
+   }
+  },
+  "continuousPower": {
+   "value": 7680,
+   "unit": "W",
+   "conditions": {
+    "text": "150 A continuous load"
+   },
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "150 A ≈ 7,680 W"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 150,
+   "unit": "A",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Maximum continuous discharge"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 10
+    },
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 3,
+     "section": "Electrical specifications",
+     "printed": "Peak discharge 300 A for up to 10 seconds"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "48125a-comm-pp-2026-11-30"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 150,
+   "unit": "A",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Maximum continuous charge"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 62.5,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "62.5 A (up to 50% of capacity)"
+   }
+  },
+  "profile": {
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 5,
+     "section": "Recommended charging settings",
+     "printed": "Bulk / absorption 56.8–57.6 V"
+    },
+    "min": 56.8,
+    "max": 57.6,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 5,
+     "section": "Recommended charging settings",
+     "printed": "Float 54.0–55.2 V; off preferred"
+    },
+    "min": 54.0,
+    "max": 55.2,
+    "unit": "V"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 5,
+     "section": "Recommended charging settings",
+     "printed": "Temperature compensation 0 mV/°C (disabled)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 5,
+     "section": "Recommended charging settings",
+     "printed": "Equalization Disabled"
+    }
+   },
+   "rebulkVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "48125a-comm-pp-2026-11-30"
+    },
+    "text": "Not stated"
+   },
+   "maxVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "48125a-comm-pp-2026-11-30"
+    },
+    "text": "58.0 V (program no higher than 57.6 V)"
+   },
+   "absorption": {
+    "rule": "Not stated",
+    "source": {
+     "doc": "48125a-comm-pp-2026-11-30"
+    }
+   }
+  },
+  "chargerType": "LiFePO4 profile chargers; Epoch 48V 15A Lithium Battery Charger listed as compatible"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 6,
+     "section": "Protection, monitoring & runtime",
+     "printed": "Charging stops at 0 °C"
+    },
+    "trigger": {
+     "value": 0,
+     "unit": "°C",
+     "source": {
+      "doc": "48125a-comm-ds-v01",
+      "page": 6,
+      "section": "Protection, monitoring & runtime",
+      "printed": "Charging stops at 0 °C"
+     }
+    },
+    "release": {
+     "value": 5,
+     "unit": "°C",
+     "source": {
+      "doc": "48125a-comm-ds-v01",
+      "page": 6,
+      "section": "Protection, monitoring & runtime",
+      "printed": "charging resumes at 5 °C"
+     }
+    },
+    "behavior": "Charging stops at 0 °C; charge current powers the heater; charging resumes at 5 °C"
+   },
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 6,
+     "section": "Protection, monitoring & runtime",
+     "printed": "Stops charging to protect the cells"
+    },
+    "behavior": "Overcharge: stops charging to protect the cells"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 6,
+     "section": "Protection, monitoring & runtime",
+     "printed": "Disconnects the load before the cells are damaged"
+    },
+    "behavior": "Over-discharge: disconnects the load before the cells are damaged"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 6,
+     "section": "Protection, monitoring & runtime",
+     "printed": "Protects against loads above the ratings"
+    },
+    "behavior": "Over-current: protects against loads above the ratings"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 6,
+     "section": "Protection, monitoring & runtime",
+     "printed": "Rapid protective cutoff"
+    },
+    "behavior": "Short circuit: rapid protective cutoff"
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 6,
+     "section": "Protection, monitoring & runtime",
+     "printed": "Disconnects when the battery is too hot"
+    },
+    "behavior": "Over-temperature: disconnects when the battery is too hot"
+   }
+  ],
+  "balancing": {
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Cell balancing 2 A active, above 0.015 V cell difference"
+   },
+   "method": "active"
+  }
+ },
+ "thermal": {
+  "charge": {
+   "min": -30,
+   "max": 55,
+   "unit": "°C",
+   "alt": "−22 to 131 °F",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 4,
+    "section": "Mechanical & environmental",
+    "printed": "Charge temperature −30 to 55 °C / −22 to 131 °F"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 55,
+   "unit": "°C",
+   "alt": "−4 to 131 °F",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 4,
+    "section": "Mechanical & environmental",
+    "printed": "−20 to 55 °C / −4 to 131 °F"
+   }
+  },
+  "heating": {
+   "chargeResumesAt": {
+    "value": 5,
+    "unit": "°C",
+    "alt": "41 °F",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 5,
+     "section": "Recommended charging settings",
+     "printed": "Charging resumes automatically when the cells reach 5 °C"
+    }
+   },
+   "present": true,
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Self-heating Yes — internal heating pads"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 1 year"
+    },
+    "alt": "32 to 95 °F",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 4,
+     "section": "Mechanical & environmental",
+     "printed": "Storage temperature 0 to 35 °C / 32 to 95 °F, up to 1 year"
+    }
+   },
+   {
+    "min": -20,
+    "max": 45,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 1 month"
+    },
+    "alt": "−4 to 113 °F",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 4,
+     "section": "Mechanical & environmental",
+     "printed": "−20 to 45 °C (−4 to 113 °F) for up to 1 month"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 15,
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Parallel connection Maximum 15 batteries"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use only matched 48125A-COMM batteries of the same age, condition and state of charge",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 7,
+     "section": "System configurations / 48V system & bank tables",
+     "printed": "Use only matched 48125A-COMM batteries of the same age"
+    }
+   }
+  ],
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "48125a-comm-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Bluetooth Yes — Epoch Li-Ion app, iOS and Android"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  },
+  "integrations": [
+   {
+    "platform": "Victron",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 8,
+     "section": "Parallel banks & Victron CAN",
+     "printed": "The batteries select a master automatically"
+    }
+   }
+  ],
+  "ports": [
+   {
+    "bus": "CAN",
+    "role": "yes; CAN-bus to Victron GX (DVCC)",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 2,
+     "section": "Overview",
+     "printed": "Yes — CAN-bus to Victron GX (DVCC)"
+    }
+   },
+   {
+    "bus": "RS485",
+    "role": "RS485-IN / RS485-OUT battery-link ports",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 7,
+     "section": "Parallel banks & Victron CAN",
+     "printed": "RS485-IN / RS485-OUT battery-link ports"
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "weight": {
+   "value": 110,
+   "unit": "lb",
+   "alt": "50 kg",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 4,
+    "section": "Mechanical & environmental",
+    "printed": "Weight 110 lb / 50 kg"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 25.2,
+    "unit": "in",
+    "alt": "640 mm",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 4,
+     "section": "Mechanical & environmental",
+     "printed": "Overall: 25.2 in L × 9.65 in W × 8.66 in H"
+    }
+   },
+   "width": {
+    "value": 9.65,
+    "unit": "in",
+    "alt": "245 mm",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 4,
+     "section": "Mechanical & environmental",
+     "printed": "Overall: 25.2 in L × 9.65 in W × 8.66 in H"
+    }
+   },
+   "height": {
+    "value": 8.66,
+    "unit": "in",
+    "alt": "220 mm",
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 4,
+     "section": "Mechanical & environmental",
+     "printed": "Overall: 25.2 in L × 9.65 in W × 8.66 in H"
+    }
+   }
+  },
+  "caseMaterial": "ABS plastic",
+  "terminals": {
+   "type": "Threaded inserts, red (+) / black (−)",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 4,
+    "section": "Mechanical & environmental",
+    "printed": "Threaded inserts, red (+) / black (−)"
+   }
+  },
+  "ipRating": "IP54",
+  "enclosureNote": "IP54 is not waterproof; do not submerge, pressure wash, or install where standing water can collect",
+  "mountingOrientation": "Upright, unless Epoch documentation for this model allows otherwise"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "min": 30,
+    "max": 50,
+    "unit": "%",
+    "conditions": {
+     "text": "long-term storage, loads disconnected"
+    },
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 9,
+     "section": "Safety, storage & commissioning",
+     "printed": "keep about 30–50% state of charge"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & commissioning",
+    "printed": "Check state of charge at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 7000,
+    "source": {
+     "doc": "48125a-comm-ds-v01",
+     "page": 3,
+     "section": "Electrical specifications",
+     "printed": "Cycle life 7,000+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "CE, RoHS, WEEE",
+   "status": "claimed",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & commissioning",
+    "printed": "Compliance marks CE, RoHS, WEEE"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UN 38.3, Class 9",
+   "status": "claimed",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & commissioning",
+    "printed": "Transport UN 38.3, Class 9"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "IP54 (IEC 60529)",
+   "status": "claimed",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & commissioning",
+    "printed": "Enclosure IP54 (IEC 60529)"
+   },
+   "scope": "battery"
+  }
+ ],
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "golf-cart",
+   "marine-house",
+   "rv-van",
+   "solar-home",
+   "backup"
+  ]
+ },
+ "components": [
+  {
+   "name": "Internal heating pads: powered only by the charger (supplying at least 0.5 A), not by stored energy",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 5,
+    "section": "Recommended charging settings",
+    "printed": "The heater runs only while a charger is connected"
+   }
+  },
+  {
+   "name": "Integrated shunt: current measurement, 0.2 A accuracy on discharge",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Integrated shunt, 0.2 A accuracy"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Cerbo GX / Ekrano GX with DVCC. Ships with battery-to-battery and CAN cables. 15P = 96 kWh.",
+   "source": {
+    "doc": "48125a-comm-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Use bolts that match the terminal thread and tighten securely; do not over-tighten",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 4,
+    "section": "Mechanical & environmental",
+    "printed": "Use bolts that match the terminal thread"
+   },
+   "topic": "terminal torque"
+  },
+  {
+   "kind": "note",
+   "text": "Cerbo GX or Ekrano GX with CAN and DVCC; batteries select a master automatically and the GX shows the bank as one battery",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 8,
+    "section": "Parallel banks & Victron CAN",
+    "printed": "The batteries select a master automatically"
+   },
+   "topic": "victron"
+  },
+  {
+   "kind": "note",
+   "text": "Series connection not approved for this model; parallel expansion up to 15 batteries",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Series connection Not approved for this model"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "2 A active, engages when cell voltages differ by more than 0.015 V",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Cell balancing 2 A active, above 0.015 V cell difference"
+   },
+   "topic": "balancing"
+  },
+  {
+   "kind": "note",
+   "text": "11-year manufacturer warranty; register within 90 days of purchase",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & commissioning",
+    "printed": "register within 90 days of purchase"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "48V energy storage for off-grid and solar systems, RV, van and boat house power, golf carts and backup power",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "48V energy storage for off-grid and solar systems,"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "No series wiring; series connection is not approved for 48125ACOMM unless Epoch provides written model-specific guidance",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 7,
+    "section": "System configurations / 48V system & bank tables",
+    "printed": "No series wiring. Series connection is not approved"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "The 300 A rating is a peak of up to 10 seconds only",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 1,
+    "section": "Cover / Master ratings",
+    "printed": "The 300 A rating is a peak of up to 10 seconds only"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not hot-connect batteries; confirm charger settings and overcurrent protection before energizing",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 8,
+    "section": "Parallel banks & Victron CAN",
+    "printed": "Do not hot-connect batteries; confirm charger settings"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Fully charge each battery before connecting it into a bank",
+   "source": {
+    "doc": "48125a-comm-ds-v01",
+    "page": 7,
+    "section": "System configurations / 48V system & bank tables",
+    "printed": "Fully charge each battery before connecting it into a bank."
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 2199,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "48125a-comm-ds-v01",
+  "48125a-comm-manual-v01",
+  "48125a-comm-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01"
+ }
+}

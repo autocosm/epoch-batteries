@@ -1,0 +1,707 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "1250A-ES",
+ "identity": {
+  "name": "12V 50Ah Essential",
+  "series": "Essential",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/12v-50ah-marine-lithium-battery"
+ },
+ "chemistry": {
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 12.8,
+   "unit": "V",
+   "qualifier": "nominal",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "VOLTAGE AND CAPACITY",
+    "printed": "Nominal voltage 12.8V"
+   }
+  },
+  "capacity": {
+   "value": 50,
+   "unit": "Ah",
+   "qualifier": "nominal",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "VOLTAGE AND CAPACITY",
+    "printed": "Nominal capacity 50Ah"
+   }
+  },
+  "energy": {
+   "value": 640,
+   "unit": "Wh",
+   "qualifier": "nominal",
+   "alt": "0.64kWh",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "VOLTAGE AND CAPACITY",
+    "printed": "Stored energy 640Wh / 0.64kWh (nominal)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 10.0,
+   "max": 14.6,
+   "unit": "V",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "VOLTAGE AND CAPACITY",
+    "printed": "Operating voltage range 10.0V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 14.6,
+   "unit": "V",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "VOLTAGE AND CAPACITY",
+    "printed": "Maximum charge voltage 14.6V"
+   }
+  },
+  "continuousPower": {
+   "value": 640,
+   "unit": "W",
+   "qualifier": "approx",
+   "conditions": {
+    "text": "50A at 12.8V"
+   },
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "CURRENT RATINGS",
+    "printed": "Max continuous power About 640W"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 50,
+   "unit": "A",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "CURRENT RATINGS",
+    "printed": "Max continuous discharge 50A"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 170,
+    "unit": "A",
+    "conditions": {
+     "durationS": 3,
+     "text": "start-up surges only"
+    },
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 2,
+     "section": "CURRENT RATINGS",
+     "printed": "Peak discharge 170A for up to 3 seconds"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 1,
+    "section": "Specifications",
+    "printed": "(not a cranking battery)"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 50,
+   "unit": "A",
+   "conditions": {
+    "text": "all charging sources combined"
+   },
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "CURRENT RATINGS",
+    "printed": "Max continuous charge 50A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 25,
+   "unit": "A",
+   "conditions": {
+    "text": "for one battery; 50% of bank capacity for multi-battery banks"
+   },
+   "alt": "0.5C",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "CURRENT RATINGS",
+    "printed": "Recommended charge current 25A (0.5C)"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 30,
+     "unit": "min",
+     "conditions": {
+      "text": "per 200Ah of bank capacity"
+     },
+     "source": {
+      "doc": "1250a-es-ds-v03",
+      "page": 3,
+      "section": "RECOMMENDED CHARGING SETTINGS",
+      "printed": "Absorption time 30 minutes per 200Ah"
+     }
+    },
+    "rule": "30 min per 200 Ah of bank"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 3,
+     "section": "RECOMMENDED CHARGING SETTINGS",
+     "printed": "Bulk / absorption voltage 14.2V"
+    },
+    "min": 14.2,
+    "max": 14.6,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 3,
+     "section": "RECOMMENDED CHARGING SETTINGS",
+     "printed": "Float voltage Disabled (preferred) or 13.4V"
+    },
+    "min": 13.4,
+    "max": 13.8,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 3,
+     "section": "RECOMMENDED CHARGING SETTINGS",
+     "printed": "Re-bulk voltage 13.2V (if programmable)"
+    },
+    "value": 13.2,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 3,
+     "section": "RECOMMENDED CHARGING SETTINGS",
+     "printed": "BMS high-voltage cutoff 14.6V"
+    },
+    "value": 14.6,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 3,
+     "section": "RECOMMENDED CHARGING SETTINGS",
+     "printed": "Temperature compensation 0 mV/°C (off)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 3,
+     "section": "RECOMMENDED CHARGING SETTINGS",
+     "printed": "Equalization Disabled: do not use lead-acid equalization"
+    }
+   }
+  },
+  "chargerType": "12V LiFePO4 charger, converter, inverter charger, solar charge controller or DC-to-DC charger"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 3,
+     "section": "MECHANICAL AND ENVIRONMENTAL",
+     "printed": "the BMS blocks charging below 0°C"
+    },
+    "trigger": {
+     "value": 0,
+     "unit": "°C",
+     "conditions": {
+      "text": "BMS blocks charging below this temperature"
+     },
+     "source": {
+      "doc": "1250a-es-ds-v03",
+      "page": 3,
+      "section": "MECHANICAL AND ENVIRONMENTAL",
+      "printed": "the BMS blocks charging below 0°C"
+     }
+    },
+    "behavior": "BMS disconnect"
+   },
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 3,
+     "section": "PROTECTION AND COMPLIANCE",
+     "printed": "BMS protection Overcharge, over-discharge, over-current"
+    },
+    "behavior": "BMS disconnect"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 3,
+     "section": "PROTECTION AND COMPLIANCE",
+     "printed": "BMS protection Overcharge, over-discharge, over-current"
+    },
+    "behavior": "BMS disconnect"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 3,
+     "section": "PROTECTION AND COMPLIANCE",
+     "printed": "BMS protection Overcharge, over-discharge, over-current"
+    },
+    "behavior": "BMS disconnect"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 3,
+     "section": "PROTECTION AND COMPLIANCE",
+     "printed": "BMS protection Overcharge, over-discharge, over-current"
+    },
+    "behavior": "BMS disconnect"
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 3,
+     "section": "PROTECTION AND COMPLIANCE",
+     "printed": "BMS protection Overcharge, over-discharge, over-current"
+    },
+    "behavior": "BMS disconnect"
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": 0,
+   "max": 55,
+   "unit": "°C",
+   "alt": "32°F to 131°F",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 3,
+    "section": "MECHANICAL AND ENVIRONMENTAL",
+    "printed": "Charge temperature 0°C to 55°C"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 60,
+   "unit": "°C",
+   "alt": "-4°F to 140°F",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 3,
+    "section": "MECHANICAL AND ENVIRONMENTAL",
+    "printed": "Discharge temperature -20°C to 60°C"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended; up to 12 months"
+    },
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 3,
+     "section": "MECHANICAL AND ENVIRONMENTAL",
+     "printed": "Storage temperature 0°C to 35°C"
+    }
+   }
+  ],
+  "heating": {
+   "present": false,
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "GENERAL",
+    "printed": "Internal heating No"
+   }
+  }
+ },
+ "configuration": {
+  "series": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "SERIES AND PARALLEL CONFIGURATION",
+    "printed": "Series Up to 4 batteries (24V, 36V or 48V"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "SERIES AND PARALLEL CONFIGURATION",
+    "printed": "Parallel Up to 4 batteries (200Ah, 2.56kWh at 12V)"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Matched 1250A-ES batteries of the same age, capacity and state of charge; fully charge each before connecting",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 2,
+     "section": "SERIES AND PARALLEL CONFIGURATION",
+     "printed": "Matched 1250A-ES batteries of the same age"
+    }
+   }
+  ]
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 1,
+    "section": "Specifications",
+    "printed": "Bluetooth monitoring Yes: free Epoch Pro app"
+   },
+   "apps": [
+    "Epoch Pro"
+   ]
+  }
+ },
+ "mechanical": {
+  "weight": {
+   "value": 14.3,
+   "unit": "lb",
+   "alt": "6.5 kg",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "DIMENSIONS AND WEIGHT",
+    "printed": "Weight 14.3 lb (6.5 kg)"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 9,
+    "unit": "in",
+    "alt": "229 mm",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 2,
+     "section": "DIMENSIONS AND WEIGHT",
+     "printed": "Length 9 in (229 mm)"
+    }
+   },
+   "width": {
+    "value": 6,
+    "unit": "in",
+    "alt": "152 mm",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 2,
+     "section": "DIMENSIONS AND WEIGHT",
+     "printed": "Width 6 in (152 mm)"
+    }
+   },
+   "height": {
+    "value": 8.5,
+    "unit": "in",
+    "conditions": {
+     "text": "terminals included"
+    },
+    "alt": "216 mm",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 2,
+     "section": "DIMENSIONS AND WEIGHT",
+     "printed": "Height 8.5 in (216 mm), terminals included"
+    }
+   }
+  },
+  "terminals": {
+   "type": "Bolt terminals",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "DIMENSIONS AND WEIGHT",
+    "printed": "Terminals Bolt terminals: use the supplied hardware"
+   }
+  },
+  "ipRating": "IP54",
+  "enclosureNote": "Dust protected and splash resistant; not waterproof or submersible",
+  "mountingOrientation": "Upright, unless Epoch documentation for this model allows otherwise"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "value": 50,
+    "unit": "%",
+    "qualifier": "at-least",
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 3,
+     "section": "MECHANICAL AND ENVIRONMENTAL",
+     "printed": "About 50% state of charge or higher"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 3,
+    "section": "MECHANICAL AND ENVIRONMENTAL",
+    "printed": "check and recharge at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 4000,
+    "source": {
+     "doc": "1250a-es-ds-v03",
+     "page": 2,
+     "section": "GENERAL",
+     "printed": "Cycle life 4,000 cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "CE",
+   "status": "claimed",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 3,
+    "section": "PROTECTION AND COMPLIANCE",
+    "printed": "Compliance marks CE, RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 3,
+    "section": "PROTECTION AND COMPLIANCE",
+    "printed": "Compliance marks CE, RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UN 38.3",
+   "status": "claimed",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 3,
+    "section": "PROTECTION AND COMPLIANCE",
+    "printed": "Transport UN 38.3"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "IEC 60529",
+   "status": "claimed",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "GENERAL",
+    "printed": "Enclosure protection IP54 (IEC 60529)"
+   },
+   "scope": "battery"
+  }
+ ],
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "notFor": [
+   "Not a drop-in replacement for every lead-acid installation"
+  ],
+  "uses": [
+   "trolling",
+   "marine-house",
+   "rv-van",
+   "solar-home",
+   "backup"
+  ]
+ },
+ "guidance": [
+  {
+   "kind": "note",
+   "text": "Use the supplied hardware and the torque on the product labeling",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "DIMENSIONS AND WEIGHT",
+    "printed": "Bolt terminals: use the supplied hardware and the"
+   },
+   "topic": "terminal torque"
+  },
+  {
+   "kind": "note",
+   "text": "Up to 4 in series and up to 4 in parallel; maximum 4S4P (16 batteries)",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "SERIES AND PARALLEL CONFIGURATION",
+    "printed": "Maximum configuration 4S4P (16 batteries)"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited warranty: 3 years of free replacement, then 40% off MSRP through Year 11; register within 90 days or keep proof of purchase",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 2,
+    "section": "GENERAL",
+    "printed": "11-year limited warranty: 3 years of free replacement"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "caution",
+   "text": "Check tray fit, terminal clearance, cable size, overcurrent protection and charger profile first",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 1,
+    "section": "Applications",
+    "printed": "check tray fit, terminal clearance, cable size"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Install a fuse or DC-rated breaker as close as practical to the battery positive terminal",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 3,
+    "section": "PROTECTION AND COMPLIANCE",
+    "printed": "Install a fuse or DC-rated breaker as close as practical"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Epoch 12V 15A Lithium Battery Charger (compatible; a charger below 25A is suitable, just slower)",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 3,
+    "section": "RECOMMENDED CHARGING SETTINGS",
+    "printed": "Compatible charger Epoch 12V 15A Lithium Battery Charger"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "Kayak and small-boat trolling motors with maximum current draw at or below 50A continuous",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 1,
+    "section": "Applications",
+    "printed": "Kayak and small-boat trolling motors whose maximum"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "note",
+   "text": "Marine electronics: fish finders, sonar, GPS units and chartplotters",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 1,
+    "section": "Applications",
+    "printed": "Marine electronics: fish finders, sonar, GPS units"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "note",
+   "text": "Small RV, camper, teardrop, van and overland auxiliary 12V systems",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 1,
+    "section": "Applications",
+    "printed": "Small RV, camper, teardrop, van and overland"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "note",
+   "text": "Portable solar storage, backup and portable power boxes, ham radio and communications",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 1,
+    "section": "Applications",
+    "printed": "Backup and portable power boxes, ham radio and"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "note",
+   "text": "24V, 36V and 48V systems with up to four matched batteries in series",
+   "source": {
+    "doc": "1250a-es-ds-v03",
+    "page": 1,
+    "section": "Applications",
+    "printed": "24V, 36V and 48V systems with up to four matched"
+   },
+   "topic": "applications"
+  }
+ ],
+ "listing": {
+  "priceUsd": 299,
+  "reviews": 37,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "1250a-es-ds-v03",
+  "1250a-es-manual-v03",
+  "1250a-es-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01"
+ }
+}

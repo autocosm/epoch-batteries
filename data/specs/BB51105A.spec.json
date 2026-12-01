@@ -1,0 +1,220 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "BB51105A",
+ "identity": {
+  "name": "48V 105Ah Golf Battery (battery only)",
+  "series": "Golf",
+  "lifecycle": "active",
+  "family": "Big Box",
+  "productPage": "https://www.epochbatteries.com/products/48v-105ah-limax-series-lithium-lifepo4-golf-cart-battery"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 51.2,
+   "unit": "V",
+   "source": {
+    "doc": "bb51105a-pp-2026-11-30"
+   }
+  },
+  "capacity": {
+   "value": 105,
+   "unit": "Ah",
+   "source": {
+    "doc": "bb51105a-pp-2026-11-30"
+   }
+  },
+  "energy": {
+   "value": 5.38,
+   "unit": "kWh",
+   "source": {
+    "doc": "bb51105a-pp-2026-11-30"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 200,
+   "unit": "A",
+   "source": {
+    "doc": "bb51105a-pp-2026-11-30"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300.0,
+    "unit": "A",
+    "conditions": {
+     "durationS": 15.0
+    },
+    "source": {
+     "doc": "bb51105a-pp-2026-11-30"
+    }
+   },
+   {
+    "value": 700.0,
+    "unit": "A",
+    "conditions": {
+     "durationS": 2.0
+    },
+    "source": {
+     "doc": "bb51105a-pp-2026-11-30"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "bb51105a-pp-2026-11-30"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 100,
+   "unit": "A",
+   "source": {
+    "doc": "bb51105a-pp-2026-11-30"
+   }
+  },
+  "profile": {
+   "bulkAbsorbVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb51105a-pp-2026-11-30"
+    },
+    "text": "Lithium charger (not included)"
+   },
+   "float": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb51105a-pp-2026-11-30"
+    },
+    "text": "Not stated"
+   },
+   "rebulkVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb51105a-pp-2026-11-30"
+    },
+    "text": "Not stated"
+   },
+   "equalization": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb51105a-pp-2026-11-30"
+    },
+    "text": "Do not use (no equalize or desulfate modes)"
+   },
+   "temperatureCompensation": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb51105a-pp-2026-11-30"
+    },
+    "text": "Not used"
+   },
+   "maxVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb51105a-pp-2026-11-30"
+    },
+    "text": "58.4 V"
+   },
+   "absorption": {
+    "rule": "Not stated",
+    "source": {
+     "doc": "bb51105a-pp-2026-11-30"
+    }
+   }
+  }
+ },
+ "configuration": {
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "bb51105a-pp-2026-11-30"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 2,
+   "source": {
+    "doc": "bb51105a-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "bb51105a-pp-2026-11-30"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  }
+ },
+ "mechanical": {
+  "ipRating": "IP67",
+  "dimensions": {
+   "length": {
+    "value": 18.1,
+    "unit": "in",
+    "source": {
+     "doc": "bb51105a-pp-2026-11-30"
+    }
+   },
+   "width": {
+    "value": 13.4,
+    "unit": "in",
+    "source": {
+     "doc": "bb51105a-pp-2026-11-30"
+    }
+   },
+   "height": {
+    "value": 9.8,
+    "unit": "in",
+    "source": {
+     "doc": "bb51105a-pp-2026-11-30"
+    }
+   }
+  }
+ },
+ "life": {
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "source": {
+     "doc": "bb51105a-pp-2026-11-30"
+    }
+   }
+  ]
+ },
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Battery only: no charger or kit parts. Operating range 40–58.4 V. The page says submersible to 1 m; the kit page says do not submerge (see doc health).",
+   "source": {
+    "doc": "bb51105a-pp-2026-11-30"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 1999,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "bb51105a-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "Product page values (no datasheet published), 2026-11-30",
+  "notes": "No datasheet is published for this model. Values come from the product page and carry no page numbers."
+ }
+}

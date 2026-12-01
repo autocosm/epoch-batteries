@@ -1,0 +1,880 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "3650A-H",
+ "identity": {
+  "name": "36V 50Ah Essential (trolling)",
+  "series": "Essential",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/36v-50ah-lithium-trolling-motor-battery"
+ },
+ "chemistry": {
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 38.4,
+   "unit": "V",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Nominal voltage 38.4 V"
+   }
+  },
+  "capacity": {
+   "value": 50,
+   "unit": "Ah",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Nominal capacity 50 Ah"
+   }
+  },
+  "energy": {
+   "value": 1.92,
+   "unit": "kWh",
+   "alt": "1,920 Wh",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Stored energy (nominal) 1.92 kWh (1,920 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 30.0,
+   "max": 43.8,
+   "unit": "V",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Operating voltage range 30.0–43.8 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 43.8,
+   "unit": "V",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Maximum charge voltage 43.8 V"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 100,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Max continuous discharge 100 A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 25,
+   "unit": "A",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Recommended discharge current 25 A"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 130,
+    "unit": "A",
+    "qualifier": "max",
+    "conditions": {
+     "durationS": 10
+    },
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Peak discharge 130 A for up to 10 s"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 1,
+    "section": "Cover",
+    "printed": "is not a cranking-rated battery"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 50,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Max continuous charge 50 A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 25,
+   "unit": "A",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Recommended charge current 25 A"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "qualifier": "max",
+     "conditions": {
+      "text": "or charge current ≤ C/20 (2.5 A), whichever comes first"
+     },
+     "source": {
+      "doc": "3650a-h-ds-v02",
+      "page": 5,
+      "section": "04 CHARGING AND THERMAL MANAGEMENT",
+      "printed": "Absorption end Charge current ≤ C/20 (2.5 A) or 15 min"
+     }
+    },
+    "rule": "Until ≤ C/20 (2.5 A) or 15 min"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 5,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "Bulk / absorption voltage 42.6–43.2 V"
+    },
+    "min": 42.6,
+    "max": 43.2,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 5,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "Float voltage Disabled (preferred) or 40.0–"
+    },
+    "min": 40.0,
+    "max": 40.8,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 5,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "Re-bulk voltage 39.6 V"
+    },
+    "value": 39.6,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 5,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "BMS high-voltage cutoff 43.8 V"
+    },
+    "value": 43.8,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 5,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "Temperature compensation 0 mV/°C (off)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 5,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "Equalization Disabled"
+    }
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 120,
+    "unit": "A",
+    "qualifier": "max",
+    "conditions": {
+     "durationS": 10
+    },
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Peak charge 120 A for up to 10 s"
+    }
+   }
+  ],
+  "chargerType": "LiFePO4 profile only; AC, inverter, solar and DC-DC sources"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charging disabled at 0 °C"
+    },
+    "trigger": {
+     "value": 0,
+     "unit": "°C",
+     "source": {
+      "doc": "3650a-h-ds-v02",
+      "page": 6,
+      "section": "05 BMS PROTECTION AND PERFORMANCE",
+      "printed": "Charging disabled at 0 °C"
+     }
+    },
+    "release": {
+     "value": 5,
+     "unit": "°C",
+     "source": {
+      "doc": "3650a-h-ds-v02",
+      "page": 6,
+      "section": "05 BMS PROTECTION AND PERFORMANCE",
+      "printed": "resumes at 5 °C after heating"
+     }
+    }
+   },
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Disconnects or limits operation to protect the cells"
+    },
+    "behavior": "Overcharge: disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Disconnects or limits operation to protect the cells"
+    },
+    "behavior": "Over-discharge: disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Protects against sustained loads above ratings"
+    },
+    "behavior": "Protects against sustained loads above ratings"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Short circuit Rapid BMS cutoff"
+    },
+    "behavior": "Rapid BMS cutoff"
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "High temperature Disconnects outside the operating range"
+    },
+    "behavior": "Disconnects outside the operating range"
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": -20,
+   "max": 55,
+   "unit": "°C",
+   "conditions": {
+    "text": "with internal heating"
+   },
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "−20 °C to 55 °C (−4 °F to 131 °F)"
+   },
+   "status": "conflict",
+   "note": "Charging is disabled below 0 °C at the cell; see I23."
+  },
+  "discharge": {
+   "min": -20,
+   "max": 60,
+   "unit": "°C",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Discharge temperature −20 °C to 60 °C"
+   }
+  },
+  "heating": {
+   "lowestAmbientForCharging": {
+    "value": -40,
+    "unit": "°C",
+    "conditions": {
+     "text": "rated external ambient; heating system tested to −20 °C (−4 °F)"
+    },
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Rated external ambient Down to −40 °C (−40 °F)"
+    }
+   },
+   "chargeBlockedBelow": {
+    "value": 0,
+    "unit": "°C",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Low-temperature charge cut-off 0 °C (32 °F)"
+    }
+   },
+   "chargeResumesAt": {
+    "value": 5,
+    "unit": "°C",
+    "alt": "41 °F",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Automatically at 5 °C (41 °F)"
+    }
+   },
+   "present": true,
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Heater power source Incoming charge current only"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "max 12 months"
+    },
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "0 °C to 35 °C (32 °F to 95 °F)"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "series": {
+   "allowed": "no",
+   "max": 1,
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Series connection Max 1 — do not connect in series"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Parallel connection Max 4 batteries, plug and play"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use only matched 3650A-H batteries of similar age, condition and firmware",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 7,
+     "section": "06 SYSTEM CONFIGURATION",
+     "printed": "Use only matched 3650A-H batteries of similar age"
+    }
+   }
+  ]
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Bluetooth Yes — Epoch Li-Ion app"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  }
+ },
+ "mechanical": {
+  "weight": {
+   "value": 35,
+   "unit": "lb",
+   "alt": "15.9 kg",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Weight 35 lb (15.9 kg)"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "min": 8,
+    "max": 12,
+    "unit": "N·m",
+    "alt": "71–106 in-lb",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Terminal torque 8–12 N·m (71–106 in-lb)"
+    }
+   },
+   "type": "M8 female",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Terminal type M8 female"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 13.0,
+    "unit": "in",
+    "alt": "330.2 mm",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H) 13.0 × 6.8 × 9.44 in"
+    }
+   },
+   "width": {
+    "value": 6.8,
+    "unit": "in",
+    "alt": "172.7 mm",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H) 13.0 × 6.8 × 9.44 in"
+    }
+   },
+   "height": {
+    "value": 9.44,
+    "unit": "in",
+    "alt": "239.8 mm",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H) 13.0 × 6.8 × 9.44 in"
+    }
+   }
+  },
+  "caseMaterial": "ABS / PC blend",
+  "flammabilityRating": "UL94-V0",
+  "ipRating": "IP65",
+  "enclosureNote": "Not submersible",
+  "mountingOrientation": "Upright unless Epoch documentation for this model allows otherwise",
+  "caseGroup": "BCI Group 31"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "min": 50,
+    "unit": "%",
+    "qualifier": "at-least",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 8,
+     "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+     "printed": "at about 50% SOC or higher"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "check SOC at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 4000,
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 2,
+     "section": "01 PRODUCT OVERVIEW",
+     "printed": "Cycle life 4,000+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1642",
+   "status": "claimed",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Cell-level certifications UL 1642; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Cell-level certifications UL 1642; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "CE",
+   "status": "claimed",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Product CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Product CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UN 38.3",
+   "status": "claimed",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Transport UN 38.3; Class 9 lithium battery"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "Class 9 lithium battery shipping classification",
+   "status": "claimed",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Transport UN 38.3; Class 9 lithium battery"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "IEC 60529",
+   "status": "claimed",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Enclosure IP65 per IEC 60529"
+   },
+   "scope": "battery"
+  }
+ ],
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "trolling",
+   "marine-house",
+   "rv-van",
+   "solar-home",
+   "backup"
+  ],
+  "notFor": [
+   "Submerging or pressure-washing; mounting where water can pool"
+  ]
+ },
+ "components": [
+  {
+   "name": "BMS-integrated shunt: 0.2 A accuracy on discharge; no external shunt needed",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Current sensing BMS-integrated shunt; 0.2 A"
+   }
+  },
+  {
+   "name": "Heating pads: powered by incoming charge current; warm the battery to 5 °C before charging resumes",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Below 0 °C, charge current powers heating pads"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Heater runs only on charger current (at least 0.5 A). Charging stops at 0 °C, resumes at 5 °C. Peak charge 120 A for 10 s. Up to 4 in parallel; no series.",
+   "source": {
+    "doc": "3650a-h-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Parallel only, max 4 batteries (up to 200 Ah); do not connect in series",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Series connection Max 1 — do not connect in series"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited manufacturer warranty",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "11-year limited manufacturer warranty"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Excludes storage above 60 °C (140 °F) or below −40 °C (−40 °F), and batteries left uncharged for more than three months",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Warranty excludes storage above 60 °C (140 °F)"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Epoch 36V 15A LiFePO4 battery charger",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Epoch 36V 15A LiFePO4 battery charger"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "Epoch battery tray for 3650A-H",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Epoch battery tray for 3650A-H"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "36 V trolling motors; RV, marine house-power, solar, off-grid, backup, van and camper systems",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Designed for RV, marine house-power, solar, off-grid"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "DANGER: short-circuit hazard; never connect the terminals together or bridge them",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Short-circuit hazard. Never connect the"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "BMS does not replace a correctly rated external fuse or DC breaker; do not bypass the BMS or defeat the low-temperature lockout",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "The internal BMS does not replace a correctly rated"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Stop use if the battery is swollen, leaking, smoking, unusually hot or damaged",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Stop use if the battery is swollen, leaking"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Size continuous loads, conductors and overcurrent protection to the 100 A continuous rating; 130 A applies only up to 10 s",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Size continuous loads, conductors and overcurrent"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Use a LiFePO4 charge profile with equalization and temperature compensation disabled",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Use a LiFePO4 charge profile with equalization"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Tighten M8 terminal hardware to 8–12 N·m (71–106 in-lb); do not over-tighten",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Tighten the M8 terminal hardware to 8–12 N·m"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Place the main fuse or DC-rated breaker as close as practical to the battery positive terminal",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Place the main fuse or DC-rated breaker as close as"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge each battery fully and bring all to the same state of charge before connecting",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 7,
+    "section": "06 SYSTEM CONFIGURATION",
+    "printed": "Charge each battery fully and bring all to the same"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Do not hot-connect batteries; pre-charge large inverters where required",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 7,
+    "section": "06 SYSTEM CONFIGURATION",
+    "printed": "Do not hot-connect batteries."
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Disconnect loads and chargers; check SOC at least every 3 months and recharge as needed",
+   "source": {
+    "doc": "3650a-h-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Disconnect loads and chargers; check SOC at least"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 749,
+  "reviews": 7,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "3650a-h-ds-v02",
+  "3650a-h-manual-v02",
+  "3650a-h-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I23",
+   "I31",
+   "I32"
+  ]
+ }
+}
