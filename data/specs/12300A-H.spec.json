@@ -1,0 +1,954 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "12300A-H",
+ "identity": {
+  "name": "12V 300Ah Essential",
+  "series": "Essential",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/12v-300ah-group-31-lithium-battery"
+ },
+ "chemistry": {
+  "cellConfiguration": "4S1P",
+  "source": {
+   "doc": "12300a-h-ds-v02",
+   "page": 2,
+   "section": "01 Product Overview",
+   "printed": "Cell configuration 4S1P"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 12.8,
+   "unit": "V",
+   "qualifier": "nominal",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Nominal voltage 12.8 V"
+   }
+  },
+  "capacity": {
+   "value": 300,
+   "unit": "Ah",
+   "qualifier": "nominal",
+   "conditions": {
+    "text": "@ 0.2C"
+   },
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Nominal capacity 300 Ah @ 0.2C"
+   }
+  },
+  "energy": {
+   "value": 3840,
+   "unit": "Wh",
+   "qualifier": "nominal",
+   "alt": "3.84 kWh",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Stored energy (nominal) 3.84 kWh (3,840 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 10.0,
+   "max": 14.6,
+   "unit": "V",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Operating voltage range 10.0–14.6 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 14.6,
+   "unit": "V",
+   "qualifier": "max",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Maximum charge voltage 14.6 V"
+   }
+  },
+  "minimumVoltage": {
+   "value": 10.0,
+   "unit": "V",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Low-voltage disconnect 10.0 V"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "qualifier": "max",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Self-discharge ≤ 3% per month"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 200,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Max continuous discharge 200 A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 150,
+   "unit": "A",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Recommended discharge current 150 A"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 400,
+    "unit": "A",
+    "qualifier": "max",
+    "conditions": {
+     "durationS": 3
+    },
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Peak discharge 400 A for up to 3 s"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 1,
+    "printed": "The 12300A-H is not a cranking-rated battery"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 200,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Max continuous charge 200 A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 100,
+   "unit": "A",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Recommended charge current 100 A"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "qualifier": "max",
+     "source": {
+      "doc": "12300a-h-ds-v02",
+      "page": 5,
+      "section": "04 Charging and Thermal Management",
+      "printed": "or 15 min, whichever comes first"
+     }
+    },
+    "rule": "Until ≤ C/20 (15 A) or 15 min"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Bulk / absorption voltage 14.2–14.4 V"
+    },
+    "min": 14.2,
+    "max": 14.4,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Disabled (preferred) or 13.3–13.6 V"
+    },
+    "min": 13.3,
+    "max": 13.6,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Re-bulk voltage 13.2 V"
+    },
+    "value": 13.2,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "BMS high-voltage cutoff 14.6 V"
+    },
+    "value": 14.6,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "0 mV/°C (off)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Equalization Disabled"
+    }
+   }
+  },
+  "chargerType": "LiFePO4 charger; no lead-acid, AGM or gel profiles"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Short-circuit protection 800 A @ 500 µs"
+    },
+    "trigger": {
+     "value": 800,
+     "unit": "A",
+     "source": {
+      "doc": "12300a-h-ds-v02",
+      "page": 3,
+      "section": "02 Electrical Specifications",
+      "printed": "Short-circuit protection 800 A @ 500 µs"
+     }
+    },
+    "delay": {
+     "value": 0.0005,
+     "unit": "s",
+     "source": {
+      "doc": "12300a-h-ds-v02",
+      "page": 3,
+      "section": "02 Electrical Specifications",
+      "printed": "Short-circuit protection 800 A @ 500 µs"
+     }
+    },
+    "behavior": "Rapid cutoff"
+   },
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Charging disabled at 0 °C; resumes at 5 °C"
+    },
+    "trigger": {
+     "value": 0,
+     "unit": "°C",
+     "source": {
+      "doc": "12300a-h-ds-v02",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "Charging disabled at 0 °C; resumes at 5 °C"
+     }
+    },
+    "release": {
+     "value": 5,
+     "unit": "°C",
+     "source": {
+      "doc": "12300a-h-ds-v02",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "Charging disabled at 0 °C; resumes at 5 °C"
+     }
+    },
+    "behavior": "Charging disabled in cold; resumes after heating"
+   },
+   {
+    "kind": "pack-undervoltage",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Low-voltage disconnect at 10.0 V"
+    },
+    "trigger": {
+     "value": 10.0,
+     "unit": "V",
+     "source": {
+      "doc": "12300a-h-ds-v02",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "Low-voltage disconnect at 10.0 V"
+     }
+    },
+    "release": {
+     "value": 12.0,
+     "unit": "V",
+     "source": {
+      "doc": "12300a-h-ds-v02",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "reconnect at 12.0 V"
+     }
+    },
+    "behavior": "Low-voltage disconnect; resumes on recovery"
+   },
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Disconnects or limits operation to protect the cells"
+    },
+    "behavior": "Disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Protects against sustained loads above ratings"
+    },
+    "behavior": "Protects against sustained loads above ratings"
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Disconnects outside the operating range"
+    },
+    "behavior": "Disconnects outside the operating range"
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": -20,
+   "max": 55,
+   "unit": "°C",
+   "alt": "−4 °F to 131 °F",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Charge temperature (with heating) −20 °C to 55 °C"
+   },
+   "status": "conflict",
+   "note": "Charging is disabled below 0 °C at the cell; see I23."
+  },
+  "discharge": {
+   "min": -20,
+   "max": 60,
+   "unit": "°C",
+   "alt": "−4 °F to 140 °F",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Discharge temperature −20 °C to 60 °C (−4 °F to 140 °F)"
+   }
+  },
+  "heating": {
+   "lowestAmbientForCharging": {
+    "value": -40,
+    "unit": "°C",
+    "alt": "−40 °F",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Rated external ambient Down to −40 °C (−40 °F)"
+    }
+   },
+   "chargeBlockedBelow": {
+    "value": 0,
+    "unit": "°C",
+    "alt": "32 °F",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Low-temperature charge cut-off 0 °C (32 °F)"
+    }
+   },
+   "chargeResumesAt": {
+    "value": 5,
+    "unit": "°C",
+    "alt": "41 °F",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Automatically at 5 °C (41 °F)"
+    }
+   },
+   "present": true,
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Internal heating Yes — for cold-weather charging"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "alt": "32 °F to 95 °F",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Storage temperature (recommended)"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "series": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Series connection Max 4 batteries (up to 48 V"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Parallel connection Max 4 batteries (up to 1,200 Ah)"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use only matched 12300A-H batteries of similar age, condition and firmware",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 7,
+     "section": "06 System Configuration",
+     "printed": "Use only matched 12300A-H batteries of similar age"
+    }
+   }
+  ]
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Bluetooth Yes — Epoch Li-Ion app (iOS and"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  }
+ },
+ "mechanical": {
+  "weight": {
+   "value": 58,
+   "unit": "lb",
+   "alt": "26.3 kg",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Weight 58 lb (26.3 kg)"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "min": 8,
+    "max": 12,
+    "unit": "N·m",
+    "alt": "71–106 in-lb",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "Terminal torque 8–12 N·m (71–106 in-lb)"
+    }
+   },
+   "type": "M8 bolt",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Terminal type M8 bolt"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 13.75,
+    "unit": "in",
+    "alt": "349.3 mm",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "13.75 × 7.63 × 10.00 in (349.3 ×"
+    }
+   },
+   "width": {
+    "value": 7.63,
+    "unit": "in",
+    "alt": "193.8 mm",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "13.75 × 7.63 × 10.00 in (349.3 ×"
+    }
+   },
+   "height": {
+    "value": 10.0,
+    "unit": "in",
+    "alt": "254.0 mm",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "13.75 × 7.63 × 10.00 in (349.3 ×"
+    }
+   },
+   "lengthAtHandles": {
+    "value": 15.5,
+    "unit": "in",
+    "source": {
+     "doc": "12300a-h-pp-2026-11-30"
+    }
+   }
+  },
+  "caseMaterial": "ABS / PC blend, UL94-V0 flame rating",
+  "flammabilityRating": "UL94-V0",
+  "ipRating": "IP54",
+  "enclosureNote": "Dust-protected and splash-resistant; not submersible",
+  "mountingOrientation": "Upright unless Epoch documentation for this model allows another orientation",
+  "caseGroup": "BCI Group 31"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "value": 50,
+    "unit": "%",
+    "qualifier": "at-least",
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 9,
+     "section": "07 Safety, Storage and Compliance",
+     "printed": "at about 50% SOC or higher"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "check SOC at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 4000,
+    "source": {
+     "doc": "12300a-h-ds-v02",
+     "page": 2,
+     "section": "01 Product Overview",
+     "printed": "Cycle life 4,000+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1642",
+   "status": "claimed",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Cell-level certifications UL 1642"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "CE",
+   "status": "claimed",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Product CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Product CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UN 38.3",
+   "status": "claimed",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Transport UN 38.3; Class 9 lithium battery"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "Class 9 lithium battery shipping",
+   "status": "claimed",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Transport UN 38.3; Class 9 lithium battery"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "IEC 60529 (IP54 enclosure)",
+   "status": "claimed",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Enclosure IP54 per IEC 60529"
+   },
+   "scope": "battery"
+  }
+ ],
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "marine-house",
+   "rv-van",
+   "solar-home"
+  ],
+  "notFor": [
+   "Cranking duty (not a cranking-rated battery)",
+   "Lead-acid, AGM or gel charge profiles"
+  ]
+ },
+ "components": [
+  {
+   "name": "Heating pads: powered by incoming charge current only, never stored battery energy; heater activation needs charger supplying at least 0.5 A",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Heater power source Incoming charge current only"
+   }
+  },
+  {
+   "name": "BMS-integrated shunt: 0.2 A accuracy on discharge",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "BMS-integrated shunt; 0.2 A"
+   }
+  },
+  {
+   "name": "Inverter / load cutoff: 11.2 V",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Inverter / load cutoff 11.2 V"
+   }
+  },
+  {
+   "name": "Internal resistance: ≤ 30 mΩ",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Internal resistance ≤ 30 mΩ"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Best-reviewed product on the site. Recommended sustained discharge 150 A (0.5C). Not for engine starting.",
+   "source": {
+    "doc": "12300a-h-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Max 4 in series and 4 in parallel (4S4P, 16 batteries)",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 7,
+    "section": "06 System Configuration",
+    "printed": "Maximum 4 in series and 4 in parallel (4S4P, 16 batteries)"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited manufacturer warranty",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "11-year limited manufacturer"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Excludes storage above 60 °C (140 °F) or below −40 °C (−40 °F), and batteries left uncharged for more than three months",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Warranty excludes storage above 60 °C (140 °F)"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Epoch 12V 15A lithium battery charger",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Epoch 12V 15A lithium battery charger"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "Epoch battery tray for 12300A-H / 12334A-H / 12314-ECO",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Epoch battery tray for 12300A-H / 12334A-H / 12314-"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "Heavy-duty power distribution block",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Heavy-duty power distribution block"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "RV, camper, travel-trailer and motorhome house-power systems; van, overland and off-grid auxiliary power; marine house power; solar storage",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "RV, camper, travel-trailer and motorhome house-power"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "Short-circuit hazard: never connect the terminals together or let tools or jewelry bridge them",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Short-circuit hazard. Never connect the terminals"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "The internal BMS does not replace a correctly rated external fuse or DC circuit breaker",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "The internal BMS does not replace a correctly"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not bypass the BMS, force-charge a protected battery or defeat a low-temperature lockout",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Do not bypass the BMS, force-charge a protected"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Stop use if the battery is swollen, leaking, smoking, unusually hot or damaged",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Stop use if the battery is swollen, leaking, smoking"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Size continuous loads, conductors and overcurrent protection to the 200 A continuous rating; 400 A applies for up to 3 s only",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 1,
+    "printed": "Size continuous loads, conductors and"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not hot-connect batteries; pre-charge large inverters where required",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 7,
+    "section": "06 System Configuration",
+    "printed": "Do not hot-connect batteries. Pre-charge large"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge each battery fully and bring all to the same state of charge before connecting",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 7,
+    "section": "06 System Configuration",
+    "printed": "Charge each battery fully and bring all to the"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Place the main fuse or DC-rated breaker as close as practical to the battery positive terminal",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Place the main fuse or DC-rated breaker as"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Tighten the M8 terminal hardware to 8–12 N·m (71–106 in-lb); do not over-tighten",
+   "source": {
+    "doc": "12300a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Tighten the M8 terminal hardware to 8–12 N·m"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 1249,
+  "reviews": 230,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "12300a-h-ds-v02",
+  "12300a-h-manual",
+  "12300a-h-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I23"
+  ]
+ }
+}

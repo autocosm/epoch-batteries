@@ -1,0 +1,1052 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "BB38100A-Kit",
+ "identity": {
+  "name": "36V 100Ah Big Box Golf Kit",
+  "series": "Golf",
+  "lifecycle": "active",
+  "family": "Big Box",
+  "productPage": "https://www.epochbatteries.com/products/36v-100ah-golf-cart-battery"
+ },
+ "chemistry": {
+  "cellConfiguration": "12S1P",
+  "source": {
+   "doc": "bb38100a-kit-ds-v01",
+   "page": 2,
+   "section": "01 PRODUCT OVERVIEW",
+   "printed": "Cell configuration 12S1P"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 38.4,
+   "unit": "V",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Nominal voltage 38.4 V"
+   }
+  },
+  "capacity": {
+   "value": 100,
+   "unit": "Ah",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Nominal capacity 100 Ah"
+   }
+  },
+  "energy": {
+   "value": 3.84,
+   "unit": "kWh",
+   "alt": "3,840 Wh",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Stored energy (nominal) 3.84 kWh (3,840 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 30,
+   "max": 43.8,
+   "unit": "V",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Operating voltage range 30–43.8 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 43.8,
+   "unit": "V",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Maximum charge voltage"
+   }
+  },
+  "minimumVoltage": {
+   "value": 2.2,
+   "unit": "V",
+   "conditions": {
+    "per": "cell",
+    "text": "power-down state: any cell below 2.2 V"
+   },
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Power-down state Any cell below 2.2 V"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Self-discharge 3% per month"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 200,
+   "unit": "A",
+   "alt": "2C",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Max continuous discharge"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 15
+    },
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Peak discharge 300 A for up to 15 s"
+    }
+   },
+   {
+    "value": 700,
+    "unit": "A",
+    "conditions": {
+     "durationS": 2
+    },
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "700 A for up to 2 s"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "not a cranking-rated battery"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 100,
+   "unit": "A",
+   "alt": "1C",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Max continuous charge 100 A"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "qualifier": "max",
+     "conditions": {
+      "text": "absorption ends at charge current ≤ C/20 (5 A) or 15 min, whichever comes first"
+     },
+     "source": {
+      "doc": "bb38100a-kit-ds-v01",
+      "page": 5,
+      "section": "04 CHARGING",
+      "printed": "or 15 min, whichever comes first"
+     }
+    },
+    "rule": "Until 5 A (C/20) or 15 min"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 5,
+     "section": "04 CHARGING",
+     "printed": "Bulk / absorption voltage 42.6–43.2 V"
+    },
+    "min": 42.6,
+    "max": 43.2,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 5,
+     "section": "04 CHARGING",
+     "printed": "Disabled (preferred) or 40.0–40.8 V"
+    },
+    "min": 40.0,
+    "max": 40.8,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 5,
+     "section": "04 CHARGING",
+     "printed": "Re-bulk voltage 39.6 V"
+    },
+    "value": 39.6,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 5,
+     "section": "04 CHARGING",
+     "printed": "BMS high-voltage cutoff / SOC recalibration 43.8 V"
+    },
+    "value": 43.8,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 5,
+     "section": "04 CHARGING",
+     "printed": "0 mV/°C (off) / disabled"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 5,
+     "section": "04 CHARGING",
+     "printed": "Temperature compensation / equalization"
+    }
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 15,
+     "text": "regenerative braking"
+    },
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "300 A for up to 15 s"
+    }
+   }
+  ],
+  "chargerType": "36V 15A onboard lithium charger"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Over-voltage Cell and pack over-voltage"
+    },
+    "behavior": "Cell and pack over-voltage protection"
+   },
+   {
+    "kind": "pack-overvoltage",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Over-voltage Cell and pack over-voltage"
+    },
+    "behavior": "Cell and pack over-voltage protection"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Under-voltage Cell and pack under-voltage"
+    },
+    "behavior": "Cell and pack under-voltage protection"
+   },
+   {
+    "kind": "pack-undervoltage",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Under-voltage Cell and pack under-voltage"
+    },
+    "behavior": "Cell and pack under-voltage protection"
+   },
+   {
+    "kind": "charge-overcurrent",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge overcurrent protection"
+    },
+    "behavior": "Charge and discharge overcurrent protection"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge overcurrent protection"
+    },
+    "behavior": "Charge and discharge overcurrent protection"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Discharge short-circuit protection"
+    },
+    "behavior": "Discharge short-circuit protection"
+   },
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge over/under-temperature"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET"
+   },
+   {
+    "kind": "charge-high-temp",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge over/under-temperature"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET"
+   },
+   {
+    "kind": "discharge-low-temp",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge over/under-temperature"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET"
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge over/under-temperature"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET"
+   },
+   {
+    "kind": "mosfet-high-temp",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "MOSFET over-temperature protection"
+    },
+    "behavior": "MOSFET over-temperature protection"
+   }
+  ],
+  "balancing": {
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 6,
+    "section": "05 BMS PROTECTION AND PERFORMANCE",
+    "printed": "Cell balancing Integrated; cell-unbalance alarm"
+   }
+  },
+  "alarmCodes": [
+   {
+    "code": "WARNING2 / 4",
+    "meaning": "Cell / pack low voltage",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING2 / 4 Cell / pack low voltage"
+    }
+   },
+   {
+    "code": "WARNING5",
+    "meaning": "Large cell-voltage difference",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING5 Large cell-voltage difference"
+    }
+   },
+   {
+    "code": "WARNING6",
+    "meaning": "Over-discharge",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING6 Over-discharge"
+    }
+   },
+   {
+    "code": "WARNING7",
+    "meaning": "Charging over-current",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING7 Charging over-current"
+    }
+   },
+   {
+    "code": "WARNING8 / 9",
+    "meaning": "Over-temperature / low temperature",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING8 / 9 Over-temperature / low temperature"
+    }
+   },
+   {
+    "code": "WARNING10",
+    "meaning": "Large temperature difference",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING10 Large temperature difference"
+    }
+   },
+   {
+    "code": "WARNING11",
+    "meaning": "Low SOC: 11–20% alarm; 0–10% protection",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING11 Low SOC: 11–20% alarm; 0–10% protection"
+    }
+   },
+   {
+    "code": "WARNING14",
+    "meaning": "External communication failure",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING14 External communication failure"
+    }
+   },
+   {
+    "code": "No display",
+    "meaning": "Cell or pack over-voltage (no buzzer)",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "No display Cell or pack over-voltage"
+    }
+   },
+   {
+    "code": "Cell / Pack OV Prot",
+    "meaning": "Over-voltage protection",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "Cell / Pack OV Prot Over-voltage protection"
+    }
+   },
+   {
+    "code": "DSGFET / CHGFET Fault",
+    "meaning": "MOSFET fault",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "DSGFET / CHGFET Fault MOSFET fault"
+    }
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": 0,
+   "max": 55,
+   "unit": "°C",
+   "alt": "32 °F to 131 °F",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Charge temperature 0 °C to 55 °C"
+   }
+  },
+  "discharge": {
+   "min": -10,
+   "max": 55,
+   "unit": "°C",
+   "alt": "14 °F to 131 °F",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Discharge temperature −10 °C to 55 °C"
+   }
+  },
+  "storage": [
+   {
+    "min": -20,
+    "max": 55,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 1 month"
+    },
+    "alt": "−4 °F to 131 °F",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Storage temperature (up to 1 month)"
+    }
+   },
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended; up to 12 months"
+    },
+    "alt": "32 °F to 95 °F",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Storage temperature (recommended)"
+    }
+   }
+  ],
+  "heating": {
+   "present": false,
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 5,
+    "section": "04 CHARGING",
+    "printed": "not self-heated"
+   }
+  }
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 2,
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Parallel connection Max 2 batteries (200 Ah)"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use only matched BB38100A-Kit batteries of similar age, condition and firmware",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 7,
+     "section": "06 SYSTEM CONFIGURATION",
+     "printed": "Use only matched BB38100A-Kit batteries of similar age"
+    }
+   }
+  ],
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "bb38100a-kit-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Bluetooth Yes — Epoch Li-Ion app"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  },
+  "firmwareUpdate": "ota-app"
+ },
+ "mechanical": {
+  "weight": {
+   "value": 81,
+   "unit": "lb",
+   "alt": "37 kg",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Weight 81 lb (37 kg)"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 14.6,
+    "unit": "in",
+    "alt": "370 mm",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H) 14.6 × 13.4 × 9.9 in"
+    }
+   },
+   "width": {
+    "value": 13.4,
+    "unit": "in",
+    "alt": "340 mm",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H) 14.6 × 13.4 × 9.9 in"
+    }
+   },
+   "height": {
+    "value": 9.9,
+    "unit": "in",
+    "alt": "250 mm",
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H) 14.6 × 13.4 × 9.9 in"
+    }
+   }
+  },
+  "caseMaterial": "Stainless steel",
+  "terminals": {
+   "type": "M8 female",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Terminal type M8 female"
+   }
+  },
+  "ipRating": "IP67",
+  "enclosureNote": "IP67 covers dust and temporary immersion (1 m, 30 min); not rated for water jets or pressure washing",
+  "mountingOrientation": "Install upright unless Epoch documentation allows another orientation"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "min": 60,
+    "max": 90,
+    "unit": "%",
+    "conditions": {
+     "text": "long-term storage"
+    },
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 9,
+     "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+     "printed": "keep the state of charge between 60% and 90%"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Check the state of charge at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "source": {
+     "doc": "bb38100a-kit-ds-v01",
+     "page": 2,
+     "section": "01 PRODUCT OVERVIEW",
+     "printed": "Cycle life 3,500+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1642",
+   "status": "claimed",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Cell-level certifications UL 1642; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Cell-level certifications UL 1642; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "CE",
+   "status": "claimed",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Product CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Product CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UN 38.3",
+   "status": "claimed",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Transport UN 38.3; Class 9 lithium battery"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "Class 9 lithium battery shipping classification",
+   "status": "claimed",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Transport UN 38.3; Class 9 lithium battery"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "IEC 60529 (IP67 enclosure)",
+   "status": "claimed",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Enclosure IP67 per IEC 60529"
+   },
+   "scope": "battery"
+  }
+ ],
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "golf-cart"
+  ],
+  "notFor": [
+   "Series connection (not supported; 36 V system class)",
+   "Cranking loads (not a cranking-rated battery)"
+  ]
+ },
+ "packageContents": [
+  {
+   "item": "36V 15A onboard lithium charger with 10 ft extension cord"
+  },
+  {
+   "item": "Digital Bluetooth battery gauge"
+  },
+  {
+   "item": "6 ft remote on/off switch with harness"
+  },
+  {
+   "item": "Fused 36 V to 12 V converter, 25 A"
+  },
+  {
+   "item": "Cart-specific charge port plug and mounting hardware"
+  }
+ ],
+ "components": [
+  {
+   "name": "12 V converter: fused, key-on enable wire; up to 25 A accessory load",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Fused, key-on enable wire; up to"
+   }
+  },
+  {
+   "name": "AC cord: 10 ft heavy-duty extension cord (included) to a standard 120 V AC outlet",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 5,
+    "section": "04 CHARGING",
+    "printed": "10 ft heavy-duty extension cord (included)"
+   }
+  },
+  {
+   "name": "Remote on/off switch: 6 ft with harness (13 ft option)",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "6 ft remote on/off switch with harness"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Kit: battery, 36V 15A onboard charger, Bluetooth gauge, remote switch, fused 36V-to-12V 25A converter, cart-specific plug and hardware. Versions for EZGO TXT, Club Car DS and other 36V carts. Main fuse not included.",
+   "source": {
+    "doc": "bb38100a-kit-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "No numeric torque printed; tighten M8 terminal hardware to the torque specified by Epoch for this battery",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Tighten the M8 terminal hardware to the torque"
+   },
+   "topic": "terminal torque"
+  },
+  {
+   "kind": "note",
+   "text": "Parallel only; no series; max 2 (200 Ah)",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Parallel only · no series · 200 Ah"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "Integrated; cell-unbalance alarm",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 6,
+    "section": "05 BMS PROTECTION AND PERFORMANCE",
+    "printed": "Cell balancing Integrated; cell-unbalance alarm"
+   },
+   "topic": "balancing"
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited manufacturer warranty",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "11-year limited manufacturer warranty"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Excludes storage outside the storage temperature limits and batteries left uncharged for more than three months",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Warranty excludes storage outside the storage"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "13 ft remote on/off switch option for stretched carts",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "13 ft option for stretched carts"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "36 V golf carts, neighborhood electric vehicles and utility vehicles",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Designed for 36 V golf carts"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "Short-circuit hazard: never connect the terminals together",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 8,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Short-circuit hazard. Never connect the terminals"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "The internal BMS does not replace a correctly rated external fuse or DC circuit breaker",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 8,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "The internal BMS does not replace a correctly rated"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Stop use if the battery is swollen, leaking, smoking, unusually hot or damaged",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 8,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Stop use if the battery is swollen, leaking, smoking"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Use the included charger; an old lead-acid charger will not properly charge the battery",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 5,
+    "section": "04 CHARGING",
+    "printed": "an old lead-acid charger will not properly charge"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not use a lead-acid charger unless it can be configured for a 36 V LiFePO4 profile",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Do not use a lead-acid charger unless it can be"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not hot-connect batteries; pre-charge large inverters where required",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 7,
+    "section": "06 SYSTEM CONFIGURATION",
+    "printed": "Do not hot-connect batteries."
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge with the included 36V 15A lithium charger through the cart's charge port",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Charge with the included 36V 15A lithium charger"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge after each day's use, or at least once a week with occasional use; avoid falling below 20% SOC",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 5,
+    "section": "04 CHARGING",
+    "printed": "Charge after each day's use"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge each battery fully and bring all to the same state of charge before connecting",
+   "source": {
+    "doc": "bb38100a-kit-ds-v01",
+    "page": 7,
+    "section": "06 SYSTEM CONFIGURATION",
+    "printed": "Charge each battery fully and bring all to the same"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 1799,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "bb38100a-kit-ds-v01",
+  "bb38100a-kit-manual",
+  "bb38100a-kit-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I32",
+   "I40"
+  ]
+ }
+}

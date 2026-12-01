@@ -1,0 +1,795 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "12100-ECO",
+ "identity": {
+  "name": "12V 100Ah Eco",
+  "series": "Eco",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/12v-100ah-group-24-lifepo4-battery"
+ },
+ "chemistry": {
+  "cellConfiguration": "4S1P",
+  "source": {
+   "doc": "12100-eco-ds-v02",
+   "page": 3,
+   "section": "Electrical Ratings",
+   "printed": "Cell configuration 4S1P LiFePO4"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 12.8,
+   "unit": "V",
+   "qualifier": "nominal",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Ratings",
+    "printed": "Nominal voltage 12.8 V"
+   }
+  },
+  "capacity": {
+   "value": 100,
+   "unit": "Ah",
+   "qualifier": "nominal",
+   "conditions": {
+    "text": "at 0.2C"
+   },
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Ratings",
+    "printed": "Nominal capacity 100 Ah (at 0.2C)"
+   }
+  },
+  "energy": {
+   "value": 1280,
+   "unit": "Wh",
+   "alt": "kWh",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Ratings",
+    "printed": "Stored energy 1.28 kWh (1,280 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 10.0,
+   "max": 14.6,
+   "unit": "V",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Ratings",
+    "printed": "Operating voltage range 10.0–14.6 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 14.6,
+   "unit": "V",
+   "qualifier": "max",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Ratings",
+    "printed": "Maximum charge voltage 14.6 V"
+   }
+  },
+  "continuousPower": {
+   "value": 1280,
+   "unit": "W",
+   "qualifier": "approx",
+   "conditions": {
+    "text": "at 100 A continuous"
+   },
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Ratings",
+    "printed": "100 A ≈ 1,280 W"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 100,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Ratings",
+    "printed": "100 A maximum continuous"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 5
+    },
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 3,
+     "section": "Electrical Ratings",
+     "printed": "Peak discharge 300 A for up to 5 seconds"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Not a cranking battery"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 100,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Ratings",
+    "printed": "Maximum continuous charge"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 50,
+   "unit": "A",
+   "qualifier": "max",
+   "conditions": {
+    "text": "up to 50% of capacity"
+   },
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Ratings",
+    "printed": "50 A (up to 50% of capacity)"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "qualifier": "max",
+     "conditions": {
+      "text": "alternatively ≤ C/20 (5 A)"
+     },
+     "source": {
+      "doc": "12100-eco-ds-v02",
+      "page": 5,
+      "section": "Charger Settings & Temperature Protection",
+      "printed": "Absorption time ≤ C/20 (5 A) or 15 min"
+     }
+    },
+    "rule": "Until ≤ C/20 (5 A) or 15 min"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 5,
+     "section": "Charger Settings & Temperature Protection",
+     "printed": "Bulk / absorption 14.2–14.4 V"
+    },
+    "min": 14.2,
+    "max": 14.4,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 5,
+     "section": "Charger Settings & Temperature Protection",
+     "printed": "Float 13.3–13.6 V; off preferred"
+    },
+    "min": 13.3,
+    "max": 13.6,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 5,
+     "section": "Charger Settings & Temperature Protection",
+     "printed": "Re-bulk 13.2 V"
+    },
+    "value": 13.2,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 3,
+     "section": "Electrical Ratings",
+     "printed": "BMS high-voltage cutoff 14.6 V"
+    },
+    "value": 14.6,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 5,
+     "section": "Charger Settings & Temperature Protection",
+     "printed": "0 mV/°C (disabled)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 5,
+     "section": "Charger Settings & Temperature Protection",
+     "printed": "Equalization Disabled"
+    }
+   }
+  },
+  "chargerType": "Lithium-compatible; LiFePO4 profile; equalization and temperature compensation disabled"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Blocks charging below 0 °C / 32 °F"
+    },
+    "trigger": {
+     "value": 0,
+     "unit": "°C",
+     "alt": "°F",
+     "source": {
+      "doc": "12100-eco-ds-v02",
+      "page": 6,
+      "section": "Protection, Monitoring & Runtime",
+      "printed": "Blocks charging below 0 °C / 32 °F"
+     }
+    },
+    "behavior": "Blocks charging below 0 °C / 32 °F"
+   },
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Disconnects or limits operation to protect the cells"
+    },
+    "behavior": "Overcharge: disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Over-discharge"
+    },
+    "behavior": "Over-discharge: disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Protects against sustained loads above the ratings"
+    },
+    "behavior": "Protects against sustained loads above the ratings"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Rapid protective cutoff"
+    },
+    "behavior": "Rapid protective cutoff"
+   },
+   {
+    "kind": "ambient-temp",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 6,
+     "section": "Protection, Monitoring & Runtime",
+     "printed": "Disconnects outside the operating range"
+    },
+    "behavior": "Disconnects outside the operating range; high-temperature reconnect at 50 °C"
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": 0,
+   "max": 55,
+   "unit": "°C",
+   "alt": "°F",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Charge temperature 0 to 55 °C / 32 to 131 °F"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 60,
+   "unit": "°C",
+   "alt": "°F",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Discharge temperature −20 to 60 °C / −4 to 140 °F"
+   }
+  },
+  "heating": {
+   "chargeBlockedBelow": {
+    "value": 0,
+    "unit": "°C",
+    "alt": "°F",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "No charging below 0 °C / 32 °F"
+    }
+   },
+   "present": false,
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Self-heating No"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended storage range"
+    },
+    "alt": "°F",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "Storage temperature 0 to 35 °C / 32 to 95 °F"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "series": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Ratings",
+    "printed": "Series connection Maximum 4 batteries"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 16,
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Ratings",
+    "printed": "Parallel connection Maximum 16 batteries"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Do not mix batteries of different model, age, capacity or state of charge in series or parallel banks",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 2,
+     "section": "Overview",
+     "printed": "Do not mix batteries of different model, age, capacity"
+    }
+   }
+  ]
+ },
+ "communication": {
+  "bluetooth": {
+   "present": false,
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Bluetooth No — use an external battery monitor"
+   }
+  }
+ },
+ "mechanical": {
+  "weight": {
+   "value": 21,
+   "unit": "lb",
+   "alt": "kg",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Weight 21 lb / 9.5 kg"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "min": 8,
+    "max": 12,
+    "unit": "N·m",
+    "alt": "in-lb",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "Terminal torque 8–12 Nm (71–106 in-lb)"
+    }
+   },
+   "type": "M8 female",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 4,
+    "section": "Mechanical & Environmental",
+    "printed": "Terminals M8 female"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 10.25,
+    "unit": "in",
+    "alt": "mm",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "10¼ × 6¾ × 9 in (260 × 171 × 229 mm)"
+    }
+   },
+   "width": {
+    "value": 6.75,
+    "unit": "in",
+    "alt": "mm",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "10¼ × 6¾ × 9 in (260 × 171 × 229 mm)"
+    }
+   },
+   "height": {
+    "value": 9,
+    "unit": "in",
+    "alt": "mm",
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 4,
+     "section": "Mechanical & Environmental",
+     "printed": "10¼ × 6¾ × 9 in (260 × 171 × 229 mm)"
+    }
+   }
+  },
+  "caseMaterial": "ABS and PC blend, UL94-V0 flame rating",
+  "flammabilityRating": "UL94-V0",
+  "ipRating": "IP54",
+  "enclosureNote": "IP54 is not waterproof: do not submerge, pressure wash, or install where standing water can collect",
+  "mountingOrientation": "Upright, unless Epoch documentation for this model allows otherwise",
+  "caseGroup": "BCI Group 24"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "value": 50,
+    "unit": "%",
+    "qualifier": "approx",
+    "conditions": {
+     "text": "long-term storage; disconnect loads"
+    },
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 9,
+     "section": "Storage, Compliance & Service",
+     "printed": "keep about 50% state of charge"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 9,
+    "section": "Storage, Compliance & Service",
+    "printed": "Check state of charge at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 4500,
+    "conditions": {
+     "text": "test conditions not stated"
+    },
+    "source": {
+     "doc": "12100-eco-ds-v02",
+     "page": 3,
+     "section": "Electrical Ratings",
+     "printed": "Cycle life 4,500+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1642",
+   "status": "claimed",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 9,
+    "section": "Storage, Compliance & Service",
+    "printed": "Cell certification UL 1642 (cells)"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "UL 9540A",
+   "status": "claimed",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 9,
+    "section": "Storage, Compliance & Service",
+    "printed": "UL 9540A (cells)"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 9,
+    "section": "Storage, Compliance & Service",
+    "printed": "Battery certification IEC 62619:2022"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "CE, RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 9,
+    "section": "Storage, Compliance & Service",
+    "printed": "Compliance marks CE, RoHS"
+   }
+  },
+  {
+   "standard": "UN 38.3, Class 9",
+   "status": "claimed",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 9,
+    "section": "Storage, Compliance & Service",
+    "printed": "Transport UN 38.3, Class 9"
+   },
+   "scope": "transport"
+  }
+ ],
+ "warranty": {
+  "group": "eco",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "trolling",
+   "marine-house",
+   "rv-van",
+   "solar-home",
+   "backup"
+  ],
+  "notFor": [
+   "Cranking duty (not a cranking battery)"
+  ]
+ },
+ "components": [
+  {
+   "name": "Main fuse: rating not stated / place as close to battery positive as practical",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 7,
+    "section": "12V System & Bank Tables",
+    "printed": "Place the main fuse as close as practical"
+   }
+  },
+  {
+   "name": "Battery or string fuse: rating not stated / verify cable ampacity",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 7,
+    "section": "12V System & Bank Tables",
+    "printed": "Fuse each battery or string and verify cable ampacity"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "text": "Series max 4 batteries; parallel max 16; maximum configuration 4S16P with matched batteries",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 3,
+    "section": "Electrical Ratings",
+    "printed": "Maximum configuration 4S16P"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "6-year manufacturer warranty; register within 90 days of purchase",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 9,
+    "section": "Storage, Compliance & Service",
+    "printed": "6-year manufacturer warranty"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "RV, marine house power, solar, trolling motor and backup systems",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 1,
+    "section": "Cover",
+    "printed": "for RV, marine"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "Do not design continuous loads above the 100 A per-battery continuous limit",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Do not design continuous loads above the 100 A"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Series banks above 12V can exceed touch-safe voltages; do not exceed 4 in series or 16 in parallel",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 8,
+    "section": "Series & Series-Parallel",
+    "printed": "Series banks above 12V can exceed touch-safe voltages"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never reverse polarity or connect the positive and negative terminals together with a conductor",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 9,
+    "section": "Storage, Compliance & Service",
+    "printed": "Never reverse polarity or connect"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never open the case: cells and BMS are not user-serviceable",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 9,
+    "section": "Storage, Compliance & Service",
+    "printed": "Never open the case"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not use lead-acid equalization, desulfation or repair modes",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 5,
+    "section": "Charger Settings & Temperature Protection",
+    "printed": "Do not use lead-acid equalization, desulfation"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "A BMS disconnect is a protective event: find and correct the cause before reconnecting",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 6,
+    "section": "Protection, Monitoring & Runtime",
+    "printed": "A BMS disconnect is a protective event"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "The BMS is not a substitute for correctly sized fuses or breakers",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 6,
+    "section": "Protection, Monitoring & Runtime",
+    "printed": "The BMS is not a substitute for"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Disable equalization and temperature compensation on every charging source",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 5,
+    "section": "Charger Settings & Temperature Protection",
+    "printed": "Disable equalization and"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Fully charge each battery before connecting it into a bank",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 7,
+    "section": "12V System & Bank Tables",
+    "printed": "Fully charge each battery before connecting"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Do not hot-connect batteries; pre-charge large inverters where required",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 8,
+    "section": "Series & Series-Parallel",
+    "printed": "Do not hot-connect batteries"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Confirm polarity with a multimeter and torque terminals to 8–12 Nm",
+   "source": {
+    "doc": "12100-eco-ds-v02",
+    "page": 9,
+    "section": "Storage, Compliance & Service",
+    "printed": "Confirm polarity with a multimeter"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 325,
+  "reviews": 1,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "12100-eco-ds-v02",
+  "12100-eco-manual-v02",
+  "12100-eco-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01"
+ }
+}

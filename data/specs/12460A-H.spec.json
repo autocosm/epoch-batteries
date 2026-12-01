@@ -1,0 +1,894 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "12460A-H",
+ "identity": {
+  "name": "12V 460Ah Essential",
+  "series": "Essential",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/12v-460ah-essentials-rv-lithium-battery"
+ },
+ "chemistry": {
+  "cellConfiguration": "4S2P",
+  "source": {
+   "doc": "12460a-h-ds-v02",
+   "page": 2,
+   "section": "01 Product Overview",
+   "printed": "Cell configuration 4S2P"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 12.8,
+   "unit": "V",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Nominal voltage 12.8 V"
+   }
+  },
+  "capacity": {
+   "value": 460,
+   "unit": "Ah",
+   "conditions": {
+    "text": "@ 0.2C"
+   },
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Nominal capacity 460 Ah @ 0.2C"
+   }
+  },
+  "energy": {
+   "value": 5.89,
+   "unit": "kWh",
+   "alt": "5,888 Wh",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Stored energy (nominal) 5.89 kWh"
+   }
+  },
+  "operatingVoltage": {
+   "min": 10.0,
+   "max": 14.6,
+   "unit": "V",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Operating voltage range 10.0–14.6 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 14.6,
+   "unit": "V",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Maximum charge voltage"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 200,
+   "unit": "A",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Max continuous discharge 200 A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 138,
+   "unit": "A",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Recommended discharge current"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 400,
+    "unit": "A",
+    "qualifier": "max",
+    "conditions": {
+     "durationS": 10,
+     "text": "for up to 10 s"
+    },
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Peak discharge 400 A for up to 10 s"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 1,
+    "section": "Master Ratings",
+    "printed": "not a cranking-rated battery"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 200,
+   "unit": "A",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Max continuous charge 200 A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 138,
+   "unit": "A",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Recommended charge current"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "qualifier": "max",
+     "conditions": {
+      "text": "charge current ≤ C/20 (23 A) ends absorption first"
+     },
+     "source": {
+      "doc": "12460a-h-ds-v02",
+      "page": 5,
+      "section": "04 Charging and Thermal Management",
+      "printed": "or 15 min, whichever comes first"
+     }
+    },
+    "rule": "Until ≤ C/20 (23 A) or 15 min"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Bulk / absorption voltage"
+    },
+    "min": 14.2,
+    "max": 14.4,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Float voltage"
+    },
+    "min": 13.3,
+    "max": 13.6,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Re-bulk voltage 13.2 V"
+    },
+    "value": 13.2,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "BMS high-voltage cutoff 14.6 V"
+    },
+    "value": 14.6,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Temperature compensation 0 mV/°C (off)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 4,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Equalization Disabled"
+    }
+   }
+  },
+  "chargerType": "LiFePO4 chargers; no lead-acid, AGM or gel profiles"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Charging disabled at 0 °C"
+    },
+    "trigger": {
+     "value": 0,
+     "unit": "°C",
+     "source": {
+      "doc": "12460a-h-ds-v02",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "Charging disabled at 0 °C"
+     }
+    },
+    "release": {
+     "value": 5,
+     "unit": "°C",
+     "source": {
+      "doc": "12460a-h-ds-v02",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "resumes at 5 °C after heating"
+     }
+    },
+    "behavior": "Charging disabled; resumes after heating"
+   },
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Disconnects or limits operation to"
+    },
+    "behavior": "Disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Disconnects or limits operation to"
+    },
+    "behavior": "Disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Protects against sustained loads"
+    },
+    "behavior": "Protects against sustained loads above ratings"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Rapid BMS cutoff"
+    },
+    "behavior": "Rapid BMS cutoff"
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Disconnects outside the"
+    },
+    "behavior": "Disconnects outside the operating range"
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": -20,
+   "max": 55,
+   "unit": "°C",
+   "conditions": {
+    "text": "with heating"
+   },
+   "alt": "−4 °F to 131 °F",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Charge temperature (with heating)"
+   },
+   "status": "conflict",
+   "note": "Charging is disabled below 0 °C at the cell; see I23."
+  },
+  "discharge": {
+   "min": -20,
+   "max": 60,
+   "unit": "°C",
+   "alt": "−4 °F to 140 °F",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Discharge temperature −20 °C to 60 °C"
+   }
+  },
+  "heating": {
+   "lowestAmbientForCharging": {
+    "value": -40,
+    "unit": "°C",
+    "alt": "−40 °F",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Rated external ambient Down to −40 °C"
+    }
+   },
+   "chargeBlockedBelow": {
+    "value": 0,
+    "unit": "°C",
+    "alt": "32 °F",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Low-temperature charge cut-off"
+    }
+   },
+   "chargeResumesAt": {
+    "value": 5,
+    "unit": "°C",
+    "alt": "41 °F",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Automatically at 5 °C (41 °F)"
+    }
+   },
+   "present": true,
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Internal heating Yes — for cold-weather charging"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended"
+    },
+    "alt": "32 °F to 95 °F",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Storage temperature (recommended)"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "series": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Series connection Max 4 batteries"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Parallel connection Max 4 batteries"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use only matched 12460A-H batteries of similar age, condition and firmware",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 7,
+     "section": "06 System Configuration",
+     "printed": "Use only matched 12460A-H batteries"
+    }
+   }
+  ]
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Bluetooth Yes — Epoch Li-Ion app (iOS and"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  }
+ },
+ "mechanical": {
+  "weight": {
+   "value": 84,
+   "unit": "lb",
+   "alt": "38.1 kg",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Weight 84 lb (38.1 kg)"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "min": 8,
+    "max": 12,
+    "unit": "N·m",
+    "alt": "71–106 in-lb",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "Terminal torque 8–12 N·m (71–106 in-lb)"
+    }
+   },
+   "type": "M8 female",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Terminal type M8 female"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 20.55,
+    "unit": "in",
+    "alt": "522.0 mm",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "Dimensions (L × W × H) 20.55 × 9.45 × 8.60 in"
+    }
+   },
+   "width": {
+    "value": 9.45,
+    "unit": "in",
+    "alt": "240.0 mm",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "Dimensions (L × W × H) 20.55 × 9.45 × 8.60 in"
+    }
+   },
+   "height": {
+    "value": 8.6,
+    "unit": "in",
+    "alt": "218.4 mm",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "Dimensions (L × W × H) 20.55 × 9.45 × 8.60 in"
+    }
+   }
+  },
+  "caseMaterial": "ABS / PC blend",
+  "flammabilityRating": "UL94-V0",
+  "ipRating": "IP54",
+  "enclosureNote": "Dust-protected and splash-resistant; not submersible",
+  "mountingOrientation": "Upright unless Epoch documentation for this model allows another orientation",
+  "caseGroup": "BCI Group 8D"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "min": 50,
+    "unit": "%",
+    "qualifier": "at-least",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 9,
+     "section": "07 Safety, Storage and Compliance",
+     "printed": "at about 50% SOC or higher"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "check SOC at least every"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 4000,
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 2,
+     "section": "01 Product Overview",
+     "printed": "Cycle life 4,000+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1642",
+   "status": "claimed",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Cell-level certifications UL 1642"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "CE",
+   "status": "claimed",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Product CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Product CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UN 38.3",
+   "status": "claimed",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Transport UN 38.3"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "IEC 60529",
+   "status": "claimed",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Enclosure IP54 per IEC 60529"
+   },
+   "scope": "battery"
+  }
+ ],
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "marine-house",
+   "rv-van",
+   "solar-home",
+   "backup"
+  ],
+  "notFor": [
+   "Engine cranking; not a cranking-rated battery",
+   "Mixing with lead-acid batteries or with other models, capacities, ages or chemistries"
+  ]
+ },
+ "components": [
+  {
+   "name": "Heating pads: powered only by incoming charge current, never stored battery energy; activate when charger supplies at least 0.5 A",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Heater power source Incoming charge current only"
+   }
+  },
+  {
+   "name": "BMS-integrated shunt: 0.2 A accuracy on discharge; no external shunt needed",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "BMS-integrated shunt; 0.2 A"
+   }
+  },
+  {
+   "name": "M8 female terminals: 8–12 N·m (71–106 in-lb)",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Terminal type M8 female"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "In stock on 2026-11-30. Same case as the 24V 230Ah Essential.",
+   "source": {
+    "doc": "12460a-h-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Max 4 in series and 4 in parallel (4S4P, 16 batteries)",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 7,
+    "section": "06 System Configuration",
+    "printed": "Maximum 4 in series and 4 in parallel"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited manufacturer warranty; excludes storage above 60 °C (140 °F) or below −40 °C (−40 °F) and batteries left uncharged for more than three months",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "11-year limited manufacturer"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Epoch 12V 15A lithium battery charger",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Epoch 12V 15A lithium battery charger"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "Epoch battery tray for 12460A-H / 24230A-H",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Epoch battery tray for 12460A-H / 24230A-H"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "Designed for RV, marine house-power, solar, off-grid, backup, van, camper and auxiliary 12 V deep-cycle systems",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Designed for RV, marine house-power, solar"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "note",
+   "text": "Large 12 V inverter systems for microwaves, induction cooktops and other appliances",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Large 12 V inverter systems"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "note",
+   "text": "Off-grid cabins, backup power and solar storage with LiFePO4-compatible charging",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Off-grid cabins, backup power and solar"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "Short-circuit hazard: never connect the terminals together or let tools or jewelry bridge them",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Never connect the terminals"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "The internal BMS does not replace a correctly rated external fuse or DC circuit breaker; do not bypass the BMS or defeat a low-temperature lockout",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "does not replace a correctly rated"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Stop use if the battery is swollen, leaking, smoking, unusually hot or damaged; do not use water on a damaged or burning lithium battery unless directed by emergency responders",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Stop use if the battery is swollen"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Deep-cycle load application: size continuous loads, conductors and overcurrent protection to the 200 A continuous rating; 400 A applies for up to 10 seconds only",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 1,
+    "section": "Master Ratings",
+    "printed": "Size continuous loads, conductors and"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not submerge, pressure-wash or expose the battery to bilge flooding or continuous water",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Do not submerge, pressure-wash or expose"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Use a LiFePO4 charge profile with equalization and temperature compensation disabled",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 1,
+    "section": "Master Ratings",
+    "printed": "Use a LiFePO4 charge profile with equalization"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Place the main fuse or DC-rated breaker as close as practical to the battery positive terminal",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Place the main fuse or DC-rated breaker"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Tighten the M8 terminal hardware to 8–12 N·m (71–106 in-lb); do not over-tighten",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Tighten the M8 terminal hardware to"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge each battery fully and bring all to the same state of charge before connecting",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 7,
+    "section": "06 System Configuration",
+    "printed": "Charge each battery fully and bring all"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Do not hot-connect batteries; pre-charge large inverters where required",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 7,
+    "section": "06 System Configuration",
+    "printed": "Do not hot-connect batteries."
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Disconnect loads and chargers; check SOC at least every 3 months and recharge as needed",
+   "source": {
+    "doc": "12460a-h-ds-v02",
+    "page": 9,
+    "section": "07 Safety, Storage and Compliance",
+    "printed": "Disconnect loads and chargers; check SOC"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 1599,
+  "reviews": 157,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "12460a-h-ds-v02",
+  "12460a-h-manual-v02",
+  "12460a-h-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I23",
+   "I24"
+  ]
+ }
+}

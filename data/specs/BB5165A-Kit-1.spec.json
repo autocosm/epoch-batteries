@@ -1,0 +1,966 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "BB5165A-Kit-1",
+ "identity": {
+  "name": "48V 65Ah Big Box Golf Kit",
+  "series": "Golf",
+  "lifecycle": "active",
+  "family": "Big Box",
+  "productPage": "https://www.epochbatteries.com/products/48v-65ah-lithium-golf-cart-battery-kit"
+ },
+ "chemistry": {
+  "cellConfiguration": "16S1P",
+  "source": {
+   "doc": "bb5165a-kit-1-ds-v01",
+   "page": 2,
+   "section": "01 PRODUCT OVERVIEW",
+   "printed": "Cell configuration 16S1P"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 51.2,
+   "unit": "V",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Nominal voltage 51.2 V (48 V class)"
+   }
+  },
+  "capacity": {
+   "value": 65,
+   "unit": "Ah",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Nominal capacity 65 Ah"
+   }
+  },
+  "energy": {
+   "value": 3328,
+   "unit": "Wh",
+   "alt": "3.33 kWh",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Stored energy (nominal) 3.33 kWh (3,328 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 40,
+   "max": 58.4,
+   "unit": "V",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Operating voltage range 40–58.4 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 58.4,
+   "unit": "V",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Maximum charge voltage"
+   }
+  },
+  "minimumVoltage": {
+   "value": 38,
+   "unit": "V",
+   "qualifier": "approx",
+   "conditions": {
+    "per": "battery",
+    "text": "power-down state"
+   },
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "pack voltage about 38 V"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Self-discharge 3% per month"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 200,
+   "unit": "A",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Max continuous discharge 200 A"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 15
+    },
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Peak discharge 300 A for up to 15 s; 700 A for up to 2 s"
+    }
+   },
+   {
+    "value": 700,
+    "unit": "A",
+    "conditions": {
+     "durationS": 2
+    },
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Peak discharge 300 A for up to 15 s; 700 A for up to 2 s"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "is not a cranking-rated battery"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 100,
+   "unit": "A",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Max continuous charge 100 A"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 15,
+     "text": "regenerative braking"
+    },
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Peak charge (regenerative braking)"
+    }
+   }
+  ],
+  "chargerType": "48V 10A onboard lithium charger (included)",
+  "profile": {
+   "bulkAbsorbVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb5165a-kit-1-pp-2026-11-30"
+    },
+    "text": "Included charger (lithium profile)"
+   },
+   "float": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb5165a-kit-1-pp-2026-11-30"
+    },
+    "text": "Charger restarts below about 95% SOC"
+   },
+   "rebulkVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb5165a-kit-1-pp-2026-11-30"
+    },
+    "text": "Automatic"
+   },
+   "equalization": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb5165a-kit-1-pp-2026-11-30"
+    },
+    "text": "Do not use (no equalize or desulfate modes)"
+   },
+   "temperatureCompensation": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb5165a-kit-1-pp-2026-11-30"
+    },
+    "text": "Not used"
+   },
+   "maxVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "bb5165a-kit-1-pp-2026-11-30"
+    },
+    "text": "58.4 V"
+   },
+   "absorption": {
+    "rule": "About 6.5 h from empty with the included 10 A charger",
+    "source": {
+     "doc": "bb5165a-kit-1-pp-2026-11-30"
+    }
+   }
+  }
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Cell and pack over-voltage protection"
+    },
+    "behavior": "Cell and pack over-voltage protection"
+   },
+   {
+    "kind": "pack-overvoltage",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Cell and pack over-voltage protection"
+    },
+    "behavior": "Cell and pack over-voltage protection"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Cell and pack under-voltage protection"
+    },
+    "behavior": "Cell and pack under-voltage protection"
+   },
+   {
+    "kind": "pack-undervoltage",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Cell and pack under-voltage protection"
+    },
+    "behavior": "Cell and pack under-voltage protection"
+   },
+   {
+    "kind": "charge-overcurrent",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge overcurrent protection"
+    },
+    "behavior": "Charge and discharge overcurrent protection"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge overcurrent protection"
+    },
+    "behavior": "Charge and discharge overcurrent protection"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Discharge short-circuit protection"
+    },
+    "behavior": "Discharge short-circuit protection"
+   },
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge over/under-temperature"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET over-temperature protection"
+   },
+   {
+    "kind": "charge-high-temp",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge over/under-temperature"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET over-temperature protection"
+   },
+   {
+    "kind": "discharge-low-temp",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge over/under-temperature"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET over-temperature protection"
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Charge and discharge over/under-temperature"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET over-temperature protection"
+   },
+   {
+    "kind": "mosfet-high-temp",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "ambient and MOSFET over-temperature protection"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET over-temperature protection"
+   }
+  ],
+  "balancing": {
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 6,
+    "section": "05 BMS PROTECTION AND PERFORMANCE",
+    "printed": "Cell balancing Integrated; cell-unbalance alarm"
+   }
+  },
+  "alarmCodes": [
+   {
+    "code": "WARNING2 / 4",
+    "meaning": "cell / pack low voltage (not shown while charging)",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING2 / 4 Cell / pack low voltage"
+    }
+   },
+   {
+    "code": "WARNING5",
+    "meaning": "large cell-voltage difference",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING5 Large cell-voltage difference"
+    }
+   },
+   {
+    "code": "WARNING6",
+    "meaning": "over-discharge",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING6 Over-discharge"
+    }
+   },
+   {
+    "code": "WARNING7",
+    "meaning": "charging over-current (not shown while charging)",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING7 Charging over-current"
+    }
+   },
+   {
+    "code": "WARNING8 / 9",
+    "meaning": "over-temperature / low temperature (not shown while charging)",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING8 / 9 Over-temperature / low temperature"
+    }
+   },
+   {
+    "code": "WARNING10",
+    "meaning": "large temperature difference",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING10 Large temperature difference"
+    }
+   },
+   {
+    "code": "WARNING11",
+    "meaning": "low SOC; 11–20% alarm, 0–10% protection (not shown while charging)",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING11 Low SOC: 11–20% alarm; 0–10% protection"
+    }
+   },
+   {
+    "code": "WARNING14",
+    "meaning": "external communication failure",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "WARNING14 External communication failure"
+    }
+   },
+   {
+    "code": "No display",
+    "meaning": "cell or pack over-voltage (no buzzer)",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 WARNINGS AND ALARM CODES",
+     "printed": "No display Cell or pack over-voltage"
+    }
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": 0,
+   "max": 55,
+   "unit": "°C",
+   "alt": "32 °F to 131 °F",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Charge temperature 0 °C to 55 °C (32 °F to 131 °F)"
+   }
+  },
+  "discharge": {
+   "min": -10,
+   "max": 55,
+   "unit": "°C",
+   "alt": "14 °F to 131 °F",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Discharge temperature −10 °C to 55 °C (14 °F to 131 °F)"
+   }
+  },
+  "storage": [
+   {
+    "min": -20,
+    "max": 55,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 1 month"
+    },
+    "alt": "−4 °F to 131 °F",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Storage temperature (up to 1 month)"
+    }
+   },
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 12 months"
+    },
+    "alt": "32 °F to 95 °F",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Storage temperature (recommended)"
+    }
+   }
+  ],
+  "heating": {
+   "present": false,
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 5,
+    "section": "04 CHARGING",
+    "printed": "no internal heater"
+   }
+  }
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 2,
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Parallel connection Max 2 batteries (130 Ah)"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use only matched batteries of similar age, condition and firmware; do not connect in series",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 7,
+     "section": "06 SYSTEM CONFIGURATION",
+     "printed": "Use only matched BB5165A-Kit-1 batteries of similar age"
+    }
+   }
+  ],
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "bb5165a-kit-1-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Bluetooth Yes — Epoch Li-Ion app"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  },
+  "firmwareUpdate": "ota-app"
+ },
+ "mechanical": {
+  "weight": {
+   "value": 66,
+   "unit": "lb",
+   "alt": "30 kg",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Weight 66 lb (30 kg)"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 17.2,
+    "unit": "in",
+    "alt": "437 mm",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H) 17.20 × 14.33 × 7.48 in"
+    }
+   },
+   "width": {
+    "value": 14.33,
+    "unit": "in",
+    "alt": "364 mm",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H) 17.20 × 14.33 × 7.48 in"
+    }
+   },
+   "height": {
+    "value": 7.48,
+    "unit": "in",
+    "alt": "190 mm",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H) 17.20 × 14.33 × 7.48 in"
+    }
+   }
+  },
+  "caseMaterial": "Stainless steel",
+  "ipRating": "IP67",
+  "enclosureNote": "Dust-tight; temporary immersion 1 m for 30 min; not rated for water jets or pressure washing",
+  "mountingOrientation": "Upright unless Epoch documentation for this model allows another orientation"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "min": 60,
+    "max": 90,
+    "unit": "%",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 9,
+     "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+     "printed": "keep the state of charge between 60% and 90%"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Check the state of charge at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 2,
+     "section": "01 PRODUCT OVERVIEW",
+     "printed": "Cycle life 3,500+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "IEC 60529 (IP67)",
+   "status": "claimed",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Enclosure IP67 per IEC 60529"
+   },
+   "scope": "battery"
+  }
+ ],
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "golf-cart"
+  ]
+ },
+ "packageContents": [
+  {
+   "item": "Battery"
+  },
+  {
+   "item": "48V 10A onboard lithium charger with 10 ft extension cord"
+  },
+  {
+   "item": "Digital Bluetooth battery gauge"
+  },
+  {
+   "item": "6 ft remote on/off switch with harness"
+  },
+  {
+   "item": "Fused 48 V to 12 V converter, 25 A"
+  },
+  {
+   "item": "Cart-specific charge port plug and mounting brackets"
+  }
+ ],
+ "components": [
+  {
+   "name": "Charger: 48V 10A onboard lithium charger; AC via 10 ft extension cord to a standard 120 V outlet",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 5,
+    "section": "04 CHARGING",
+    "printed": "AC connection 10 ft heavy-duty extension cord"
+   }
+  },
+  {
+   "name": "12 V converter: fused, key-on enable wire; input 40–90 V; regulated 13.5 V output; 25 A maximum load",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Fused, key-on enable wire; input 40–90 V"
+   }
+  },
+  {
+   "name": "Charge port plug: cart-specific; replaces the factory lead-acid receptacle; replacement required for safety",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 5,
+    "section": "04 CHARGING",
+    "printed": "The cart-specific charge port plug replaces the factory"
+   }
+  },
+  {
+   "name": "Controls and ports: on/off switch, communication port, vent, positive and negative terminals",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Controls and ports On/off switch, communication"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Kit includes a 48V 10A charger. Fits Club Car Precedent, EZGO RXV/TXT, Yamaha 2007+ and ICON. Club Car Precedent may need an OBC bypass.",
+   "source": {
+    "doc": "bb5165a-kit-1-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Terminal hardware to the torque Epoch specifies for this battery; no number printed",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Tighten the terminal hardware to the torque specified by"
+   },
+   "topic": "terminal torque"
+  },
+  {
+   "kind": "note",
+   "text": "Series not supported; parallel max 2 (130 Ah)",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Series connection Not supported"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "Integrated; cell-unbalance alarm",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 6,
+    "section": "05 BMS PROTECTION AND PERFORMANCE",
+    "printed": "Cell balancing Integrated; cell-unbalance alarm"
+   },
+   "topic": "balancing"
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited manufacturer warranty",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "11-year limited manufacturer warranty"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Excludes storage outside the storage temperature limits and batteries left uncharged for more than three months",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Warranty excludes storage outside the storage"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "13 ft remote on/off switch option for stretched carts",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "13 ft option for stretched carts"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "48 V golf carts, neighborhood electric vehicles and utility vehicles",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Designed for 48 V golf carts, neighborhood electric"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "Short-circuit hazard: never connect the terminals together or let tools bridge them",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Short-circuit hazard. Never connect the terminals"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Internal BMS does not replace a correctly rated external fuse or DC circuit breaker",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "The internal BMS does not replace a correctly rated"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not bypass the BMS, force-charge a protected battery, or defeat a low-temperature lockout",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Do not bypass the BMS, force-charge a protected battery"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Stop use if swollen, leaking, smoking, unusually hot or damaged",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Stop use if the battery is swollen, leaking, smoking"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not use water directly on a damaged or burning lithium battery unless directed by responders",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Do not use water directly on a damaged or burning"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not use a lead-acid charger unless confirmed and programmed for LiFePO4 without equalization or desulfation modes",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Do not use a lead-acid charger unless it is confirmed"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Size continuous loads, conductors and overcurrent protection to the 200 A continuous rating",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Size continuous loads, conductors and overcurrent protection"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Lead-acid chargers will not properly charge or balance the battery unless confirmed for LiFePO4",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 5,
+    "section": "04 CHARGING",
+    "printed": "lead-acid chargers will not properly charge or balance"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Never mix with lead-acid batteries or with other models, capacities, ages or chemistries",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 7,
+    "section": "06 SYSTEM CONFIGURATION",
+    "printed": "Never mix with lead-acid batteries or with other models"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not hot-connect batteries; pre-charge large inverters where required",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 7,
+    "section": "06 SYSTEM CONFIGURATION",
+    "printed": "Do not hot-connect batteries."
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge with the included 48V 10A lithium charger through the cart's charge port, using the 10 ft cord and a 120 V outlet",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Charge with the included 48V 10A lithium charger"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge after each day's use, or at least once a week with occasional use; avoid falling below 20% SOC",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 5,
+    "section": "04 CHARGING",
+    "printed": "Charge after each day's use, or at least once"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Confirm polarity and voltage with a multimeter",
+   "source": {
+    "doc": "bb5165a-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Polarity and voltage confirmed with a multimeter"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 1799,
+  "reviews": 3,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "bb5165a-kit-1-ds-v01",
+  "bb5165a-kit-1-manual",
+  "bb5165a-kit-1-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I32",
+   "I40"
+  ]
+ }
+}

@@ -1,15 +1,25 @@
 /* Loads the shared knowledgebase (data/*.json), exposes it to the page,
    then starts the page's app script (named in data-app on this tag).
-   Both interfaces use this same loader and the same JSON files. */
+   Both interfaces use this same loader and the same JSON files.
+   Products come from the schema spec records in data/specs/ (one file per model,
+   listed in data/specs/index.json). spec-adapter.js formats each record for display,
+   and every document a record cites comes from the registry in data/documents.json. */
 (function(){
   const me = document.currentScript;
   const base = new URL("../data/", me.src);
-  const files = ["meta","sources","products","warranty","issues","articles","flows","faqs","bank-rules"];
+  const files = ["meta","sources","specs/index","documents","conflicts","warranty","issues","articles","flows","faqs","bank-rules"];
   const get = f => fetch(new URL(f+".json", base)).then(r=>{ if(!r.ok) throw new Error(f+".json: HTTP "+r.status); return r.json(); });
-  Promise.all(files.map(get)).then(([meta,sources,products,warranty,issues,articles,flows,faqs,bank])=>{
+  Promise.all(files.map(get)).then(([meta,sources,index,documents,conflicts,warranty,issues,articles,flows,faqs,bank])=>
+    Promise.all(index.map(sku => get("specs/"+sku+".spec"))).then(specs=>[meta,sources,specs,documents,conflicts,warranty,issues,articles,flows,faqs,bank])
+  ).then(([meta,sources,specs,documents,conflicts,warranty,issues,articles,flows,faqs,bank])=>{
+    window.CDN = meta.cdn;
+    const DOCS = Object.fromEntries(documents.map(d=>[d.id,d]));
+    // every registered document can be cited with the same source chips as the older source list
+    documents.forEach(d=>{ if(!sources[d.id]) sources[d.id] = {label: SpecAdapter.docLabel(d), url: d.url}; });
     Object.assign(window, {
       KB_META: meta, SITE: meta.site, CDN: meta.cdn, SUPPORT: meta.support,
-      SOURCES: sources, PRODUCTS: products,
+      SOURCES: sources, DOCS, SPECS: specs, CONFLICTS: conflicts,
+      PRODUCTS: specs.map(s=>SpecAdapter.toProduct(s, DOCS)),
       WARRANTY: warranty.groups, EXCLUSIONS: warranty.exclusions, CLAIM: warranty.claimSteps,
       ISSUES: issues, ARTICLES: articles,
       FLOWS: flows.flows, CUST: flows.customerWording,

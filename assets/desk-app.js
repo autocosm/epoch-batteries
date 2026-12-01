@@ -7,6 +7,12 @@ const fmt$ = n=>n==null?"—":"$"+n.toLocaleString();
 const srcChip = k=>{const s=SOURCES[k]; return s?`<a class="src" href="${s.url}" target="_blank" rel="noopener">↗ ${esc(s.label)}</a>`:"";};
 const pending = '<span class="pending">pending audit</span>';
 const val = v=>v==null||v===""?pending:esc(v);
+/* page citation for one value: "p.3" links straight to that page of the PDF */
+const citeLink = c=>{ if(!c) return ""; const d=DOCS[c.doc]; if(!d) return "";
+  const lbl = c.page?"p."+c.page:d.kind==="product-page"?"web":"doc";
+  const tip = d.title+(d.revision?" "+d.revision:"")+(c.page?", page "+c.page:"")+(c.printed?' — printed: "'+c.printed+'"':"");
+  return ` <a class="cite" href="${d.url}${c.page&&d.url.includes(".pdf")?"#page="+c.page:""}" target="_blank" rel="noopener" title="${esc(tip)}">${lbl}</a>`; };
+const pageOf = s=>s&&s.page?`<span class="muted small">p.${s.page} · </span>`:"";
 const seriesColor = s=>({Eco:"var(--s-eco)",Essential:"var(--s-ess)",Pro:"var(--s-pro)",Elite:"var(--s-elite)",Golf:"var(--s-golf)",Rack:"var(--s-rack)"}[s]||"var(--ink-3)");
 
 function battSVG(p,size=56){
@@ -89,12 +95,13 @@ V.product = (sku)=>{
   let body="";
   if(ptab==="overview"){
     body=`<table class="spec"><tr><th>Field</th><th>Value</th></tr>
-    ${[["Nominal voltage",p.v+" V"],["Capacity",p.ah+" Ah"],["Energy",p.kwh+" kWh"],["Continuous discharge",p.cont&&p.cont+" A"],["Peak discharge",p.peak],["Max charge current",p.chg&&p.chg+" A"],["Recommended charge",p.chgRec&&p.chgRec+" A"],["Cycle life",p.cycles],["Enclosure",p.ip],["Weight",p.lb&&p.lb+" lb"],["Dimensions",p.dims],["Case size",p.group],["App",p.app],["Engine cranking",p.crank?"Yes, rated":"No. Deep cycle only"],["List price (Nov 30 2026)",p.price&&fmt$(p.price)]].map(([k,v])=>`<tr><td>${k}</td><td class="val">${val(v)}</td></tr>`).join("")}
+    ${[["Nominal voltage",p.v+" V","v"],["Capacity",p.ah+" Ah","ah"],["Energy",p.kwh+" kWh","kwh"],["Continuous discharge",p.cont&&p.cont+" A","cont"],["Peak discharge",p.peak,"peak"],["Max charge current",p.chg&&p.chg+" A","chg"],["Recommended charge",p.chgRec&&p.chgRec+" A","chgRec"],["Cycle life",p.cycles,"cycles"],["Enclosure",p.ip],["Weight",p.lb&&p.lb+" lb","lb"],["Dimensions",p.dims,"dims"],["Case size",p.group],["App",p.app],["Engine cranking",p.crank?"Yes, rated":"No. Deep cycle only"],["List price (Nov 30 2026)",p.price&&fmt$(p.price)]].map(([k,v,c])=>`<tr><td>${k}</td><td class="val">${val(v)}${v!=null&&v!==""&&c?citeLink(p.cite[c]):""}</td></tr>`).join("")}
     </table><div style="margin-top:8px">${srcChip(p.src)} ${srcChip("coll")}</div>
+    <p class="muted small" style="margin-top:6px">Page links open the cited page of the PDF. Record status: <b>${esc(p.status)}</b>${p.openConflicts.length?` · open conflicts ${p.openConflicts.map(id=>`<a href="#" data-go="health">${id}</a>`).join(", ")}`:""}.</p>
     ${p.note?`<div class="callout info" style="margin-top:14px"><span>ℹ</span><div>${esc(p.note)}</div></div>`:""}`;
   } else if(ptab==="charging"){
     const c=p.charging;
-    body = c?`<table class="spec"><tr><th>Charger setting</th><th>Value</th></tr>${[["Bulk / absorption",c.bulk],["Absorption time / end",c.absorb],["Float",c.float],["Re-bulk",c.rebulk],["Equalization",c.eq],["Temperature compensation",c.tc],["Never exceed",c.max]].map(([k,v])=>`<tr><td>${k}</td><td class="val">${esc(v)}</td></tr>`).join("")}</table><div style="margin-top:8px">${srcChip(c.src)}</div>
+    body = c?`<table class="spec"><tr><th>Charger setting</th><th>Value</th></tr>${[["Bulk / absorption",c.bulk,"bulkAbsorbVoltage"],["Absorption time / end",c.absorb,"absorption"],["Float",c.float,"float"],["Re-bulk",c.rebulk,"rebulkVoltage"],["Equalization",c.eq,"equalization"],["Temperature compensation",c.tc,"temperatureCompensation"],["Never exceed",c.max,"maxVoltage"]].map(([k,v,ck])=>`<tr><td>${k}</td><td class="val">${esc(v)}${citeLink(c.cite[ck])}</td></tr>`).join("")}</table><div style="margin-top:8px">${srcChip(c.src)}</div>
     ${p.sku==="C12460A"?`<div class="callout bad" style="margin-top:14px"><span>⚠</span><div><b>Conflicting guidance</b>The FAQ tells 12V Victron/solar users to set 13.8–13.9 V max and 13.4–13.5 V float. This datasheet says 14.2 V / 13.5 V. Confirm with engineering before quoting. <a href="#" data-go="health">See Doc health I1</a></div></div>`:""}
     <div class="callout warn" style="margin-top:12px"><span>!</span><div>No lead-acid, AGM or gel profiles. Program <i>every</i> charge source (inverter/charger, solar, DC-DC, shore) to the same values.</div></div>`
     : `<div class="callout warn"><span>!</span><div><b>Charger profile not yet structured for ${p.sku}.</b> The values exist in the datasheet PDF, but a rep has to open it and find them during the call. In the full build every product gets this table. <a href="${CDN+p.ds}" target="_blank" rel="noopener">Open datasheet ↗</a></div></div>
@@ -115,7 +122,7 @@ V.product = (sku)=>{
     <div class="row" style="margin-top:14px"><button class="btn" data-build="${p.sku}">Open in Bank builder</button></div>`;
   } else if(ptab==="victron"){
     body = !p.victron?`<div class="callout info"><span>ℹ</span><div>${p.sku} has no Victron CAN communication. Use a SmartShunt for SOC and program Victron chargers manually to the charging values.</div></div>`
-      : p.victronSteps?`<ol>${p.victronSteps.map(s=>`<li style="margin-bottom:8px">${esc(s)}</li>`).join("")}</ol><div>${srcChip("dsC12460A")}</div>`
+      : p.victronSteps?`<ol>${p.victronSteps.map(s=>`<li style="margin-bottom:8px">${esc(s)}</li>`).join("")}</ol><div>${srcChip(p.src)}</div>`
       : `<div class="callout warn"><span>!</span><div><b>Victron commissioning steps pending audit for ${p.sku}.</b> Epoch's resources page has no Victron setup guide; steps live only in individual datasheets. ${p.note?esc(p.note):""}</div></div>`;
   } else if(ptab==="warranty"){
     const w=WARRANTY[p.war];
@@ -126,8 +133,7 @@ V.product = (sku)=>{
   } else if(ptab==="docs"){
     body = `<table class="spec"><tr><th>Document</th><th>Link</th></tr>
       <tr><td>Product page</td><td><a href="${SITE}/products/${p.slug}" target="_blank" rel="noopener">${p.slug} ↗</a></td></tr>
-      <tr><td>User manual</td><td><a href="${CDN+p.manual}" target="_blank" rel="noopener">${esc(p.manual.split("?")[0])} ↗</a></td></tr>
-      <tr><td>Datasheet</td><td><a href="${CDN+p.ds}" target="_blank" rel="noopener">${esc(p.ds.split("?")[0])} ↗</a></td></tr>
+      ${p.docs.filter(d=>d.kind!=="product-page").map(d=>`<tr><td>${d.kind==="user-manual"?"User manual":d.kind==="spec-sheet"?"Spec sheet":"Datasheet"}${d.revision?" "+esc(d.revision):""}${d.issued?`<div class="muted small">issued ${d.issued}</div>`:""}</td><td><a href="${d.url}" target="_blank" rel="noopener">${esc(d.url.split("/").pop().split("?")[0])} ↗</a>${d.pages?`<div class="muted small">${d.pages} pages${d.sections?" · "+d.sections.length+" sections":""} · read ${d.retrieved}</div>`:""}</td></tr>`).join("")}
       <tr><td>Safety data sheet</td><td><a href="${CDN}Epoch_Safety_Data_Sheet_LiFePO4.pdf" target="_blank" rel="noopener">Shared generic SDS ↗</a> <span class="chip warn">not model-specific</span></td></tr></table>`;
   }
   return `<button class="back" data-go="catalog">← All products</button>
@@ -273,7 +279,7 @@ V.health = ()=>`<h1>Doc health</h1><p class="sub">Conflicts and gaps found in on
   <div class="grid g3" style="margin-bottom:16px">${["High","Medium","Low"].map(s=>`<div class="card stat"><div class="v" style="color:${s==="High"?"var(--bad)":s==="Medium"?"var(--warn)":"var(--ink-2)"}">${ISSUES.filter(i=>i.sev===s).length}</div><div class="l">${s} impact</div></div>`).join("")}</div>
   <div class="grid">${ISSUES.map(i=>`<div class="card issue"><div><div class="sev" style="color:${i.sev==="High"?"var(--bad)":i.sev==="Medium"?"var(--warn)":"var(--ink-3)"}">${i.sev}</div><div class="src">${i.id}</div></div>
   <div><h3>${esc(i.title)}</h3><div class="muted small">${esc(i.impact)}</div>
-  <div class="vs"><div>${srcChip(i.a.src)}${esc(i.a.txt)}</div><div>${srcChip(i.b.src)}${esc(i.b.txt)}</div></div></div></div>`).join("")}</div>`;
+  <div class="vs"><div>${srcChip(i.a.src)}${pageOf(i.a)}${esc(i.a.txt)}</div><div>${srcChip(i.b.src)}${pageOf(i.b)}${esc(i.b.txt)}</div></div></div></div>`).join("")}</div>`;
 
 /* ---------- Notes ---------- */
 let notes={name:"",sku:"",serial:"",app:"",symptom:"",tried:"",flow:""};

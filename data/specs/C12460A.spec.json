@@ -1,0 +1,1216 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "C12460A",
+ "identity": {
+  "name": "12V 460Ah V2 Elite",
+  "series": "Elite",
+  "lifecycle": "active",
+  "family": "V2",
+  "productPage": "https://www.epochbatteries.com/products/12v-460ah-v2-elite-lifepo4-battery"
+ },
+ "chemistry": {
+  "cellVoltageNominal": {
+   "value": 3.2,
+   "unit": "V",
+   "conditions": {
+    "per": "cell"
+   },
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 3,
+    "section": "02",
+    "printed": "Nominal voltage 12.8 V (3.2 V per cell)"
+   }
+  },
+  "cellConfiguration": "4S2P",
+  "source": {
+   "doc": "c12460a-ds-v02",
+   "page": 2,
+   "section": "01",
+   "printed": "Cell configuration 4S2P (230 Ah cells)"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 12.8,
+   "unit": "V",
+   "conditions": {
+    "per": "battery"
+   },
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 3,
+    "section": "02",
+    "printed": "Nominal voltage 12.8 V (3.2 V per cell)"
+   }
+  },
+  "capacity": {
+   "value": 460,
+   "unit": "Ah",
+   "conditions": {
+    "text": "0.5C, 25 °C"
+   },
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 3,
+    "section": "02",
+    "printed": "Nominal capacity 460 Ah (0.5C, 25 °C)"
+   }
+  },
+  "energy": {
+   "value": 5888,
+   "unit": "Wh",
+   "alt": "5.89 kWh",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 3,
+    "section": "02",
+    "printed": "Stored energy 5,888 Wh (5.89 kWh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 10.0,
+   "max": 14.6,
+   "unit": "V",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 3,
+    "section": "02",
+    "printed": "Operating voltage range 10.0–14.6 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 14.6,
+   "unit": "V",
+   "qualifier": "max",
+   "alt": "3.65 V per cell",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 3,
+    "section": "02",
+    "printed": "Maximum charge voltage 14.6 V (3.65 V per cell)"
+   }
+  },
+  "minimumVoltage": {
+   "value": 10.0,
+   "unit": "V",
+   "alt": "2.5 V per cell",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 3,
+    "section": "02",
+    "printed": "Minimum voltage 10.0 V (2.5 V per cell)"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "qualifier": "max",
+   "conditions": {
+    "text": "100% SOC, 25 °C"
+   },
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 2,
+    "section": "01",
+    "printed": "Self-discharge ≤ 3% per month (100% SOC, 25 °C)"
+   }
+  },
+  "continuousPower": {
+   "value": 2944,
+   "unit": "W",
+   "conditions": {
+    "text": "DC, before inverter losses, at 12.8 V"
+   },
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 3,
+    "section": "02",
+    "printed": "Continuous power at 12.8 V 2,944 W DC (before inverter losses)"
+   }
+  },
+  "selfConsumption": [
+   {
+    "value": 0.02,
+    "unit": "A",
+    "conditions": {
+     "text": "powered on · powered on"
+    },
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 6,
+     "section": "05",
+     "printed": "Self-consumption 20 mA powered on; 200 µA powered off"
+    }
+   },
+   {
+    "value": 0.0002,
+    "unit": "A",
+    "conditions": {
+     "text": "powered off · powered off"
+    },
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 6,
+     "section": "05",
+     "printed": "Self-consumption 20 mA powered on; 200 µA powered off"
+    }
+   }
+  ]
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 230,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 3,
+    "section": "02",
+    "printed": "Maximum continuous discharge 230 A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 230,
+   "unit": "A",
+   "alt": "0.5C",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 3,
+    "section": "02",
+    "printed": "Recommended continuous discharge 230 A (0.5C)"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 500,
+    "unit": "A",
+    "conditions": {
+     "durationS": 30
+    },
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 3,
+     "section": "02",
+     "printed": "Peak discharge 500 A for 30 s; 1,300 A for 1 s"
+    }
+   },
+   {
+    "value": 1300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 1
+    },
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 3,
+     "section": "02",
+     "printed": "Peak discharge 500 A for 30 s; 1,300 A for 1 s"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 2,
+    "section": "01",
+    "printed": "It is not a cranking battery."
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 230,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 3,
+    "section": "02",
+    "printed": "Maximum continuous charge 230 A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 230,
+   "unit": "A",
+   "alt": "0.5C",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 3,
+    "section": "02",
+    "printed": "Recommended continuous charge 230 A (0.5C)"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "conditions": {
+      "per": "battery"
+     },
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 5,
+      "section": "04",
+      "printed": "Absorption time 15 min per battery in the bank"
+     }
+    },
+    "rule": "15 min per battery in bank"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 5,
+     "section": "04",
+     "printed": "Bulk / absorption voltage 14.2 V"
+    },
+    "value": 14.2,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "value",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 5,
+     "section": "04",
+     "printed": "Float voltage 13.5 V"
+    },
+    "value": 13.5,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 5,
+     "section": "04",
+     "printed": "Re-bulk voltage 13.3 V"
+    },
+    "value": 13.3,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 5,
+     "section": "04",
+     "printed": "BMS high-voltage cutoff 14.6 V"
+    },
+    "value": 14.6,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 5,
+     "section": "04",
+     "printed": "Temperature compensation Disabled (0 mV/°C)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 5,
+     "section": "04",
+     "printed": "Equalization Disabled"
+    }
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 400,
+    "unit": "A",
+    "conditions": {
+     "durationS": 5
+    },
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 3,
+     "section": "02",
+     "printed": "Maximum charge, short duration 400 A for 5 s"
+    }
+   }
+  ],
+  "chargerType": "Lithium (LiFePO4) compatible, CC/CV"
+ },
+ "bms": {
+  "fuse": {
+   "rating": {
+    "value": 400,
+    "unit": "A",
+    "conditions": {
+     "text": "1,200 A transient overload for 3 s"
+    },
+    "alt": "UL 60691",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 6,
+     "section": "05",
+     "printed": "Internal fuse 400 A rated; 1,200 A transient overload for 3 s"
+    }
+   }
+  },
+  "protections": [
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 6,
+     "section": "05",
+     "printed": "Overcharge 3.65 ± 0.01 V per cell (14.6 V)"
+    },
+    "trigger": {
+     "value": 3.65,
+     "unit": "V",
+     "tolerance": 0.01,
+     "conditions": {
+      "per": "cell"
+     },
+     "alt": "14.6 V",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "Overcharge 3.65 ± 0.01 V per cell (14.6 V)"
+     }
+    },
+    "release": {
+     "value": 3.45,
+     "unit": "V",
+     "tolerance": 0.01,
+     "conditions": {
+      "per": "cell"
+     },
+     "alt": "13.8 V",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "release 3.45 ± 0.01 V per cell (13.8 V)"
+     }
+    }
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 6,
+     "section": "05",
+     "printed": "Over-discharge 2.70 ± 0.05 V per cell (10.8 V)"
+    },
+    "trigger": {
+     "value": 2.7,
+     "unit": "V",
+     "tolerance": 0.05,
+     "conditions": {
+      "per": "cell"
+     },
+     "alt": "10.8 V",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "Over-discharge 2.70 ± 0.05 V per cell (10.8 V)"
+     }
+    },
+    "release": {
+     "value": 3.0,
+     "unit": "V",
+     "tolerance": 0.05,
+     "conditions": {
+      "per": "cell"
+     },
+     "alt": "12.0 V",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "release 3.00 ± 0.05 V per cell (12.0 V)"
+     }
+    }
+   },
+   {
+    "kind": "charge-overcurrent",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 6,
+     "section": "05",
+     "printed": "Charge over-current 400 A, 5,000 ms delay"
+    },
+    "trigger": {
+     "value": 400,
+     "unit": "A",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "Charge over-current 400 A, 5,000 ms delay"
+     }
+    },
+    "delay": {
+     "value": 5.0,
+     "unit": "s",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "Charge over-current 400 A, 5,000 ms delay"
+     }
+    },
+    "release": {
+     "value": 350,
+     "unit": "A",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "release 350 A"
+     }
+    }
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 6,
+     "section": "05",
+     "printed": "Discharge over-current 550 A, 5,000 ms delay"
+    },
+    "trigger": {
+     "value": 550,
+     "unit": "A",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "Discharge over-current 550 A, 5,000 ms delay"
+     }
+    },
+    "delay": {
+     "value": 5.0,
+     "unit": "s",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "Discharge over-current 550 A, 5,000 ms delay"
+     }
+    }
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 6,
+     "section": "05",
+     "printed": "Short circuit 1,200 A"
+    },
+    "trigger": {
+     "value": 1200,
+     "unit": "A",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "Short circuit 1,200 A"
+     }
+    }
+   },
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 6,
+     "section": "05",
+     "printed": "Charge temperature Low 0 °C, release 5 °C"
+    },
+    "trigger": {
+     "value": 0,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "Charge temperature Low 0 °C, release 5 °C"
+     }
+    },
+    "release": {
+     "value": 5,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "Charge temperature Low 0 °C, release 5 °C"
+     }
+    }
+   },
+   {
+    "kind": "charge-high-temp",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 6,
+     "section": "05",
+     "printed": "high 55 °C, release 50 °C"
+    },
+    "trigger": {
+     "value": 55,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "high 55 °C, release 50 °C"
+     }
+    },
+    "release": {
+     "value": 50,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "high 55 °C, release 50 °C"
+     }
+    }
+   },
+   {
+    "kind": "discharge-low-temp",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 6,
+     "section": "05",
+     "printed": "Discharge temperature Low −20 °C, release −17 °C"
+    },
+    "trigger": {
+     "value": -20,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "Discharge temperature Low −20 °C, release −17 °C"
+     }
+    },
+    "release": {
+     "value": -17,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "Discharge temperature Low −20 °C, release −17 °C"
+     }
+    }
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 6,
+     "section": "05",
+     "printed": "Discharge temperature high 55 °C, release 50 °C"
+    },
+    "trigger": {
+     "value": 55,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "Discharge temperature high 55 °C, release 50 °C"
+     }
+    },
+    "release": {
+     "value": 50,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-ds-v02",
+      "page": 6,
+      "section": "05",
+      "printed": "Discharge temperature high 55 °C, release 50 °C"
+     }
+    }
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": 0,
+   "max": 55,
+   "unit": "°C",
+   "conditions": {
+    "basis": "cell"
+   },
+   "alt": "32 to 131 °F",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 5,
+    "section": "04",
+    "printed": "Charge, cell temperature 0 to 55 °C (32 to 131 °F)"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 55,
+   "unit": "°C",
+   "alt": "-4 to 131 °F",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 5,
+    "section": "04",
+    "printed": "Discharge −20 to 55 °C (−4 to 131 °F)"
+   }
+  },
+  "bestPerformance": {
+   "min": 15,
+   "max": 25,
+   "unit": "°C",
+   "alt": "59 to 77 °F",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 5,
+    "section": "04",
+    "printed": "Best performance 15 to 25 °C (59 to 77 °F)"
+   }
+  },
+  "heating": {
+   "lowestAmbientForCharging": {
+    "value": -30,
+    "unit": "°C",
+    "conditions": {
+     "basis": "ambient"
+    },
+    "alt": "-22 °F",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 5,
+     "section": "04",
+     "printed": "Charge with self-heating, ambient −30 to 55 °C (−22 to 131 °F)"
+    }
+   },
+   "chargeBlockedBelow": {
+    "value": 0,
+    "unit": "°C",
+    "conditions": {
+     "basis": "cell"
+    },
+    "alt": "32 °F",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 5,
+     "section": "04",
+     "printed": "LiFePO4 cells must not be charged below 0 °C (32 °F)"
+    }
+   },
+   "chargeResumesAt": {
+    "value": 5,
+    "unit": "°C",
+    "conditions": {
+     "basis": "cell"
+    },
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 5,
+     "section": "04",
+     "printed": "charge low-temperature protection releases at 5 °C"
+    }
+   },
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 2,
+    "section": "01",
+    "printed": "Battery type Heated Bluetooth LiFePO4 deep-cycle battery with Victron communication"
+   },
+   "present": true
+  },
+  "storage": [
+   {
+    "min": -20,
+    "max": 45,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 1 month"
+    },
+    "alt": "-4 to 113 °F",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 5,
+     "section": "04",
+     "printed": "Storage, up to 1 month −20 to 45 °C (−4 to 113 °F)"
+    }
+   },
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 1 year"
+    },
+    "alt": "32 to 95 °F",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 5,
+     "section": "04",
+     "printed": "Storage, up to 1 year 0 to 35 °C (32 to 95 °F)"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "series": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 7,
+    "section": "06",
+    "printed": "Series connection Up to 4 batteries (51.2 V nominal)"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 16,
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 7,
+    "section": "06",
+    "printed": "Parallel connection Up to 16 batteries (7,360 Ah)"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "DIP rules reproduce all 145 settings published for this model",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 7,
+     "section": "06",
+     "printed": "These rules reproduce all 145 settings published for this model"
+    }
+   }
+  ]
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 7,
+    "section": "06",
+    "printed": "Bluetooth Bluetooth 4.0 through the included battery gauge"
+   },
+   "via": "gauge",
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  },
+  "firmwareUpdate": "ota-app",
+  "integrations": [
+   {
+    "platform": "Victron",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 5,
+     "section": "04",
+     "printed": "Victron GX (DVCC) DVCC on; controlling BMS and battery monitor set to Epoch"
+    },
+    "steps": [
+     "Set DIP switches on every battery (1–4 role, 5–8 position in binary). Standalone: 1, 2, 4 ON. Parallel master: 1 ON only. Series master: 1 and 3 ON.",
+     "Harness plug (with waterproof bung) into the master's blue port; chain each black port to the next battery's blue port.",
+     "Grey RJ45 into GX BMS-CAN (Cerbo GX Mk2: VE.Can 1 or 2 at 500 kbit/s).",
+     "GX: DVCC ON; controlling BMS and battery monitor = Epoch.",
+     "Confirm all modules online and installed Ah matches the bank.",
+     "Program every charge source to the datasheet values anyway, so charging stays correct if CAN drops."
+    ],
+    "precharge": {
+     "resistor": "6 Ω, 50 W wire-wound",
+     "hold": {
+      "value": 5.0,
+      "unit": "s",
+      "note": "5–15 s",
+      "source": {
+       "doc": "article-inverter-shutdown-2026-06-22"
+      }
+     },
+     "expectedInrush": "800–2,500 A",
+     "validatedWith": [
+      "MultiPlus-II 12/3000, 12/5000, Quattro 12/5000"
+     ],
+     "source": {
+      "doc": "article-inverter-shutdown-2026-06-22"
+     }
+    }
+   }
+  ],
+  "ports": [
+   {
+    "bus": "CAN",
+    "role": "500 kbit/s; Victron GX BMS-CAN or VE.Can",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 7,
+     "section": "06",
+     "printed": "CAN bus 500 kbit/s; Victron GX BMS-CAN or VE.Can"
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "weight": {
+   "value": 97,
+   "unit": "lb",
+   "qualifier": "approx",
+   "alt": "44 kg",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 4,
+    "section": "03",
+    "printed": "Weight 97 lb (approx. 44 kg)"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "min": 8,
+    "max": 12,
+    "unit": "N·m",
+    "alt": "71–106 lbf·in",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 4,
+     "section": "03",
+     "printed": "Terminal torque 8–12 N·m (71–106 lbf·in)"
+    }
+   },
+   "type": "M8 threaded",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 4,
+    "section": "03",
+    "printed": "Terminals M8 threaded"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 20.86,
+    "unit": "in",
+    "alt": "529.8 mm",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 4,
+     "section": "03",
+     "printed": "Dimensions (L × W × H) 20.86 × 8.65 × 12.06 in (529.8 × 219.8 × 306.3 mm)"
+    }
+   },
+   "width": {
+    "value": 8.65,
+    "unit": "in",
+    "alt": "219.8 mm",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 4,
+     "section": "03",
+     "printed": "Dimensions (L × W × H) 20.86 × 8.65 × 12.06 in (529.8 × 219.8 × 306.3 mm)"
+    }
+   },
+   "height": {
+    "value": 12.06,
+    "unit": "in",
+    "alt": "306.3 mm",
+    "source": {
+     "doc": "c12460a-ds-v02",
+     "page": 4,
+     "section": "03",
+     "printed": "Dimensions (L × W × H) 20.86 × 8.65 × 12.06 in (529.8 × 219.8 × 306.3 mm)"
+    }
+   }
+  },
+  "caseMaterial": "ABS + PC blend, UL94 V-0 flame rating",
+  "flammabilityRating": "UL94 V-0",
+  "ipRating": "IP67",
+  "enclosureNote": "IP67 covers dust and temporary immersion (1 m, 30 min); it does not cover pressure washing",
+  "mountingOrientation": "Upright",
+  "caseGroup": "8D-class"
+ },
+ "life": {
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "endOfLifeCapacityPct": 70,
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1973",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 9,
+    "section": "08",
+    "printed": "Battery pack UL 1973"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UL 1642",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 9,
+    "section": "08",
+    "printed": "Cells UL 1642; UL 9540A; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "UL 9540A",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 9,
+    "section": "08",
+    "printed": "Cells UL 1642; UL 9540A; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 9,
+    "section": "08",
+    "printed": "Cells UL 1642; UL 9540A; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "UL 60691",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 9,
+    "section": "08",
+    "printed": "Internal fuse UL 60691 (TEX150-R1N-XBZ)"
+   },
+   "scope": "fuse"
+  },
+  {
+   "standard": "CE",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 9,
+    "section": "08",
+    "printed": "Other CE, RoHS"
+   }
+  },
+  {
+   "standard": "RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 9,
+    "section": "08",
+    "printed": "Other CE, RoHS"
+   }
+  },
+  {
+   "standard": "UN 3480, Class 9",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 9,
+    "section": "08",
+    "printed": "Transport UN 3480, Class 9"
+   },
+   "scope": "transport"
+  }
+ ],
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "marine-house",
+   "rv-van",
+   "solar-home",
+   "backup"
+  ],
+  "notFor": [
+   "Engine starting; use a cranking-rated battery"
+  ]
+ },
+ "packageContents": [
+  {
+   "item": "C12460A battery; communication and wiring harness; battery gauge (Bluetooth state-of-charge meter); external power button; user manual"
+  }
+ ],
+ "components": [
+  {
+   "name": "Battery gauge (Bluetooth state-of-charge meter)",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 2,
+    "section": "01",
+    "printed": "Battery gauge (Bluetooth state-of-charge meter)"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "text": "DVCC on; controlling BMS and battery monitor set to Epoch",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 5,
+    "section": "04",
+    "printed": "Victron GX (DVCC) DVCC on; controlling BMS and battery monitor set to Epoch"
+   },
+   "topic": "victron"
+  },
+  {
+   "kind": "instruction",
+   "text": "DIP switches (8) set the Master, slaves and bank topology",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 2,
+    "section": "01",
+    "printed": "DIP switches (8) set the Master, slaves and bank topology."
+   },
+   "topic": "dip switches"
+  },
+  {
+   "kind": "note",
+   "text": "Series up to 4 batteries (51.2 V nominal); parallel up to 16 batteries (7,360 Ah)",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 8,
+    "section": "07",
+    "printed": "Series strings (up to 4); Parallel banks (up to 16)"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited manufacturer warranty",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 2,
+    "section": "01",
+    "printed": "Warranty 11-year limited manufacturer warranty"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Epoch V2 & V2-T Mounting Hardware (8D battery bracket), sold separately",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 2,
+    "section": "01",
+    "printed": "Optional: Epoch V2 & V2-T Mounting Hardware (8D battery bracket), sold separately"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "RV, motorhome, travel-trailer and fifth-wheel house power; camper vans; marine house banks; off-grid solar; home energy storage and backup",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 2,
+    "section": "01",
+    "printed": "RV, motorhome, travel-trailer and fifth-wheel house power"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "Use only LiFePO4-compatible chargers set to the values in section 04; never exceed 14.6 V",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 9,
+    "section": "08",
+    "printed": "Use only LiFePO4-compatible chargers set to the values in section 04; never exceed 14.6 V."
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Lift with two people or a lifting aid (97 lb, approx. 44 kg) and install upright",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 9,
+    "section": "08",
+    "printed": "Lift with two people or a lifting aid (97 lb, approx. 44 kg) and install upright."
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Install a DC-rated fuse or breaker close to the battery positive; the internal 400 A fuse does not replace system protection",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 9,
+    "section": "08",
+    "printed": "Install a DC-rated fuse or breaker close to the battery positive."
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Insulation resistance: Insulation resistance ≥ 20 MΩ at 1,000 V DC",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 3,
+    "section": "02",
+    "printed": "Insulation resistance ≥ 20 MΩ at 1,000 V DC"
+   },
+   "topic": "insulation"
+  },
+  {
+   "kind": "note",
+   "text": "Shipped at about 30% state of charge.",
+   "source": {
+    "doc": "c12460a-ds-v02",
+    "page": 3,
+    "section": "02",
+    "printed": "State of charge at shipment 30% ± 3%"
+   },
+   "topic": "shipping"
+  }
+ ],
+ "listing": {
+  "priceUsd": 2399,
+  "reviews": 135,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "c12460a-ds-v02",
+  "c12460a-manual-v02"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I1",
+   "I2",
+   "I3",
+   "I4"
+  ]
+ }
+}

@@ -1,0 +1,840 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "12334A-MC",
+ "identity": {
+  "name": "12V 334Ah MC Essential",
+  "series": "Essential",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/12v-334ah-rv-lithium-battery"
+ },
+ "chemistry": {
+  "cellConfiguration": "4S1P",
+  "source": {
+   "doc": "12334a-mc-ds-rev8",
+   "page": 3,
+   "section": "ELECTRICAL SPECIFICATIONS",
+   "printed": "Cell configuration 4S1P LiFePO4"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 12.8,
+   "unit": "V",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 3,
+    "section": "ELECTRICAL SPECIFICATIONS",
+    "printed": "Nominal voltage 12.8 V"
+   }
+  },
+  "capacity": {
+   "value": 334,
+   "unit": "Ah",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 3,
+    "section": "ELECTRICAL SPECIFICATIONS",
+    "printed": "Nominal capacity 334 Ah"
+   }
+  },
+  "energy": {
+   "value": 4275,
+   "unit": "Wh",
+   "alt": "4.28 kWh",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 3,
+    "section": "ELECTRICAL SPECIFICATIONS",
+    "printed": "Stored energy 4.28 kWh (4,275 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 10.0,
+   "max": 14.6,
+   "unit": "V",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 3,
+    "section": "ELECTRICAL SPECIFICATIONS",
+    "printed": "Operating voltage range 10.0–14.6 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 14.6,
+   "unit": "V",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 3,
+    "section": "ELECTRICAL SPECIFICATIONS",
+    "printed": "Maximum charge voltage 14.6 V"
+   }
+  },
+  "continuousPower": {
+   "value": 3840,
+   "unit": "W",
+   "qualifier": "approx",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 3,
+    "section": "ELECTRICAL SPECIFICATIONS",
+    "printed": "300 A ≈ 3,840 W"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 300,
+   "unit": "A",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 3,
+    "section": "ELECTRICAL SPECIFICATIONS",
+    "printed": "300 A (150 A recommended for daily use)"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 150,
+   "unit": "A",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 3,
+    "section": "ELECTRICAL SPECIFICATIONS",
+    "printed": "300 A (150 A recommended for daily use)"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 600,
+    "unit": "A",
+    "conditions": {
+     "durationS": 10
+    },
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 3,
+     "section": "ELECTRICAL SPECIFICATIONS",
+     "printed": "600 A for up to 10 seconds"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "12334a-mc-pp-2026-11-30"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 300,
+   "unit": "A",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 3,
+    "section": "ELECTRICAL SPECIFICATIONS",
+    "printed": "Maximum continuous charge"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 167,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 3,
+    "section": "ELECTRICAL SPECIFICATIONS",
+    "printed": "167 A (up to 50% of capacity)"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "qualifier": "max",
+     "source": {
+      "doc": "12334a-mc-ds-rev8",
+      "page": 5,
+      "section": "CHARGING",
+      "printed": "Absorption time ≤ C/20 (16.7 A) or 15 min"
+     }
+    },
+    "rule": "Until ≤ C/20 (16.7 A) or 15 min"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 5,
+     "section": "CHARGING",
+     "printed": "Bulk / absorption 14.2–14.4 V"
+    },
+    "min": 14.2,
+    "max": 14.4,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 5,
+     "section": "CHARGING",
+     "printed": "Float 13.3–13.6 V; off preferred"
+    },
+    "min": 13.3,
+    "max": 13.6,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 5,
+     "section": "CHARGING",
+     "printed": "Re-bulk 13.2 V"
+    },
+    "value": 13.2,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 3,
+     "section": "ELECTRICAL SPECIFICATIONS",
+     "printed": "BMS high-voltage cutoff 14.6 V"
+    },
+    "value": 14.6,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 5,
+     "section": "CHARGING",
+     "printed": "0 mV/°C (disabled)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 5,
+     "section": "CHARGING",
+     "printed": "Equalization Disabled"
+    }
+   }
+  },
+  "chargerType": "LiFePO4 or programmable profile chargers, solar, DC-DC, converters"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 6,
+     "section": "PROTECTION & PLANNING",
+     "printed": "Overcharge Disconnects or limits operation"
+    },
+    "behavior": "Disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 6,
+     "section": "PROTECTION & PLANNING",
+     "printed": "Over-discharge Disconnects or limits operation"
+    },
+    "behavior": "Disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 6,
+     "section": "PROTECTION & PLANNING",
+     "printed": "Over-current Protects against sustained loads above"
+    },
+    "behavior": "Protects against sustained loads above the ratings"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 6,
+     "section": "PROTECTION & PLANNING",
+     "printed": "Short circuit Rapid protective cutoff"
+    },
+    "behavior": "Rapid protective cutoff"
+   },
+   {
+    "kind": "charge-high-temp",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 6,
+     "section": "PROTECTION & PLANNING",
+     "printed": "High / low temperature"
+    },
+    "behavior": "Disconnects when outside the operating range"
+   },
+   {
+    "kind": "discharge-low-temp",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 6,
+     "section": "PROTECTION & PLANNING",
+     "printed": "High / low temperature"
+    },
+    "behavior": "Disconnects when outside the operating range"
+   },
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 6,
+     "section": "PROTECTION & PLANNING",
+     "printed": "Heater engages; charge blocked until cells"
+    },
+    "behavior": "Heater engages; charge blocked until cells exceed 5 °C"
+   }
+  ],
+  "balancing": {
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 6,
+    "section": "PROTECTION & PLANNING",
+    "printed": "2 A active balancer across the full"
+   },
+   "method": "active"
+  }
+ },
+ "thermal": {
+  "charge": {
+   "min": -20,
+   "max": 55,
+   "unit": "°C",
+   "alt": "−4 to 131 °F",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 4,
+    "section": "MECHANICAL & ENVIRONMENTAL",
+    "printed": "Charge temperature −20 to 55 °C / −4 to 131 °F"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 60,
+   "unit": "°C",
+   "alt": "−4 to 140 °F",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 4,
+    "section": "MECHANICAL & ENVIRONMENTAL",
+    "printed": "Discharge temperature −20 to 60 °C / −4 to 140 °F"
+   }
+  },
+  "heating": {
+   "chargeBlockedBelow": {
+    "value": 0,
+    "unit": "°C",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 4,
+     "section": "MECHANICAL & ENVIRONMENTAL",
+     "printed": "Heater on below 0 °C; charging"
+    }
+   },
+   "chargeResumesAt": {
+    "value": 5,
+    "unit": "°C",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 4,
+     "section": "MECHANICAL & ENVIRONMENTAL",
+     "printed": "Heater on below 0 °C; charging"
+    }
+   },
+   "present": true,
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 2,
+    "section": "OVERVIEW",
+    "printed": "Self-heating Yes — internal heating film"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended"
+    },
+    "alt": "32 to 95 °F",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 4,
+     "section": "MECHANICAL & ENVIRONMENTAL",
+     "printed": "Storage temperature 0 to 35 °C / 32 to 95 °F"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 3,
+    "section": "SYSTEM CONFIGURATIONS",
+    "printed": "Maximum 4 batteries"
+   },
+   "validatedMax": 4
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Match batteries to within 0.05 V before paralleling",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 2,
+     "section": "OVERVIEW",
+     "printed": "Match batteries to within 0.05 V before"
+    }
+   }
+  ],
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "12334a-mc-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 2,
+    "section": "OVERVIEW",
+    "printed": "Yes — Epoch Li-Ion app, iOS and Android"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  },
+  "integrations": [
+   {
+    "platform": "Victron",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 2,
+     "section": "OVERVIEW",
+     "printed": "Acts as the controlling BMS for a Cerbo or"
+    }
+   }
+  ],
+  "ports": [
+   {
+    "bus": "CAN",
+    "role": "Yes — Victron CAN-bus (GX / DVCC)",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 2,
+     "section": "OVERVIEW",
+     "printed": "Yes — Victron CAN-bus (GX / DVCC)"
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "weight": {
+   "value": 75,
+   "unit": "lb",
+   "alt": "34 kg",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 4,
+    "section": "MECHANICAL & ENVIRONMENTAL",
+    "printed": "Weight 75 lb / 34 kg"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "min": 13,
+    "max": 17,
+    "unit": "N·m",
+    "alt": "115–150 in-lb",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 4,
+     "section": "MECHANICAL & ENVIRONMENTAL",
+     "printed": "Terminal torque 13–17 Nm (115–150 in-lb)"
+    }
+   },
+   "type": "M10 female",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 4,
+    "section": "MECHANICAL & ENVIRONMENTAL",
+    "printed": "Terminals M10 female"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 15.35,
+    "unit": "in",
+    "alt": "390 mm",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 4,
+     "section": "MECHANICAL & ENVIRONMENTAL",
+     "printed": "Overall: 15.35 in L × 8.07 in W × 11.02 in H"
+    }
+   },
+   "width": {
+    "value": 8.07,
+    "unit": "in",
+    "alt": "205 mm",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 4,
+     "section": "MECHANICAL & ENVIRONMENTAL",
+     "printed": "Overall: 15.35 in L × 8.07 in W × 11.02 in H"
+    }
+   },
+   "height": {
+    "value": 11.02,
+    "unit": "in",
+    "alt": "280 mm",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 4,
+     "section": "MECHANICAL & ENVIRONMENTAL",
+     "printed": "Overall: 15.35 in L × 8.07 in W × 11.02 in H"
+    }
+   }
+  },
+  "caseMaterial": "Powder-coated steel (metal) enclosure",
+  "mountingOrientation": "Upright; do not invert during operation",
+  "ipRating": "IP21",
+  "enclosureNote": "IEC 60529; indoor, drip resistant. IP21 is not dust-tight, weatherproof or waterproof"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "value": 50,
+    "unit": "%",
+    "qualifier": "approx",
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 9,
+     "section": "SAFETY",
+     "printed": "keep about 50% state of charge"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 9,
+    "section": "SAFETY",
+    "printed": "Check state of charge at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 4500,
+    "source": {
+     "doc": "12334a-mc-ds-rev8",
+     "page": 3,
+     "section": "ELECTRICAL SPECIFICATIONS",
+     "printed": "Cycle life 4,500+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1642, UL 9540A, IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 9,
+    "section": "SAFETY",
+    "printed": "Certifications UL 1642, UL 9540A, IEC 62619:2022"
+   }
+  },
+  {
+   "standard": "CE, RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 9,
+    "section": "SAFETY",
+    "printed": "Compliance marks CE, RoHS"
+   }
+  },
+  {
+   "standard": "UN 38.3, Class 9",
+   "status": "claimed",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 9,
+    "section": "SAFETY",
+    "printed": "Transport UN 38.3, Class 9"
+   },
+   "scope": "transport"
+  }
+ ],
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "rv-van",
+   "solar-home"
+  ],
+  "notFor": [
+   "Outdoor or wet installs; IP21 indoor only"
+  ]
+ },
+ "components": [
+  {
+   "name": "Heating film: internal; warms cells below 0 °C when a charger is connected",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 2,
+    "section": "OVERVIEW",
+    "printed": "Self-heating Yes — internal heating film"
+   }
+  },
+  {
+   "name": "Built-in BMS: monitors cells and disconnects them when operating limits are exceeded",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 2,
+    "section": "OVERVIEW",
+    "printed": "The built-in battery management system (BMS)"
+   }
+  },
+  {
+   "name": "Victron CAN: RJ45 BMS-Can port to GX host; LINK B to next battery's LINK A",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 8,
+    "section": "PARALLEL BANKS & VICTRON CAN",
+    "printed": "RJ45 · GX BMS-Can → host CAN"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Metal case, IP21: dry indoor installs only. 4 parallel validated, up to 16 with Epoch support. 2 A active balancing.",
+   "source": {
+    "doc": "12334a-mc-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Acts as the controlling BMS for a Cerbo or Ekrano GX; banks link over RJ45",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 2,
+    "section": "OVERVIEW",
+    "printed": "Acts as the controlling BMS for a Cerbo or"
+   },
+   "topic": "victron"
+  },
+  {
+   "kind": "note",
+   "text": "Series not approved for this model; parallel max 4 (16 with Epoch design support)",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 3,
+    "section": "ELECTRICAL SPECIFICATIONS",
+    "printed": "Series connection Not approved for this model"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "2 A active balancer across the full state-of-charge range",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 6,
+    "section": "PROTECTION & PLANNING",
+    "printed": "2 A active balancer across the full"
+   },
+   "topic": "balancing"
+  },
+  {
+   "kind": "note",
+   "text": "11-year manufacturer warranty; register within 90 days of purchase",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 9,
+    "section": "SAFETY",
+    "printed": "11-year manufacturer warranty; register"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "High-capacity 12V house power for RVs, vans, off-grid and solar",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 2,
+    "section": "OVERVIEW",
+    "printed": "High-capacity 12V house power for RVs, vans"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "The 600 A rating is a surge of up to 10 seconds only",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 1,
+    "section": "Cover",
+    "printed": "The 600 A rating is a surge of up to 10"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "No series wiring. Series connection is not approved for 12334A-MC",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 7,
+    "section": "SYSTEM CONFIGURATIONS",
+    "printed": "No series wiring. Series connection is not"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not wire 12334A-MC batteries in series to build 24V, 36V or 48V systems",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 8,
+    "section": "PARALLEL BANKS & VICTRON CAN",
+    "printed": "Do not wire 12334A-MC batteries in series to build"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not hot-connect batteries",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 8,
+    "section": "PARALLEL BANKS & VICTRON CAN",
+    "printed": "Do not hot-connect batteries; confirm charger settings"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Stop use and disconnect if the battery emits odor or becomes abnormally hot",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 9,
+    "section": "SAFETY",
+    "printed": "Stop use and disconnect if the battery emits"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never reverse polarity or connect the positive and negative terminals together",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 9,
+    "section": "SAFETY",
+    "printed": "Never reverse polarity or connect the positive"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never open the case: cells and BMS are not user-serviceable",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 9,
+    "section": "SAFETY",
+    "printed": "Never open the case: cells and BMS are not"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not use lead-acid equalization, desulfation or repair modes",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 5,
+    "section": "CHARGING",
+    "printed": "Do not use lead-acid equalization, desulfation"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not submerge, pressure wash, short-circuit, disassemble, crush or incinerate",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 9,
+    "section": "SAFETY",
+    "printed": "Do not submerge, pressure wash, short-circuit"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Fully charge each battery before connecting it into a bank",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 7,
+    "section": "SYSTEM CONFIGURATIONS",
+    "printed": "Fully charge each battery before connecting it"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Fuse each battery and verify cable ampacity",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 7,
+    "section": "SYSTEM CONFIGURATIONS",
+    "printed": "Fuse each battery and verify cable ampacity"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Confirm polarity with a multimeter and torque terminals to 13–17 Nm",
+   "source": {
+    "doc": "12334a-mc-ds-rev8",
+    "page": 9,
+    "section": "SAFETY",
+    "printed": "Confirm polarity with a multimeter and torque"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 1299,
+  "reviews": 3,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "12334a-mc-ds-rev8",
+  "12334a-mc-manual-rev8",
+  "12334a-mc-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01"
+ }
+}

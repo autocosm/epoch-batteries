@@ -1,0 +1,915 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "DP12300H",
+ "identity": {
+  "name": "12V 300Ah 8D Dual Purpose",
+  "series": "Pro",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/12v-300ah-group-8d-lifepo4"
+ },
+ "chemistry": {
+  "cellConfiguration": "4S3P",
+  "source": {
+   "doc": "dp12300h-ds-v01",
+   "page": 3,
+   "section": "Electrical specifications",
+   "printed": "Cell configuration 4S3P LiFePO4"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 12.8,
+   "unit": "V",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Nominal voltage 12.8 V"
+   }
+  },
+  "capacity": {
+   "value": 300,
+   "unit": "Ah",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Nominal capacity 300 Ah"
+   }
+  },
+  "energy": {
+   "value": 3.84,
+   "unit": "kWh",
+   "alt": "3,840 Wh",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Stored energy 3.84 kWh (3,840 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 10.0,
+   "max": 15.4,
+   "unit": "V",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "10.0–15.4 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 15.4,
+   "unit": "V",
+   "qualifier": "max",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "15.4 V listed maximum"
+   }
+  },
+  "minimumVoltage": {
+   "min": 11.0,
+   "max": 11.6,
+   "unit": "V",
+   "conditions": {
+    "text": "End of discharge"
+   },
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "End of discharge 11.0–11.6 V"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "qualifier": "max",
+   "conditions": {
+    "text": "sleep or off"
+   },
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "≤ 3% per month (sleep or off)"
+   }
+  },
+  "continuousPower": {
+   "value": 3840,
+   "unit": "W",
+   "qualifier": "approx",
+   "conditions": {
+    "text": "at 300 A"
+   },
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "300 A ≈ 3,840 W"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 300,
+   "unit": "A",
+   "qualifier": "max",
+   "conditions": {
+    "text": "150 A recommended for daily use"
+   },
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "300 A (150 A recommended for daily use)"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 150,
+   "unit": "A",
+   "conditions": {
+    "text": "for daily use"
+   },
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "150 A recommended for daily use"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 1000,
+    "unit": "A",
+    "qualifier": "max",
+    "conditions": {
+     "durationS": 5,
+     "text": "Peak ratings are tested above 60% state of charge at 25 °C"
+    },
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 3,
+     "section": "Electrical specifications",
+     "printed": "1,000 A for up to 5 seconds"
+    }
+   },
+   {
+    "value": 800,
+    "unit": "A",
+    "qualifier": "max",
+    "conditions": {
+     "durationS": 10,
+     "text": "Peak ratings are tested above 60% state of charge at 25 °C"
+    },
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 3,
+     "section": "Electrical specifications",
+     "printed": "800 A for up to 10 seconds"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": true,
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "engine cranking plus 3.84 kWh"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 300,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Maximum continuous charge"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 150,
+   "unit": "A",
+   "qualifier": "max",
+   "conditions": {
+    "text": "up to 50% of capacity"
+   },
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "150 A (up to 50% of capacity)"
+   }
+  },
+  "profile": {
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 5,
+     "section": "Charging",
+     "printed": "Bulk / absorption 14.2 V recommended"
+    },
+    "value": 14.2,
+    "min": 14.2,
+    "max": 14.6,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "range",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 5,
+     "section": "Charging",
+     "printed": "Float 13.8 V recommended"
+    },
+    "value": 13.8,
+    "min": 13.4,
+    "max": 13.8,
+    "unit": "V"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 5,
+     "section": "Charging",
+     "printed": "0 mV/°C (disabled)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 5,
+     "section": "Charging",
+     "printed": "Equalization Disabled"
+    }
+   },
+   "rebulkVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "dp12300h-pp-2026-11-30"
+    },
+    "text": "Not stated"
+   },
+   "maxVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "dp12300h-pp-2026-11-30"
+    },
+    "text": "14.6 V; page also lists 15.4 V as a maximum, not a target (see doc health)"
+   },
+   "absorption": {
+    "rule": "Short; avoid long lead-acid absorption (no end value given)",
+    "source": {
+     "doc": "dp12300h-pp-2026-11-30"
+    }
+   }
+  },
+  "chargerType": "LiFePO4 profile within the published limits"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 6,
+     "section": "Protection, monitoring & runtime",
+     "printed": "Cutoff at 1,200 A within 500 µs"
+    },
+    "trigger": {
+     "value": 1200,
+     "unit": "A",
+     "source": {
+      "doc": "dp12300h-ds-v01",
+      "page": 6,
+      "section": "Protection, monitoring & runtime",
+      "printed": "Cutoff at 1,200 A within 500 µs"
+     }
+    },
+    "delay": {
+     "value": 0.0005,
+     "unit": "s",
+     "source": {
+      "doc": "dp12300h-ds-v01",
+      "page": 6,
+      "section": "Protection, monitoring & runtime",
+      "printed": "within 500 µs"
+     }
+    }
+   },
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 6,
+     "section": "Protection, monitoring & runtime",
+     "printed": "Overcharge Disconnects or limits operation"
+    },
+    "behavior": "Disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 6,
+     "section": "Protection, monitoring & runtime",
+     "printed": "Over-discharge Disconnects or limits operation"
+    },
+    "behavior": "Disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 6,
+     "section": "Protection, monitoring & runtime",
+     "printed": "Protects against sustained loads above the ratings"
+    },
+    "behavior": "Protects against sustained loads above the ratings"
+   },
+   {
+    "kind": "ambient-temp",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 6,
+     "section": "Protection, monitoring & runtime",
+     "printed": "Disconnects when outside the operating"
+    },
+    "behavior": "Disconnects when outside the operating temperature range"
+   },
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 6,
+     "section": "Protection, monitoring & runtime",
+     "printed": "Heater warms the battery to 10 °C before charging"
+    },
+    "behavior": "Heater warms the battery to 10 °C before charging"
+   }
+  ],
+  "balancing": {
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 6,
+    "section": "Protection, monitoring & runtime",
+    "printed": "Passive balancing near full charge"
+   },
+   "method": "passive"
+  }
+ },
+ "thermal": {
+  "charge": {
+   "min": -20,
+   "max": 55,
+   "unit": "°C",
+   "alt": "−4 to 131 °F",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 4,
+    "section": "Mechanical & environmental",
+    "printed": "Charge temperature −20 to 55 °C"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 60,
+   "unit": "°C",
+   "alt": "−4 to 140 °F",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 4,
+    "section": "Mechanical & environmental",
+    "printed": "Discharge temperature −20 to 60 °C"
+   }
+  },
+  "heating": {
+   "lowestAmbientForCharging": {
+    "value": -20,
+    "unit": "°C",
+    "conditions": {
+     "text": "with heating"
+    },
+    "alt": "−4 °F",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 5,
+     "section": "Charging",
+     "printed": "the battery charges down to −20 °C"
+    }
+   },
+   "chargeResumesAt": {
+    "value": 10,
+    "unit": "°C",
+    "alt": "50 °F",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 5,
+     "section": "Charging",
+     "printed": "warms the battery to 10 °C (50 °F)"
+    }
+   },
+   "present": true,
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Yes — internal heating film"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended"
+    },
+    "alt": "32 to 95 °F",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 4,
+     "section": "Mechanical & environmental",
+     "printed": "Storage temperature 0 to 35 °C"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "series": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Maximum 4 batteries (up to 48V system class)"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 16,
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Maximum 16 batteries"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Match battery voltages within 0.5 V; never mix models or capacities",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 2,
+     "section": "Overview",
+     "printed": "Match battery voltages within 0.5 V"
+    }
+   }
+  ]
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Yes — Epoch Pro app, iOS and Android"
+   },
+   "apps": [
+    "Epoch Pro"
+   ]
+  },
+  "firmwareUpdate": "ota-app",
+  "ports": [
+   {
+    "bus": "CAN",
+    "role": "Yes; CAN Link in and Link out ports",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 6,
+     "section": "Protection, monitoring & runtime",
+     "printed": "CAN Link in / Link out"
+    }
+   }
+  ],
+  "integrations": [
+   {
+    "platform": "Victron",
+    "source": {
+     "doc": "dp12300h-pp-2026-11-30"
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "weight": {
+   "value": 81,
+   "unit": "lb",
+   "alt": "36.7 kg",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 4,
+    "section": "Mechanical & environmental",
+    "printed": "Weight 81 lb / 36.7 kg"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "min": 8,
+    "max": 10,
+    "unit": "N·m",
+    "alt": "71–89 in-lb",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 4,
+     "section": "Mechanical & environmental",
+     "printed": "Terminal torque 8–10 Nm (71–89 in-lb)"
+    }
+   },
+   "type": "M8",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 4,
+    "section": "Mechanical & environmental",
+    "printed": "Terminals M8"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 19.7,
+    "unit": "in",
+    "alt": "500 mm",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 4,
+     "section": "Mechanical & environmental",
+     "printed": "19.7 × 10.5 × 9.75 in (500 × 267 × 248 mm)"
+    }
+   },
+   "width": {
+    "value": 10.5,
+    "unit": "in",
+    "alt": "267 mm",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 4,
+     "section": "Mechanical & environmental",
+     "printed": "19.7 × 10.5 × 9.75 in (500 × 267 × 248 mm)"
+    }
+   },
+   "height": {
+    "value": 9.75,
+    "unit": "in",
+    "alt": "248 mm",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 4,
+     "section": "Mechanical & environmental",
+     "printed": "19.7 × 10.5 × 9.75 in (500 × 267 × 248 mm)"
+    }
+   }
+  },
+  "ipRating": "IP67",
+  "enclosureNote": "Dust-tight; temporary immersion to 1 m; not for water jets, pressure washing or submersion",
+  "mountingOrientation": "Upright, face up only; not on its side or upside down",
+  "caseGroup": "BCI Group 8D"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "value": 50,
+    "unit": "%",
+    "qualifier": "approx",
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 9,
+     "section": "Safety, storage & compliance",
+     "printed": "keep about 50% state of charge"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & compliance",
+    "printed": "at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 6000,
+    "endOfLifeCapacityPct": 80,
+    "conditions": {
+     "depthOfDischargePct": 80,
+     "cRate": "0.2C",
+     "text": "0.2C, 80% DoD, to 80% of initial capacity, 25 °C"
+    },
+    "source": {
+     "doc": "dp12300h-ds-v01",
+     "page": 3,
+     "section": "Electrical specifications",
+     "printed": "6,000+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1973",
+   "status": "claimed",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & compliance",
+    "printed": "UL 1973 (certificate of compliance available)"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "CE",
+   "status": "claimed",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & compliance",
+    "printed": "Compliance marks CE, RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & compliance",
+    "printed": "Compliance marks CE, RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UN 38.3",
+   "status": "claimed",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & compliance",
+    "printed": "Transport UN 38.3"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "IP67 (IEC 60529)",
+   "status": "claimed",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & compliance",
+    "printed": "Enclosure IP67 (IEC 60529)"
+   },
+   "scope": "battery"
+  }
+ ],
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "marine-house",
+   "cranking",
+   "rv-van",
+   "solar-home"
+  ]
+ },
+ "components": [
+  {
+   "name": "Internal heater: warms the battery to 10 °C before charging",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 5,
+    "section": "Charging",
+    "printed": "the heater warms the battery to 10 °C"
+   }
+  },
+  {
+   "name": "Smart BMS: operating voltage range 10.0–15.4 V; passive balancing",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 6,
+    "section": "Protection, monitoring & runtime",
+    "printed": "Operating voltage range: 10.0–15.4 V"
+   }
+  },
+  {
+   "name": "CAN Link in / Link out ports for networking the bank",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 6,
+    "section": "Protection, monitoring & runtime",
+    "printed": "CAN Link in / Link out ports network"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "CAN Link to Victron / NMEA 2000 via the Pro Series comms box. Heats to 10 °C before charging when below 0 °C (allow up to 60 min). Up to 4S4P. UL 1973.",
+   "source": {
+    "doc": "dp12300h-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Max 4 in series; with series strings, parallel limited to 4 (4S4P); 16 parallel for 12V",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Maximum configuration 4S4P"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "Passive, near full charge",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 6,
+    "section": "Protection, monitoring & runtime",
+    "printed": "Passive balancing near full charge"
+   },
+   "topic": "balancing"
+  },
+  {
+   "kind": "note",
+   "text": "11-year manufacturer warranty; register within 90 days of purchase",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & compliance",
+    "printed": "register within 90 days of purchase"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Marine engine starting plus deep-cycle house power",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Marine engine starting plus deep-cycle house"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "note",
+   "text": "RV, solar and off-grid 12V systems",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "RV, solar and off-grid 12V systems"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "Series banks above 12V can exceed touch-safe voltages",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 8,
+    "section": "Wiring",
+    "printed": "Series banks above 12V can exceed touch-safe voltages"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never reverse polarity or join the terminals with a conductor",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & compliance",
+    "printed": "Never reverse polarity or connect the positive"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never open the case; cells and BMS are not user-serviceable",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & compliance",
+    "printed": "Never open the case"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Size continuous loads, cables and fuses to the 300 A limit (150 A recommended)",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Design continuous loads, cables and fuses around the 300 A limit"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Any load lasting longer than 10 seconds must stay at or below 300 A",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 3,
+    "section": "Electrical specifications",
+    "printed": "Any load that lasts longer than 10"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Use lithium-compatible charging equipment, including the alternator path",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Use lithium-compatible charging equipment"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Verify the engine maker's battery requirements before replacing a starting battery",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Verify the engine maker's battery requirements"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Do not hot-connect batteries; pre-charge large inverters where required",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 7,
+    "section": "System configurations",
+    "printed": "Do not hot-connect batteries"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Keep about 50% state of charge for long-term storage and disconnect loads",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & compliance",
+    "printed": "For long-term storage, keep about 50% state of charge"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Check state of charge at least every 3 months and recharge as needed",
+   "source": {
+    "doc": "dp12300h-ds-v01",
+    "page": 9,
+    "section": "Safety, storage & compliance",
+    "printed": "Check state of charge at least every 3 months"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 1599,
+  "reviews": 7,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "dp12300h-ds-v01",
+  "dp12300h-manual-v01",
+  "dp12300h-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I22"
+  ]
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "B24100A-C",
+ "identity": {
+  "name": "24V 100Ah (trolling & marine)",
+  "series": "Other",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/24v-100ah-marine-lithium-battery"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 25.6,
+   "unit": "V",
+   "source": {
+    "doc": "b24100a-c-pp-2026-11-30"
+   }
+  },
+  "capacity": {
+   "value": 100,
+   "unit": "Ah",
+   "source": {
+    "doc": "b24100a-c-pp-2026-11-30"
+   }
+  },
+  "energy": {
+   "value": 2.56,
+   "unit": "kWh",
+   "source": {
+    "doc": "b24100a-c-pp-2026-11-30"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 120,
+   "unit": "A",
+   "source": {
+    "doc": "b24100a-c-pp-2026-11-30"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 200.0,
+    "unit": "A",
+    "conditions": {
+     "durationS": 60.0
+    },
+    "source": {
+     "doc": "b24100a-c-pp-2026-11-30"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "b24100a-c-pp-2026-11-30"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 150,
+   "unit": "A",
+   "source": {
+    "doc": "b24100a-c-pp-2026-11-30"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 50,
+   "unit": "A",
+   "source": {
+    "doc": "b24100a-c-pp-2026-11-30"
+   }
+  },
+  "profile": {
+   "bulkAbsorbVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "b24100a-c-pp-2026-11-30"
+    },
+    "text": "28.4–29.2 V"
+   },
+   "float": {
+    "mode": "instruction",
+    "source": {
+     "doc": "b24100a-c-pp-2026-11-30"
+    },
+    "text": "26.8–27.6 V (spec table also says lithium float or disabled)"
+   },
+   "rebulkVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "b24100a-c-pp-2026-11-30"
+    },
+    "text": "Not stated"
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "b24100a-c-pp-2026-11-30"
+    }
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "b24100a-c-pp-2026-11-30"
+    }
+   },
+   "maxVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "b24100a-c-pp-2026-11-30"
+    },
+    "text": "29.2 V"
+   },
+   "absorption": {
+    "rule": "Not stated",
+    "source": {
+     "doc": "b24100a-c-pp-2026-11-30"
+    }
+   }
+  }
+ },
+ "thermal": {
+  "heating": {
+   "present": true,
+   "source": {
+    "doc": "b24100a-c-pp-2026-11-30"
+   }
+  }
+ },
+ "configuration": {
+  "series": {
+   "allowed": "yes",
+   "max": 2,
+   "source": {
+    "doc": "b24100a-c-pp-2026-11-30"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "b24100a-c-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "b24100a-c-pp-2026-11-30"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  }
+ },
+ "mechanical": {
+  "ipRating": "IP67",
+  "weight": {
+   "value": 48.5,
+   "unit": "lb",
+   "source": {
+    "doc": "b24100a-c-pp-2026-11-30"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 13.0,
+    "unit": "in",
+    "source": {
+     "doc": "b24100a-c-pp-2026-11-30"
+    }
+   },
+   "width": {
+    "value": 10.25,
+    "unit": "in",
+    "source": {
+     "doc": "b24100a-c-pp-2026-11-30"
+    }
+   },
+   "height": {
+    "value": 11.0,
+    "unit": "in",
+    "source": {
+     "doc": "b24100a-c-pp-2026-11-30"
+    }
+   }
+  }
+ },
+ "life": {
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "source": {
+     "doc": "b24100a-c-pp-2026-11-30"
+    }
+   }
+  ]
+ },
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Out of stock on 2026-11-30. 150 A charge only for 10 s. No series name on the page and no datasheet published. Works with Minn Kota, Garmin Force, Lowrance Ghost and MotorGuide 24V trolling motors.",
+   "source": {
+    "doc": "b24100a-c-pp-2026-11-30"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 1199,
+  "reviews": 38,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "epoch-product-manual-2022-11-30",
+  "b24100a-c-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "Product page values (no datasheet published), 2026-11-30",
+  "notes": "No datasheet is published for this model. Values come from the product page and carry no page numbers."
+ }
+}

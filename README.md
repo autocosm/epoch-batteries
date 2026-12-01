@@ -26,7 +26,9 @@ This project explores a fix: **one structured, verified knowledgebase, presented
 
 ## Status
 
-This is a **prototype for discussion**, built from Epoch's publicly published product information, read Nov 30, 2026. It includes 43 products (12V to 72V, including golf cart kits, GC2 modules, Ryobi mower kits, a recertified battery and one discontinued model kept for existing owners), 31 verified FAQs, 6 guided troubleshooting flows and 22 documented conflicts in Epoch's published documents. Each product links to the Epoch product page or datasheet its values came from.
+This is a **prototype for discussion**, built from Epoch's publicly published product information, read Nov 30, 2026. It includes 43 products (12V to 72V, including golf cart kits, GC2 modules, Ryobi mower kits, a recertified battery and one discontinued model kept for existing owners), 31 verified FAQs, 6 guided troubleshooting flows and 40 documented conflicts in Epoch's published documents.
+
+Every product is stored as a standardized spec record (`data/specs/`). For the 32 products with a published datasheet or spec sheet, the values were extracted from the PDF (read Dec 1, 2026) and each one cites the page it is printed on. B1250B's values come from Epoch's 2022 product manual. In the Support Desk, the small page links beside each value open that page of the PDF. The other 10 products have no datasheet, so their values come from the product page and carry no page number.
 
 It is not affiliated with or endorsed by Epoch Batteries. Product names and specifications belong to Epoch Batteries.
 
@@ -50,8 +52,12 @@ epoch-help-center.html    customer interface (markup only)
 epoch-support-desk.html   internal interface (markup only)
 data/                     the shared knowledgebase, one JSON file per dataset
   meta.json               site and CDN base URLs, support contact, read date, file index
-  products.json           products: specs, charger profiles, BMS limits, Victron steps
-  sources.json            every Epoch document a value can cite
+  specs/                  one standardized spec record per product, with page citations
+    index.json            the product list, in display order
+    <SKU>.spec.json       one record (format: schema/product-spec.schema.json)
+  documents.json          registry of every Epoch document a value cites: revision, pages, sections
+  conflicts.json          the conflict register in schema format (same I-numbers as issues.json)
+  sources.json            other Epoch pages the interfaces link to (FAQ, articles, warranty)
   faqs.json               FAQ categories and verified answers
   flows.json              guided troubleshooting flows and customer wording
   warranty.json           warranty groups, exclusions and claim steps
@@ -59,7 +65,8 @@ data/                     the shared knowledgebase, one JSON file per dataset
   articles.json           Epoch articles indexed for search
   bank-rules.json         voltage-match tolerances before connecting batteries
 assets/
-  kb-loader.js            loads data/*.json, then starts the page's app script
+  kb-loader.js            loads data/*.json and the spec records, then starts the page's app script
+  spec-adapter.js         formats a spec record for display, and exposes each value's citation
   tokens.css              shared design system: color ramps, semantic tokens, components, dark theme
   help.css, help-app.js   Help Center styles and logic
   desk.css, desk-app.js   Support Desk styles and logic
@@ -68,9 +75,9 @@ schema/                   draft standardized spec schema (see schema/README.md)
 
 ## Editing data
 
-Edit the JSON files in `data/`, then reload the page. Both interfaces read the same files, so a correction shows up in both. In each product, `src` (and `charging.src`) name the entry in `sources.json` the values came from.
+Edit the JSON files in `data/`, then reload the page. Both interfaces read the same files, so a correction shows up in both.
 
-The `schema/` folder defines the standardized, fully cited spec format that values extracted from Epoch's PDFs will use. See [schema/README.md](schema/README.md).
+To change a product, edit its record in `data/specs/`. Each value carries its source (`doc`, `page`, `section` and the `printed` text), so a reviewer can check it without opening the PDF. Run `python3 schema/validate.py` afterwards: it checks every record against the schema and checks that every cited document is in `data/documents.json`. See [schema/README.md](schema/README.md) for the format.
 
 ## Design
 

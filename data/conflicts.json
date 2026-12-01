@@ -1,0 +1,1185 @@
+[
+ {
+  "id": "I1",
+  "severity": "High",
+  "title": "Victron / solar charge voltage disagrees",
+  "skus": [
+   "C12460A"
+  ],
+  "fields": [
+   "/charge/profile/bulkAbsorbVoltage"
+  ],
+  "claims": [
+   {
+    "text": "12V Victron, alternator or solar: max 13.8–13.9 V, float 13.4–13.5 V.",
+    "source": {
+     "doc": "epoch-faq"
+    }
+   },
+   {
+    "text": "Bulk/absorb 14.2 V, float 13.5 V, re-bulk 13.3 V.",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I2",
+  "severity": "High",
+  "title": "Series rules for large and 48V models",
+  "impact": "FAQ text implies large 12V Elite units are parallel-only; the datasheet allows up to 4S. Reps may block a valid 48V build or approve an invalid one.",
+  "skus": [
+   "C12460A"
+  ],
+  "claims": [
+   {
+    "text": "Large high-capacity and 48V models are parallel only.",
+    "source": {
+     "doc": "epoch-faq"
+    }
+   },
+   {
+    "text": "Series up to 4 (51.2 V). Parallel up to 16. Series-parallel arrays: contact Epoch.",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I3",
+  "severity": "Medium",
+  "title": "460Ah overcharge numbers look contradictory",
+  "impact": "Two different thresholds (14.0 V vs 14.6 V) for 'charge cutoff' confuse anyone diagnosing a charge that stops early.",
+  "skus": [
+   "C12460A"
+  ],
+  "claims": [
+   {
+    "text": "Charge MOSFETs disconnect if > 14.0 V and current < 3.6 A for > 10 s.",
+    "source": {
+     "doc": "epoch-faq"
+    }
+   },
+   {
+    "text": "Overcharge protection 14.6 V (3.65 V/cell), release 13.8 V.",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I4",
+  "severity": "Medium",
+  "title": "Peak rating above short-circuit threshold",
+  "impact": "1,300 A peak for 1 s is listed, but short-circuit protection is 1,200 A. Customers sizing inverters will ask which is right.",
+  "skus": [
+   "C12460A"
+  ],
+  "claims": [
+   {
+    "text": "Peak discharge 500 A / 30 s; 1,300 A / 1 s.",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   {
+    "text": "Short-circuit protection 1,200 A.",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I5",
+  "severity": "High",
+  "title": "Storage guidance conflicts with warranty",
+  "impact": "Following the datasheet's 1-year storage window voids the warranty after 3 months without a recharge.",
+  "claims": [
+   {
+    "text": "Storage up to 1 year at 0–35 °C (no recharge interval stated).",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   {
+    "text": "Excluded: stored more than 3 months without recharging.",
+    "source": {
+     "doc": "warranty-2026-10-17"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I6",
+  "severity": "Medium",
+  "title": "Which app? Three apps, mixed messages",
+  "impact": "Most common first-call friction. Datasheet and resources page name different apps for V2 Elite; a 50Ah Essential uses the Pro app.",
+  "claims": [
+   {
+    "text": "C12460A: Bluetooth via gauge, Epoch Li-Ion app.",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   {
+    "text": "Epoch Cloud app: V2 Elite with Victron comms. Epoch Pro app: Pro DP batteries (and 1250A-ES).",
+    "source": {
+     "doc": "epoch-res"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I7",
+  "severity": "Medium",
+  "title": "'11-year warranty' headline vs tiered reality",
+  "impact": "Customers expect 11 years of free replacement; Essential is 3 years free, then 40% off MSRP.",
+  "claims": [
+   {
+    "text": "Warranty: 11-year limited.",
+    "source": {
+     "doc": "12105a-h-ds-v02"
+    }
+   },
+   {
+    "text": "Essential/Pro: years 1–3 free, years 4–11 40% off MSRP.",
+    "source": {
+     "doc": "warranty-2026-10-17"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I8",
+  "severity": "Low",
+  "title": "Cycle-life numbers use different end points",
+  "impact": "3,500 (to 70%), 4,000 (to 80%), '3,500–7,000+' (FAQ). Hard to compare models honestly.",
+  "claims": [
+   {
+    "text": "3,500+ cycles to 70% capacity.",
+    "source": {
+     "doc": "c12460a-ds-v02"
+    }
+   },
+   {
+    "text": "4,000 cycles to ≥ 80% capacity.",
+    "source": {
+     "doc": "12105a-h-ds-v02"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I9",
+  "severity": "Medium",
+  "title": "Superseded value still in circulation",
+  "impact": "12105A-H recommended discharge changed from 80 A to 52.5 A in V02; older PDFs and dealer copies still say 80 A.",
+  "skus": [
+   "12105A-H"
+  ],
+  "claims": [
+   {
+    "text": "Rev V02 note: recommended discharge changed from 80 A to 52.5 A.",
+    "source": {
+     "doc": "12105a-h-ds-v02"
+    }
+   },
+   {
+    "text": "No changelog or 'supersedes' marker on the resources page.",
+    "source": {
+     "doc": "epoch-res"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I10",
+  "severity": "High",
+  "title": "No Victron / inverter setup guides or wiring diagrams",
+  "impact": "~9 models are sold as Victron-compatible, but setup steps live only inside individual datasheets and two blog posts.",
+  "claims": [
+   {
+    "text": "Sections: manuals, datasheets, a single shared SDS. No wiring, firmware or inverter guides.",
+    "source": {
+     "doc": "epoch-res"
+    }
+   },
+   {
+    "text": "Best pre-charge guidance (resistor, wattage, hold time per model) is in a blog article citing internal TSBs.",
+    "source": {
+     "doc": "article-inverter-shutdown-2026-06-22"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I11",
+  "severity": "Low",
+  "title": "Inconsistent names and file revisions",
+  "impact": "V01/V02/V03/Rev8/'-3-1'; C12460A vs B12460A; a 48V MINI kit at a '36v' URL; one golf datasheet is a PNG.",
+  "claims": [
+   {
+    "text": "Mixed revision schemes across 33 products; B24100A-C has no datasheet.",
+    "source": {
+     "doc": "epoch-res"
+    }
+   },
+   {
+    "text": "Mounting hardware listed for 'B12460A' (elsewhere C12460A).",
+    "source": {
+     "doc": "epoch-llms"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I12",
+  "severity": "Low",
+  "title": "Generic safety data sheet for every product",
+  "impact": "Dealers and freight forwarders asking for model-specific UN38.3 documentation get a generic file.",
+  "claims": [
+   {
+    "text": "Every battery links the same Epoch_Safety_Data_Sheet_LiFePO4.pdf.",
+    "source": {
+     "doc": "epoch-res"
+    }
+   },
+   {
+    "text": "Page intro promises UN38.3 and MSDS documents.",
+    "source": {
+     "doc": "epoch-res"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I13",
+  "severity": "Medium",
+  "title": "DP12120H max charge voltage printed as 15.4 V",
+  "impact": "An owner following the spec table could program 15.4 V, far above the 14.6 V bulk ceiling on the same page. Likely a typo, but it sits on a cranking battery many owners still use.",
+  "skus": [
+   "DP12120H"
+  ],
+  "claims": [
+   {
+    "text": "Bulk/absorption 14.2–14.6 V.",
+    "source": {
+     "doc": "dp12120h-pp-2026-11-30"
+    }
+   },
+   {
+    "text": "Max charge voltage 15.4 V.",
+    "source": {
+     "doc": "dp12120h-pp-2026-11-30"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I14",
+  "severity": "Low",
+  "title": "GC2 kits disagree on voltage, charger and charge time",
+  "impact": "Golf customers comparing kits see 48 V vs 51.2 V nominal, a 15 A vs 22 A charger, and two different charge times on the same page.",
+  "claims": [
+   {
+    "text": "Nominal 51.2 V; 48V 15A charger in features, 22A in other page text; 4 h vs 3 h charge time.",
+    "source": {
+     "doc": "48v-60ah-gc2-kit-pp-2026-11-30"
+    }
+   },
+   {
+    "text": "Nominal 48 V; 0–100% listed as both 6 h and 4 h.",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I15",
+  "severity": "Medium",
+  "title": "Eco warranty link says 11 years, body says 6",
+  "impact": "Eco buyers who click 'Warranty Terms' land on an 11-year slug and may expect 11 years of coverage.",
+  "claims": [
+   {
+    "text": "6-year limited warranty: free replacement years 1–3, 40% off years 4–6.",
+    "source": {
+     "doc": "12100-eco-pp-2026-11-30"
+    }
+   },
+   {
+    "text": "'Warranty Terms' link points to an 11-year warranty page.",
+    "source": {
+     "doc": "12100-eco-pp-2026-11-30"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I16",
+  "severity": "Medium",
+  "title": "Golf battery: submersible or not?",
+  "impact": "The battery-only page says submersible to 1 m; the matching kit page says do not submerge. A flooded-cart claim would hinge on which one is right.",
+  "claims": [
+   {
+    "text": "Submersible to 1 m (IP67).",
+    "source": {
+     "doc": "bb51105a-pp-2026-11-30"
+    }
+   },
+   {
+    "text": "Do not submerge.",
+    "source": {
+     "doc": "bb51105a-kit-pp-2026-11-30"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I17",
+  "severity": "Low",
+  "title": "C24230A footnote uses the wrong cell count",
+  "impact": "A tech converting cell thresholds to pack voltage with the footnote gets half the real value (14.6 V instead of 29.2 V).",
+  "skus": [
+   "C24230A"
+  ],
+  "claims": [
+   {
+    "text": "Footnote: pack voltages are 4 × the cell value.",
+    "source": {
+     "doc": "c24230a-ds-v02"
+    }
+   },
+   {
+    "text": "Cell configuration 8S1P; 3.65 V/cell = 29.2 V pack.",
+    "source": {
+     "doc": "c24230a-ds-v02"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I18",
+  "severity": "Medium",
+  "title": "C24230A minimum voltage is below its own over-discharge trip",
+  "skus": [
+   "C24230A"
+  ],
+  "fields": [
+   "/electrical/minimumVoltage",
+   "/bms/protections/1/trigger"
+  ],
+  "claims": [
+   {
+    "text": "Minimum voltage 20.0 V (2.5 V per cell).",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 3,
+     "section": "02 Electrical Ratings"
+    }
+   },
+   {
+    "text": "Over-discharge trips at 2.70 V/cell (21.6 V).",
+    "source": {
+     "doc": "c24230a-ds-v02",
+     "page": 6,
+     "section": "05 Protection and Runtime"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "c24230a-ds-v02"
+   ]
+  }
+ },
+ {
+  "id": "I19",
+  "severity": "Medium",
+  "title": "C24230A peak rating above its over-current trip, with no duration",
+  "impact": "Customers sizing inverters to the 300 A peak will hit the 280 A / 5 s trip. The datasheet gives no peak duration.",
+  "skus": [
+   "C24230A"
+  ],
+  "claims": [
+   {
+    "text": "Peak discharge 300 A, short duration (no time printed).",
+    "source": {
+     "doc": "c24230a-ds-v02"
+    }
+   },
+   {
+    "text": "Discharge over-current trips at 280 A after 5 s.",
+    "source": {
+     "doc": "c24230a-ds-v02"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I20",
+  "severity": "Low",
+  "title": "Golf kit storage advice differs within one datasheet",
+  "impact": "Owners storing carts for winter get two temperature ranges and an SOC range that no other model uses.",
+  "claims": [
+   {
+    "text": "Recommended storage 0–35 °C, up to 12 months.",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02"
+    }
+   },
+   {
+    "text": "Long-term storage 10–35 °C at 60–90% SOC.",
+    "source": {
+     "doc": "bb51105a-kit-ds-v02"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I21",
+  "severity": "Medium",
+  "title": "48V Ryobi kit page prints 12V charger settings",
+  "impact": "A customer programming a 48V charger from the page would set 14.2–14.6 V, about a quarter of the correct voltage, and the mower would never charge.",
+  "claims": [
+   {
+    "text": "Bulk/absorption 14.2–14.6 V; float 13.4–13.8 V; equalization 14.4 V/disabled.",
+    "source": {
+     "doc": "ryobi-48v-60ah-kit-pp-2026-11-30"
+    }
+   },
+   {
+    "text": "Same 48V GC2 module: max charge voltage 57.6 V.",
+    "source": {
+     "doc": "ryobi-48v-30ah-kit-pp-2026-11-30"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I22",
+  "severity": "Medium",
+  "title": "DP12300H also lists a 15.4 V maximum",
+  "impact": "Same pattern as I13 on the current Pro model: a 15.4 V 'maximum' next to a 14.6 V charge ceiling invites overcharging.",
+  "skus": [
+   "DP12300H"
+  ],
+  "claims": [
+   {
+    "text": "Bulk/absorption 14.2 V recommended (14.2–14.6 V).",
+    "source": {
+     "doc": "dp12300h-pp-2026-11-30"
+    }
+   },
+   {
+    "text": "Max voltage 15.4 V (listed maximum, not a charger target).",
+    "source": {
+     "doc": "dp12300h-pp-2026-11-30"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open"
+  }
+ },
+ {
+  "id": "I23",
+  "severity": "High",
+  "title": "Heated Essential datasheets give two different charge temperature limits",
+  "impact": "Each heated H-series datasheet prints a charge range of −20 to 55 °C \"with heating\" and, on the same or next page, says charging is disabled below 0 °C. A customer charging at −10 °C reads the first line; the battery follows the second.",
+  "skus": [
+   "12105A-H",
+   "12300A-H",
+   "12334A-H",
+   "12460A-H",
+   "24230A-H",
+   "3650A-H"
+  ],
+  "fields": [
+   "/thermal/charge",
+   "/thermal/heating/chargeBlockedBelow"
+  ],
+  "claims": [
+   {
+    "text": "Charge temperature −20 to 55 °C (with heating).",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 1
+    }
+   },
+   {
+    "text": "Low-temperature charge cut-off 0 °C: charging disabled until the heater warms the cells.",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 3
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "12460a-h-ds-v02"
+   ]
+  }
+ },
+ {
+  "id": "I24",
+  "severity": "Low",
+  "title": "Four 12 V batteries in series are called \"48 V class\" next to 51.2 V",
+  "impact": "The configuration pages label a 4S bank a 48 V system, while the matrix on the same datasheet prints 51.2 V nominal. Harmless for engineers, confusing for a customer matching a 48 V inverter.",
+  "skus": [
+   "12105A-H",
+   "12460A-H",
+   "12314-ECO"
+  ],
+  "fields": [
+   "/configuration/series"
+  ],
+  "claims": [
+   {
+    "text": "Up to 4 in series for a 48 V class system.",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 2
+    }
+   },
+   {
+    "text": "4S configuration: 51.2 V nominal.",
+    "source": {
+     "doc": "12460a-h-ds-v02",
+     "page": 8
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "12460a-h-ds-v02"
+   ]
+  }
+ },
+ {
+  "id": "I25",
+  "severity": "Medium",
+  "title": "C12460A-A cover gives 0.5C as 92 A; 0.5C of 460 Ah is 230 A",
+  "impact": "A rep quoting the cover would understate the continuous rating by more than half.",
+  "skus": [
+   "C12460A-A"
+  ],
+  "fields": [
+   "/discharge/continuousCurrent"
+  ],
+  "claims": [
+   {
+    "text": "Rated at 0.5C (92 A).",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 1
+    }
+   },
+   {
+    "text": "Recommended continuous 230 A (0.5C).",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 3
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "c12460a-a-ds-v03"
+   ]
+  }
+ },
+ {
+  "id": "I26",
+  "severity": "Medium",
+  "title": "C12460A-A gives two different absorption end (tail) currents",
+  "impact": "Chargers that end absorption on tail current need one number. 23 A ends the charge sooner than 9.2 A.",
+  "skus": [
+   "C12460A-A"
+  ],
+  "fields": [
+   "/charge/profile/absorption/endCurrent"
+  ],
+  "claims": [
+   {
+    "text": "Absorption end (tail current) 23 A (C/20).",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 3
+    }
+   },
+   {
+    "text": "Charge termination at current ≤ 0.02C (9.2 A). The sentence on heater charger current on this page is also missing its value.",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 5
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "c12460a-a-ds-v03"
+   ]
+  }
+ },
+ {
+  "id": "I27",
+  "severity": "Medium",
+  "title": "C24230A-A bulk voltage and CV setpoint disagree on the same page",
+  "impact": "Installers programming a charger from this page can pick 28.4 V or 28.8 V.",
+  "skus": [
+   "C24230A-A"
+  ],
+  "fields": [
+   "/charge/profile/bulkAbsorbVoltage"
+  ],
+  "claims": [
+   {
+    "text": "Bulk / absorption 28.4 V.",
+    "source": {
+     "doc": "c24230a-a-ds-v02",
+     "page": 5
+    }
+   },
+   {
+    "text": "Standard charge: CV 3.60 V per cell (28.8 V).",
+    "source": {
+     "doc": "c24230a-a-ds-v02",
+     "page": 5
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "c24230a-a-ds-v02"
+   ]
+  }
+ },
+ {
+  "id": "I28",
+  "severity": "Low",
+  "title": "V2 datasheets say pack voltage is \"4 × the cell value\" on 8S and 16S packs",
+  "impact": "A footnote copied from the 12 V datasheet. Anyone converting a per-cell threshold with it gets the wrong pack voltage.",
+  "skus": [
+   "C24230A-A",
+   "C48100A"
+  ],
+  "fields": [
+   "/bms/protections"
+  ],
+  "claims": [
+   {
+    "text": "Pack voltages are 4 × the cell value.",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 6
+    }
+   },
+   {
+    "text": "Maximum charge voltage 58.4 V (3.65 V × 16 cells).",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 3
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "c48100a-ds-v02"
+   ]
+  }
+ },
+ {
+  "id": "I29",
+  "severity": "Low",
+  "title": "C24230A-A weight conversion is off by 1 kg",
+  "impact": "Shipping and mounting calculations that use the metric figure are slightly high.",
+  "skus": [
+   "C24230A-A"
+  ],
+  "fields": [
+   "/mechanical/weight"
+  ],
+  "claims": [
+   {
+    "text": "Weight 98.9 lb (45.86 kg).",
+    "source": {
+     "doc": "c24230a-a-ds-v02",
+     "page": 4
+    }
+   },
+   {
+    "text": "Approx. 45.9 kg. (98.9 lb is 44.86 kg.)",
+    "source": {
+     "doc": "c24230a-a-ds-v02",
+     "page": 9
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "c24230a-a-ds-v02"
+   ]
+  }
+ },
+ {
+  "id": "I30",
+  "severity": "Medium",
+  "title": "C48100A \"continuous\" 150 A is limited to 20 minutes",
+  "impact": "Customers size inverters from the continuous figure. A 20-minute limit is not continuous.",
+  "skus": [
+   "C48100A"
+  ],
+  "fields": [
+   "/discharge/continuousCurrent"
+  ],
+  "claims": [
+   {
+    "text": "150 A continuous.",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 1
+    }
+   },
+   {
+    "text": "150 A for up to 20 minutes.",
+    "source": {
+     "doc": "c48100a-ds-v02",
+     "page": 3
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "c48100a-ds-v02"
+   ]
+  }
+ },
+ {
+  "id": "I31",
+  "severity": "Medium",
+  "title": "3650A-H calls parallel connection \"plug and play\" but forbids hot-connecting",
+  "impact": "A customer following page 3 may connect a second battery live, which page 7 forbids.",
+  "skus": [
+   "3650A-H"
+  ],
+  "fields": [
+   "/configuration/matchingRules"
+  ],
+  "claims": [
+   {
+    "text": "Parallel connection is plug and play.",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 3
+    }
+   },
+   {
+    "text": "Do not hot-connect batteries.",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 7
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "3650a-h-ds-v02"
+   ]
+  }
+ },
+ {
+  "id": "I32",
+  "severity": "Medium",
+  "title": "Storage \"up to 12 months\" next to a 3-month warranty exclusion",
+  "impact": "The datasheets allow 12 months of storage, while the warranty excludes batteries left uncharged for more than three months. A customer who follows the storage line can lose warranty cover.",
+  "skus": [
+   "3650A-H",
+   "BB38100A-Kit",
+   "BB5165A-Kit-1",
+   "BB72105A-Kit",
+   "BB51105A_MINI-kit-1"
+  ],
+  "fields": [
+   "/thermal/storage",
+   "/life/storage"
+  ],
+  "claims": [
+   {
+    "text": "Storage: up to 12 months at 0–35 °C.",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 3
+    }
+   },
+   {
+    "text": "Warranty excludes batteries left uncharged for more than three months; check SOC every 3 months.",
+    "source": {
+     "doc": "3650a-h-ds-v02",
+     "page": 8
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "3650a-h-ds-v02"
+   ]
+  }
+ },
+ {
+  "id": "I33",
+  "severity": "High",
+  "title": "GC2 module documents give 57.6 V and 56.0 V as the charge voltage",
+  "impact": "The spec table says 57.6 V; the rated-capacity test charges to 56.0 V; the product page gives 55.2–57.6 V. Golf-cart chargers need one setting.",
+  "skus": [
+   "GC2-R-B4830",
+   "48V-60Ah-GC2-Kit",
+   "48V-90Ah-GC2-Kit",
+   "48V-120Ah-GC2-Kit"
+  ],
+  "fields": [
+   "/electrical/maxChargeVoltage",
+   "/charge/profile/bulkAbsorbVoltage"
+  ],
+  "claims": [
+   {
+    "text": "Charge voltage 57.6 V.",
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 2
+    }
+   },
+   {
+    "text": "Normal charge: CC (0.2C) / CV (56.0 V).",
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 3
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "gc2-r-b4830-ds-v00"
+   ]
+  }
+ },
+ {
+  "id": "I34",
+  "severity": "High",
+  "title": "GC2 kit spec sheets print one module's energy for 2-, 3- and 4-module kits",
+  "impact": "Each kit sheet gives 1,536 Wh, which is one 30 Ah module. A 90 Ah kit is 4,608 Wh. The digital record uses the product-page energy until Epoch corrects the sheets.",
+  "skus": [
+   "48V-60Ah-GC2-Kit",
+   "48V-90Ah-GC2-Kit",
+   "48V-120Ah-GC2-Kit"
+  ],
+  "fields": [
+   "/electrical/energy"
+  ],
+  "claims": [
+   {
+    "text": "Nominal energy @0.2C 1,536 Wh; capacity 90 Ah total.",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-ds-v00",
+     "page": 2
+    }
+   },
+   {
+    "text": "Stored energy 4.61 kWh.",
+    "source": {
+     "doc": "48v-90ah-gc2-kit-pp-2026-11-30"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "48v-90ah-gc2-kit-ds-v00"
+   ]
+  }
+ },
+ {
+  "id": "I35",
+  "severity": "Medium",
+  "title": "GC2 storage and recharge guidance disagrees with itself",
+  "impact": "One page says store above 50% SOC, another close to 50%. One page says recharge every 6 months, another fully charge monthly.",
+  "skus": [
+   "GC2-R-B4830",
+   "48V-60Ah-GC2-Kit",
+   "48V-90Ah-GC2-Kit",
+   "48V-120Ah-GC2-Kit"
+  ],
+  "fields": [
+   "/life/storage"
+  ],
+  "claims": [
+   {
+    "text": "For long storage, charge the battery over 50% SOC.",
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 3
+    }
+   },
+   {
+    "text": "Store and transport close to 50% SOC; charge every 6 months (p.5: fully charge monthly).",
+    "source": {
+     "doc": "gc2-r-b4830-ds-v00",
+     "page": 4
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "gc2-r-b4830-ds-v00"
+   ]
+  }
+ },
+ {
+  "id": "I36",
+  "severity": "Medium",
+  "title": "DP12120H charge voltage is printed without a unit, and disagrees with the CV test",
+  "impact": "The spec table gives \"14.2\" with no unit; the capacity test charges to 14.6 V.",
+  "skus": [
+   "DP12120H"
+  ],
+  "fields": [
+   "/electrical/maxChargeVoltage"
+  ],
+  "claims": [
+   {
+    "text": "Charge voltage range 14.2",
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3
+    }
+   },
+   {
+    "text": "Normal charge: CC/CV (14.6 V).",
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 4
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "dp12120h-ds-v01"
+   ]
+  }
+ },
+ {
+  "id": "I37",
+  "severity": "High",
+  "title": "DP12120H datasheet allows 4 in parallel; the product page allows 16",
+  "impact": "A customer building a large bank from the product page exceeds the datasheet limit fourfold.",
+  "skus": [
+   "DP12120H"
+  ],
+  "fields": [
+   "/configuration/parallel"
+  ],
+  "claims": [
+   {
+    "text": "Max. 4 in parallel and max. 4 in series.",
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3
+    }
+   },
+   {
+    "text": "Up to 16 in parallel.",
+    "source": {
+     "doc": "dp12120h-pp-2026-11-30"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "dp12120h-ds-v01"
+   ]
+  }
+ },
+ {
+  "id": "I38",
+  "severity": "Medium",
+  "title": "DP12120H dimensions differ between the datasheet and the product page",
+  "impact": "Datasheet 308 × 211 × 168 mm (12.1 × 8.3 × 6.6 in) against 12.25 × 6.75 × 9 in on the product page. Tray fit depends on which is right.",
+  "skus": [
+   "DP12120H"
+  ],
+  "fields": [
+   "/mechanical/dimensions"
+  ],
+  "claims": [
+   {
+    "text": "D 211 ± 2 mm, W 308 ± 2 mm, H 168 ± 2 mm.",
+    "source": {
+     "doc": "dp12120h-ds-v01",
+     "page": 3
+    }
+   },
+   {
+    "text": "12.25 × 6.75 × 9 in.",
+    "source": {
+     "doc": "dp12120h-pp-2026-11-30"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "dp12120h-ds-v01"
+   ]
+  }
+ },
+ {
+  "id": "I39",
+  "severity": "Medium",
+  "title": "B1250B currents differ between the 2022 manual and the product page",
+  "impact": "The manual gives 120 A continuous discharge and 50 A charge; the product page gives 100 A and 150 A. The record uses the product page until Epoch confirms.",
+  "skus": [
+   "B1250B"
+  ],
+  "fields": [
+   "/discharge/continuousCurrent",
+   "/charge/maxCurrent"
+  ],
+  "claims": [
+   {
+    "text": "B1250B: continuous discharge 120 A, continuous charge 50 A.",
+    "source": {
+     "doc": "epoch-product-manual-2022-11-30",
+     "page": 12
+    }
+   },
+   {
+    "text": "Continuous discharge 100 A; max charge 150 A.",
+    "source": {
+     "doc": "b1250b-pp-2026-11-30"
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "epoch-product-manual-2022-11-30"
+   ]
+  }
+ },
+ {
+  "id": "I40",
+  "severity": "Low",
+  "title": "Big Box kit datasheets give two long-term storage temperature ranges",
+  "impact": "Page 3 recommends 0–35 °C; page 9 says 10–35 °C for long-term storage.",
+  "skus": [
+   "BB38100A-Kit",
+   "BB5165A-Kit-1",
+   "BB72105A-Kit",
+   "BB51105A_MINI-kit-1"
+  ],
+  "fields": [
+   "/thermal/storage"
+  ],
+  "claims": [
+   {
+    "text": "Storage temperature (recommended) 0 °C to 35 °C, up to 12 months.",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 3
+    }
+   },
+   {
+    "text": "For long-term storage, store it dry at 10–35 °C (50–95 °F) where practical.",
+    "source": {
+     "doc": "bb5165a-kit-1-ds-v01",
+     "page": 9
+    }
+   }
+  ],
+  "resolution": {
+   "status": "open",
+   "docsToCorrect": [
+    "bb5165a-kit-1-ds-v01"
+   ]
+  }
+ }
+]

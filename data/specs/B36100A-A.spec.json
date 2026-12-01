@@ -1,0 +1,803 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "B36100A-A",
+ "identity": {
+  "name": "36V 100Ah (trolling)",
+  "series": "Essential",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/36v-100ah-trolling-motor-battery"
+ },
+ "chemistry": {
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 38.4,
+   "unit": "V",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Nominal voltage 38.4 V"
+   }
+  },
+  "capacity": {
+   "value": 100,
+   "unit": "Ah",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Nominal capacity 100 Ah"
+   }
+  },
+  "energy": {
+   "value": 3.84,
+   "unit": "kWh",
+   "alt": "3,840 Wh",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Stored energy (nominal) 3.84 kWh (3,840 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 30.0,
+   "max": 43.8,
+   "unit": "V",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Operating voltage range 30.0–43.8 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 43.8,
+   "unit": "V",
+   "qualifier": "max",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Maximum charge voltage"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 120,
+   "unit": "A",
+   "qualifier": "max",
+   "alt": "1.2C",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Max continuous discharge"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 50,
+   "unit": "A",
+   "alt": "0.5C",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Recommended discharge current"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 200,
+    "unit": "A",
+    "qualifier": "max",
+    "conditions": {
+     "durationS": 60
+    },
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Peak discharge 200 A for up to 60 s"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 1,
+    "section": "Notice",
+    "printed": "not designed for engine cranking, outboard starting"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 100,
+   "unit": "A",
+   "qualifier": "max",
+   "alt": "1C",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Max continuous charge 100 A"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 50,
+   "unit": "A",
+   "alt": "0.5C",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Recommended charge current"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "qualifier": "max",
+     "source": {
+      "doc": "b36100a-a-ds-v02",
+      "page": 4,
+      "section": "04 CHARGING AND THERMAL MANAGEMENT",
+      "printed": "Charge current ≤ C/20 (5 A) or 15 min"
+     }
+    },
+    "rule": "Until ≤ C/20 (5 A) or 15 min"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 4,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "Bulk / absorption voltage"
+    },
+    "min": 42.6,
+    "max": 43.2,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 4,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "Disabled (preferred) or 40.0–40.8 V"
+    },
+    "min": 40.0,
+    "max": 40.8,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 4,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "Re-bulk voltage 39.6 V"
+    },
+    "value": 39.6,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 4,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "BMS high-voltage cutoff 43.8 V"
+    },
+    "value": 43.8,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 4,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "0 mV/°C (off)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 4,
+     "section": "04 CHARGING AND THERMAL MANAGEMENT",
+     "printed": "Equalization Disabled"
+    }
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 150,
+    "unit": "A",
+    "qualifier": "max",
+    "conditions": {
+     "durationS": 10
+    },
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Peak charge 150 A for up to 10 s"
+    }
+   }
+  ],
+  "chargerType": "LiFePO4 profile; no lead-acid, AGM or gel profiles (AC and inverter chargers)"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Disconnects or limits operation to"
+    },
+    "behavior": "Disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Disconnects or limits operation to"
+    },
+    "behavior": "Disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Protects against sustained loads above"
+    },
+    "behavior": "Protects against sustained loads above ratings"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Rapid BMS cutoff"
+    },
+    "behavior": "Rapid BMS cutoff"
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Disconnects outside the operating range"
+    },
+    "behavior": "Disconnects outside the operating range"
+   },
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 6,
+     "section": "05 BMS PROTECTION AND PERFORMANCE",
+     "printed": "Low-temperature charge protection"
+    },
+    "behavior": "Low-temperature charge protection; heater warms the cells before charging"
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": -20,
+   "max": 55,
+   "unit": "°C",
+   "conditions": {
+    "text": "with internal heating"
+   },
+   "alt": "−4 °F to 131 °F",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Charge temperature (with heating)"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 60,
+   "unit": "°C",
+   "alt": "−4 °F to 140 °F",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Discharge temperature −20 °C to 60 °C"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended; max 12 months"
+    },
+    "alt": "32 °F to 95 °F",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 3,
+     "section": "02 ELECTRICAL SPECIFICATIONS",
+     "printed": "Storage temperature (recommended)"
+    }
+   }
+  ],
+  "heating": {
+   "present": true,
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Internal heating Yes — for cold-weather charging"
+   }
+  }
+ },
+ "configuration": {
+  "series": {
+   "allowed": "no",
+   "max": 1,
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Series connection Max 1"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Parallel connection Max 4 batteries"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use only matched B36100A-A batteries of similar age, condition and firmware",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 7,
+     "section": "06 SYSTEM CONFIGURATION",
+     "printed": "Use only matched B36100A-A batteries of"
+    }
+   }
+  ]
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Bluetooth Yes — Epoch Li-Ion app"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  }
+ },
+ "mechanical": {
+  "weight": {
+   "value": 75,
+   "unit": "lb",
+   "alt": "34.0 kg",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Weight 75 lb (34.0 kg)"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 20,
+    "unit": "in",
+    "alt": "508 mm",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H) 20 × 10.25 × 11 in"
+    }
+   },
+   "width": {
+    "value": 10.25,
+    "unit": "in",
+    "alt": "260.4 mm",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H) 20 × 10.25 × 11 in"
+    }
+   },
+   "height": {
+    "value": 11,
+    "unit": "in",
+    "alt": "279.4 mm",
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 4,
+     "section": "03 MECHANICAL AND INSTALLATION",
+     "printed": "Dimensions (L × W × H) 20 × 10.25 × 11 in"
+    }
+   }
+  },
+  "caseMaterial": "ABS / PC blend",
+  "flammabilityRating": "UL94-V0",
+  "terminals": {
+   "type": "M8 female",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Terminal type M8 female"
+   }
+  },
+  "ipRating": "IP67",
+  "enclosureNote": "Dust-tight; temporary immersion to 1 m for 30 min; not water jets, pressure washing or long-term submersion",
+  "mountingOrientation": "Install upright unless Epoch documentation for this model allows another orientation"
+ },
+ "life": {
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "source": {
+     "doc": "b36100a-a-ds-v02",
+     "page": 2,
+     "section": "01 PRODUCT OVERVIEW",
+     "printed": "Cycle life 3,500+ cycles"
+    }
+   }
+  ],
+  "storage": {
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "check SOC at least every 3 months"
+   }
+  }
+ },
+ "compliance": [
+  {
+   "standard": "UL 1642",
+   "status": "claimed",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 7,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Cell-level certifications UL 1642; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 7,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Cell-level certifications UL 1642; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "CE",
+   "status": "claimed",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 7,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Product CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 7,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Product CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UN 38.3",
+   "status": "claimed",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 7,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Transport UN 38.3; Class 9 lithium battery"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "Class 9 lithium battery shipping classification",
+   "status": "claimed",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 7,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Class 9 lithium battery shipping classification"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "IEC 60529 (IP67 enclosure)",
+   "status": "claimed",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 7,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Enclosure IP67 per IEC 60529"
+   },
+   "scope": "battery"
+  }
+ ],
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "trolling",
+   "marine-house",
+   "solar-home",
+   "backup"
+  ],
+  "notFor": [
+   "Engine cranking, outboard starting or golf carts"
+  ]
+ },
+ "packageContents": [
+  {
+   "item": "10-segment battery meter (included)"
+  }
+ ],
+ "components": [
+  {
+   "name": "Power button: on the lid; blue LED when on",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Power button on the lid; blue LED"
+   }
+  },
+  {
+   "name": "10-segment battery meter: shows charge in 10% steps; alarm when charge reaches 10%",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "The 10-segment meter shows the"
+   }
+  },
+  {
+   "name": "Internal heater: warms cells before charging in cold weather",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 4,
+    "section": "04 CHARGING AND THERMAL MANAGEMENT",
+    "printed": "The internal heater warms the cells before"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Not for cranking, outboards or golf carts. Peak charge 150 A for 10 s. Heater warms cells before charging; little current during warm-up is normal. Includes 10-segment meter.",
+   "source": {
+    "doc": "b36100a-a-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Not given as a number; contact Epoch support for the terminal torque for this model",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Contact Epoch support for the terminal torque"
+   },
+   "topic": "terminal torque"
+  },
+  {
+   "kind": "note",
+   "text": "Series: max 1, do not connect in series. Parallel: max 4 batteries, plug and play (up to 400 Ah)",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 3,
+    "section": "02 ELECTRICAL SPECIFICATIONS",
+    "printed": "Parallel connection Max 4 batteries"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "warning",
+   "text": "DANGER: short-circuit hazard. Never connect the terminals together or let tools or jewelry bridge them",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 7,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Short-circuit hazard. Never connect the"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "The internal BMS does not replace a correctly rated external fuse or DC circuit breaker",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 7,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "The internal BMS does not replace a"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not bypass the BMS, force-charge a protected battery or defeat a low-temperature lockout",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 7,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Do not bypass the BMS, force-charge"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Stop use if the battery is swollen, leaking, smoking, unusually hot or damaged",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 7,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Stop use if the battery is swollen, leaking"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Deep-cycle load application. Not for engine cranking. Size continuous loads, conductors and overcurrent protection to the 120 A continuous rating; 200 A applies for up to 60 s only",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 1,
+    "section": "Notice",
+    "printed": "Deep-cycle load application. The B36100A-A"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Use a LiFePO4 charge profile with equalization and temperature compensation off",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 1,
+    "section": "Notice",
+    "printed": "Use a LiFePO4 charge profile with"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Place the main fuse or DC-rated breaker as close as practical to the battery positive terminal",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 4,
+    "section": "03 MECHANICAL AND INSTALLATION",
+    "printed": "Place the main fuse or DC-rated breaker"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Switch batteries off before connecting; never hot-connect; pre-charge large inverters where required",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 7,
+    "section": "06 SYSTEM CONFIGURATION",
+    "printed": "Switch batteries off before connecting"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Never mix with lead-acid batteries or with other models, capacities, ages or chemistries",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 7,
+    "section": "06 SYSTEM CONFIGURATION",
+    "printed": "Never mix with lead-acid batteries"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge the battery before long-term storage, then switch it off with the power button",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Charge the battery before long-term storage"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited manufacturer warranty; excludes storage above 60 °C or below −40 °C and batteries left uncharged for more than three months",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 8,
+    "section": "07 SAFETY, STORAGE AND COMPLIANCE",
+    "printed": "Warranty excludes storage above 60 °C"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Epoch 36V 15A LiFePO4 battery charger (CHG-36V15A)",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "Epoch 36V 15A LiFePO4 battery charger"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "36 V trolling motors (bass boats, fishing boats, pontoons, skiffs, aluminum boats, bay boats); marine house power; solar, off-grid, cabin and backup systems with compatible 36 V equipment",
+   "source": {
+    "doc": "b36100a-a-ds-v02",
+    "page": 2,
+    "section": "01 PRODUCT OVERVIEW",
+    "printed": "36 V trolling motor systems where voltage"
+   },
+   "topic": "applications"
+  }
+ ],
+ "listing": {
+  "priceUsd": 1899,
+  "reviews": 96,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "b36100a-a-ds-v02",
+  "b36100a-a-manual-v02",
+  "b36100a-a-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01"
+ }
+}

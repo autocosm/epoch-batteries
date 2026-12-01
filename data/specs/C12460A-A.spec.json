@@ -1,0 +1,1172 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "C12460A-A",
+ "identity": {
+  "name": "12V 460Ah V2-T Elite (Class T fuse)",
+  "series": "Elite",
+  "lifecycle": "active",
+  "family": "V2",
+  "productPage": "https://www.epochbatteries.com/products/12v-460ah-v2-t-lifepo4-battery"
+ },
+ "chemistry": {
+  "cellVoltageNominal": {
+   "value": 3.2,
+   "unit": "V",
+   "conditions": {
+    "per": "cell"
+   },
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "12.8 V (3.2 V/cell)"
+   }
+  },
+  "cellConfiguration": "4S2P",
+  "source": {
+   "doc": "c12460a-a-ds-v03",
+   "page": 2,
+   "section": "01 Product Overview",
+   "printed": "Cell configuration 4S2P (230 Ah cells)"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 12.8,
+   "unit": "V",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Nominal voltage 12.8 V (3.2 V/cell)"
+   }
+  },
+  "capacity": {
+   "value": 460,
+   "unit": "Ah",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Nominal capacity 460 Ah"
+   }
+  },
+  "energy": {
+   "value": 5.89,
+   "unit": "kWh",
+   "alt": "5,888 Wh",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Stored energy (nominal) 5.89 kWh"
+   }
+  },
+  "operatingVoltage": {
+   "min": 10.4,
+   "max": 14.52,
+   "unit": "V",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Operating voltage range 10.4–14.52 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 14.52,
+   "unit": "V",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "14.52 V (3.63 V/cell)"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "qualifier": "max",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "≤ 3% per month"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 230,
+   "unit": "A",
+   "conditions": {
+    "text": "0.5C, verified continuous rating, 25 °C"
+   },
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "230 A (0.5C) — verified"
+   },
+   "status": "conflict",
+   "note": "The cover prints 0.5C as 92 A; see I25."
+  },
+  "recommendedCurrent": {
+   "value": 230,
+   "unit": "A",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Recommended discharge current"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 500,
+    "unit": "A",
+    "conditions": {
+     "durationS": 10
+    },
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "500 A for up to 10 s"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 1,
+    "section": "Cover",
+    "printed": "not a cranking-rated battery"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 210,
+   "unit": "A",
+   "conditions": {
+    "text": "0.45C, verified continuous rating, 25 °C"
+   },
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "210 A (0.45C) — verified"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 210,
+   "unit": "A",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Recommended charge current"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "conditions": {
+      "per": "battery"
+     },
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 5,
+      "section": "04 Charging and Thermal Management",
+      "printed": "Absorption end 15 min per battery"
+     }
+    },
+    "rule": "15 min per battery (ends at 0.02C, 9.2 A)"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Bulk / absorption voltage"
+    },
+    "value": 14.2,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "value",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Float voltage 13.5 V"
+    },
+    "value": 13.5,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "14.52 V max / BMS cutoff"
+    },
+    "value": 14.52,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Disabled (0 mV/°C)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Equalization Disabled"
+    }
+   },
+   "rebulkVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "c12460a-a-pp-2026-11-30"
+    },
+    "text": "Not listed"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 5
+    },
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "300 A for up to 5 s"
+    }
+   }
+  ],
+  "chargerType": "CC/CV LiFePO4 profile; no lead-acid, AGM or gel profiles"
+ },
+ "bms": {
+  "fuse": {
+   "rating": {
+    "value": 400,
+    "unit": "A",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 9,
+     "section": "07 Communications and Fuse",
+     "printed": "Current rating 400 A"
+    }
+   }
+  },
+  "protections": [
+   {
+    "kind": "pack-overvoltage",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "14.52 V (3.63 V/cell); released at"
+    },
+    "trigger": {
+     "value": 14.52,
+     "unit": "V",
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 5,
+      "section": "04 Charging and Thermal Management",
+      "printed": "14.52 V (3.63 V/cell); released at"
+     }
+    },
+    "release": {
+     "value": 13.8,
+     "unit": "V",
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 5,
+      "section": "04 Charging and Thermal Management",
+      "printed": "released at 13.8 V (3.45 V/cell)"
+     }
+    }
+   },
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "3.63 ± 0.02 V/cell"
+    },
+    "trigger": {
+     "value": 3.63,
+     "unit": "V",
+     "tolerance": 0.02,
+     "conditions": {
+      "per": "cell"
+     },
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "3.63 ± 0.02 V/cell"
+     }
+    },
+    "release": {
+     "value": 3.45,
+     "unit": "V",
+     "tolerance": 0.01,
+     "conditions": {
+      "per": "cell"
+     },
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "release 3.45 ±"
+     }
+    }
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "2.6 ± 0.01 V/cell"
+    },
+    "trigger": {
+     "value": 2.6,
+     "unit": "V",
+     "tolerance": 0.01,
+     "conditions": {
+      "per": "cell"
+     },
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "2.6 ± 0.01 V/cell"
+     }
+    },
+    "release": {
+     "value": 2.8,
+     "unit": "V",
+     "tolerance": 0.01,
+     "conditions": {
+      "per": "cell"
+     },
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "release 2.8 ±"
+     }
+    }
+   },
+   {
+    "kind": "charge-overcurrent",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "300 ± 2 A for 5 s"
+    },
+    "trigger": {
+     "value": 300,
+     "unit": "A",
+     "tolerance": 2,
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "300 ± 2 A for 5 s"
+     }
+    },
+    "delay": {
+     "value": 5,
+     "unit": "s",
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "300 ± 2 A for 5 s"
+     }
+    },
+    "behavior": "Charge over-current 300 ± 2 A for 5 s; released by powering off"
+   },
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Charge 0 °C (with heating)"
+    },
+    "trigger": {
+     "value": 0,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "Charge 0 °C (with heating)"
+     }
+    },
+    "release": {
+     "value": 5,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "release 5 °C"
+     }
+    }
+   },
+   {
+    "kind": "charge-high-temp",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "55 °C, charge and discharge"
+    },
+    "trigger": {
+     "value": 55,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "55 °C, charge and discharge"
+     }
+    },
+    "release": {
+     "value": 53,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "release 53 °C"
+     }
+    }
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "55 °C, charge and discharge"
+    },
+    "trigger": {
+     "value": 55,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "55 °C, charge and discharge"
+     }
+    },
+    "release": {
+     "value": 53,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "release 53 °C"
+     }
+    }
+   },
+   {
+    "kind": "discharge-low-temp",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "discharge −20 °C,"
+    },
+    "trigger": {
+     "value": -20,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "discharge −20 °C,"
+     }
+    },
+    "release": {
+     "value": -17,
+     "unit": "°C",
+     "source": {
+      "doc": "c12460a-a-ds-v03",
+      "page": 6,
+      "section": "05 BMS Protection and Performance",
+      "printed": "release −17 °C"
+     }
+    }
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Disconnects above the peak ratings"
+    },
+    "behavior": "Disconnects above the peak ratings; released by switching off and on"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "replace the fuse to restore output"
+    },
+    "behavior": "400 A Class T fuse; replace the fuse to restore output"
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": 0,
+   "max": 50,
+   "unit": "°C",
+   "conditions": {
+    "text": "with internal heating"
+   },
+   "alt": "32 °F to 122 °F",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "0 °C to 50 °C (32 °F to 122 °F)"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 50,
+   "unit": "°C",
+   "alt": "−4 °F to 122 °F",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "−20 °C to 50 °C (−4 °F to 122 °F)"
+   }
+  },
+  "heating": {
+   "lowestAmbientForCharging": {
+    "value": 5,
+    "unit": "°C",
+    "qualifier": "max",
+    "conditions": {
+     "text": "heater on while charging below this temperature"
+    },
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Heater on (charging) Below 5 °C (41 °F)"
+    }
+   },
+   "chargeBlockedBelow": {
+    "value": 0,
+    "unit": "°C",
+    "conditions": {
+     "text": "low-temperature cut-off disables charging"
+    },
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "At 0 °C the low-temperature cut-off"
+    }
+   },
+   "chargeResumesAt": {
+    "value": 5,
+    "unit": "°C",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 5,
+     "section": "04 Charging and Thermal Management",
+     "printed": "Automatically once the battery reaches 5 °C"
+    }
+   },
+   "present": true,
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Yes — 180.67 W heater for coldweather charging"
+   }
+  },
+  "storage": [
+   {
+    "min": -20,
+    "max": 45,
+    "unit": "°C",
+    "conditions": {
+     "text": "≤ 1 month"
+    },
+    "alt": "−4 °F to 113 °F",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "−20 °C to 45 °C (−4 °F to 113 °F)"
+    }
+   },
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended, up to 1 year"
+    },
+    "alt": "32 °F to 95 °F",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "0 °C to 35 °C (32 °F to 95 °F); up"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "series": {
+   "allowed": "yes",
+   "max": 4,
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Up to 4 batteries (48 V class)"
+   }
+  },
+  "parallel": {
+   "allowed": "yes",
+   "max": 16,
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Up to 16 batteries (7,360 Ah;"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use only matched C12460A-A batteries of similar age, condition and firmware",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 7,
+     "section": "06 System Configuration",
+     "printed": "Use only matched C12460A-A batteries"
+    }
+   }
+  ]
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Bluetooth 4.0 in the State of Charge meter"
+   },
+   "via": "soc-meter",
+   "apps": [
+    "Epoch Cloud"
+   ]
+  },
+  "integrations": [
+   {
+    "platform": "Victron",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 9,
+     "section": "07 Communications and Fuse",
+     "printed": "DVCC on; controlling BMS = Epoch"
+    }
+   }
+  ],
+  "ports": [
+   {
+    "bus": "CAN",
+    "role": "CAN bus 500 kbit/s; daisy-chained battery-to-battery network, no branches or tees",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 9,
+     "section": "07 Communications and Fuse",
+     "printed": "CAN bus 500 kbit/s"
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "weight": {
+   "value": 44.25,
+   "unit": "kg",
+   "alt": "97.55 lb",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "97.55 lb (44.25 kg)"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "value": 12,
+    "unit": "N·m",
+    "alt": "8.85 lb·ft",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "12 N·m (8.85 lb·ft)"
+    }
+   },
+   "type": "M8 bolts",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Terminal type M8 bolts"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 20.86,
+    "unit": "in",
+    "alt": "529.8 mm",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "20.86 × 8.65 × 12.06 in"
+    }
+   },
+   "width": {
+    "value": 8.65,
+    "unit": "in",
+    "alt": "219.8 mm",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "20.86 × 8.65 × 12.06 in"
+    }
+   },
+   "height": {
+    "value": 12.06,
+    "unit": "in",
+    "alt": "306.3 mm",
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "20.86 × 8.65 × 12.06 in"
+    }
+   }
+  },
+  "caseMaterial": "PC + ABS (UL94 V-0)",
+  "flammabilityRating": "UL94 V-0",
+  "ipRating": "IP67",
+  "enclosureNote": "IP67 applies only with all seals, glands and port plugs installed; remove from service after immersion until evaluated",
+  "mountingOrientation": "Install upright unless Epoch documentation for this model allows another orientation",
+  "caseGroup": "8D-class"
+ },
+ "life": {
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "endOfLifeCapacityPct": 70,
+    "conditions": {
+     "depthOfDischargePct": 70,
+     "cRate": "0.5C",
+     "text": "to 70% capacity (25 °C, 0.5C charge, 1C discharge, 70% DoD)"
+    },
+    "source": {
+     "doc": "c12460a-a-ds-v03",
+     "page": 2,
+     "section": "01 Product Overview",
+     "printed": "> 3,500 cycles to 70% capacity"
+    }
+   }
+  ],
+  "storage": {
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "check SOC at least every 3 months"
+   }
+  }
+ },
+ "compliance": [
+  {
+   "standard": "UL 1973",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Battery pack UL 1973"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UL 1642",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Cell-level certifications UL 1642"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "FCC Part 15B, Class A — pass (report 4792157669-EMC-1)",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "EMC FCC Part 15B, Class A — pass"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "Eaton Bussmann JJN-400 (400 A)",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Class T fuse Eaton Bussmann JJN-400"
+   },
+   "scope": "fuse"
+  },
+  {
+   "standard": "UL 60691 (TEX150-R1N-XBZ)",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Internal fuse UL 60691"
+   },
+   "scope": "fuse"
+  },
+  {
+   "standard": "CE",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Other CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Other CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "IP67 per IEC 60529",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Enclosure IP67 per IEC 60529"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "lithium battery shipping regulations",
+   "status": "claimed",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "lithium battery shipping regulations"
+   },
+   "scope": "transport"
+  }
+ ],
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "marine-house",
+   "rv-van",
+   "solar-home",
+   "backup"
+  ],
+  "notFor": [
+   "cranking (not a cranking-rated battery)"
+  ]
+ },
+ "packageContents": [
+  {
+   "item": "State of Charge meter with Bluetooth"
+  },
+  {
+   "item": "Communication harness with RJ45 Victron cable"
+  },
+  {
+   "item": "External power switch"
+  }
+ ],
+ "components": [
+  {
+   "name": "Class T fuse: Eaton Bussmann JJN-400, 400 A; voltage rating 160 V DC / 300 V AC; interrupting rating 20 kA at 160 V DC; user-serviceable",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 9,
+    "section": "07 Communications and Fuse",
+    "printed": "Voltage rating 160 V DC / 300 V AC"
+   }
+  },
+  {
+   "name": "Internal heater: 180.67 W at 14.6 V DC; on below 5 °C, off at 10 °C while charging",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Heater power 180.67 W at 14.6 V DC"
+   }
+  },
+  {
+   "name": "BMS standby: ≤ 50 mA active or in error; ≤ 400 µA shut down",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 6,
+    "section": "05 BMS Protection and Performance",
+    "printed": "Standby current ≤ 50 mA active or in error"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "User-serviceable 400 A Class T fuse; Bluetooth via SOC meter.",
+   "source": {
+    "doc": "c12460a-a-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Tighten the M8 terminal hardware to 12 N·m (8.85 lb·ft); do not over-tighten",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Do not over-tighten."
+   },
+   "topic": "terminal torque"
+  },
+  {
+   "kind": "note",
+   "text": "DVCC via a compatible GX device; GX settings DVCC on, controlling BMS = Epoch, battery monitor = Epoch; GX connection via RJ45 BMS-CAN or VE.CAN 1/2",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 9,
+    "section": "07 Communications and Fuse",
+    "printed": "DVCC on; controlling BMS = Epoch"
+   },
+   "topic": "victron"
+  },
+  {
+   "kind": "instruction",
+   "text": "Battery #01 is the Master; all others are Members, set by DIP switches. Switch 1 Master, 2+4 last battery, 3 series string, 5-8 position (battery number minus 1 in binary)",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 9,
+    "section": "07 Communications and Fuse",
+    "printed": "Battery #01 is the Master; all others are Members"
+   },
+   "topic": "dip switches"
+  },
+  {
+   "kind": "note",
+   "text": "Not supported",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Series-parallel Not supported"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited manufacturer warranty; excludes storage outside the storage temperature limits and batteries left uncharged for more than three months",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Warranty excludes storage outside the storage"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "RV, marine house-power, solar, off-grid, backup, van, camper and auxiliary 12 V deep-cycle systems",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Designed for RV, marine house-power, solar"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "Short-circuit hazard: never connect the terminals together or allow tools or jewelry to bridge them",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Never connect the terminals together"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "The internal BMS does not replace a correctly rated external fuse or DC circuit breaker; do not bypass the BMS, force-charge or defeat a low-temperature lockout",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "The internal BMS does not replace a correctly rated"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Stop use if the battery is swollen, leaking, smoking, unusually hot or damaged",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 10,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Stop use if the battery is swollen, leaking"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not hot-connect batteries; pre-charge large inverters where required",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 7,
+    "section": "06 System Configuration",
+    "printed": "Do not hot-connect batteries"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Secure the enclosure before landing any conductor, using restraints rated for its 97.55 lb (44.25 kg) weight",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Secure the enclosure before landing"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Insulation resistance: > 20 MΩ at 1,000 V DC",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "> 20 MΩ at 1,000 V DC"
+   },
+   "topic": "insulation"
+  },
+  {
+   "kind": "note",
+   "text": "Shipped at about 30% state of charge.",
+   "source": {
+    "doc": "c12460a-a-ds-v03",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Shipped state of charge 30% ± 3%"
+   },
+   "topic": "shipping"
+  }
+ ],
+ "listing": {
+  "priceUsd": 2599,
+  "reviews": 14,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "c12460a-a-ds-v03",
+  "c12460a-a-manual-v03",
+  "c12460a-a-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I25",
+   "I26"
+  ]
+ }
+}

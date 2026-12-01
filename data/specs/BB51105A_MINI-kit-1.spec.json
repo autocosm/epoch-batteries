@@ -1,0 +1,963 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "BB51105A_MINI-kit-1",
+ "identity": {
+  "name": "48V 105Ah MINI Golf Kit (Club Car DS)",
+  "series": "Golf",
+  "lifecycle": "active",
+  "family": "Big Box",
+  "productPage": "https://www.epochbatteries.com/products/48v-105ah-club-car-ds-lithium-conversion-kit"
+ },
+ "chemistry": {
+  "cellConfiguration": "16S1P",
+  "source": {
+   "doc": "bb51105a_mini-kit-1-ds-v01",
+   "page": 2,
+   "section": "01 Product Overview",
+   "printed": "Cell configuration 16S1P"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 51.2,
+   "unit": "V",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Nominal voltage 51.2 V (48 V class)"
+   }
+  },
+  "capacity": {
+   "value": 105,
+   "unit": "Ah",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Nominal capacity 105 Ah"
+   }
+  },
+  "energy": {
+   "value": 5.38,
+   "unit": "kWh",
+   "alt": "5,376 Wh",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Stored energy (nominal) 5.38 kWh (5,376 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 40,
+   "max": 58.4,
+   "unit": "V",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Operating voltage range 40–58.4 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 58.4,
+   "unit": "V",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Maximum charge voltage"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Self-discharge 3% per month"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 200,
+   "unit": "A",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Max continuous discharge"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 15
+    },
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Peak discharge 300 A for up to 15 s"
+    }
+   },
+   {
+    "value": 700,
+    "unit": "A",
+    "conditions": {
+     "durationS": 2
+    },
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "700 A for up to 2 s"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "is not a cranking-rated battery"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 100,
+   "unit": "A",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Max continuous charge 100 A"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "conditions": {
+      "text": "absorption ends at charge current ≤ C/20 (5.25 A) if sooner"
+     },
+     "source": {
+      "doc": "bb51105a_mini-kit-1-ds-v01",
+      "page": 5,
+      "section": "04 Charging",
+      "printed": "Charge current ≤ C/20 (5.25 A) or 15 min"
+     }
+    },
+    "rule": "About 7 h from empty with the included charger"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 5,
+     "section": "04 Charging",
+     "printed": "Bulk / absorption voltage 56.8–57.6 V"
+    },
+    "min": 56.8,
+    "max": 57.6,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 5,
+     "section": "04 Charging",
+     "printed": "Disabled (preferred) or 53.3–54.4 V"
+    },
+    "min": 53.3,
+    "max": 54.4,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 5,
+     "section": "04 Charging",
+     "printed": "Re-bulk voltage 52.8 V"
+    },
+    "value": 52.8,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 5,
+     "section": "04 Charging",
+     "printed": "BMS high-voltage cutoff / SOC recalibration"
+    },
+    "value": 58.4,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 5,
+     "section": "04 Charging",
+     "printed": "0 mV/°C (off) / disabled"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 5,
+     "section": "04 Charging",
+     "printed": "0 mV/°C (off) / disabled"
+    }
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 300,
+    "unit": "A",
+    "conditions": {
+     "durationS": 15,
+     "text": "regenerative braking"
+    },
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "300 A for up to 15 s"
+    }
+   }
+  ],
+  "chargerType": "48V 15A waterproof lithium charger (included); AC input 85–265 V"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Cell and pack over-voltage protection"
+    },
+    "behavior": "Cell and pack over-voltage protection"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Cell and pack under-voltage protection"
+    },
+    "behavior": "Cell and pack under-voltage protection"
+   },
+   {
+    "kind": "charge-overcurrent",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Charge and discharge overcurrent protection"
+    },
+    "behavior": "Charge and discharge overcurrent protection"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Discharge short-circuit protection"
+    },
+    "behavior": "Discharge short-circuit protection"
+   },
+   {
+    "kind": "charge-high-temp",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "Charge and discharge over/"
+    },
+    "behavior": "Charge and discharge over/under-temperature, ambient and MOSFET over-temperature protection"
+   },
+   {
+    "kind": "mosfet-high-temp",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 6,
+     "section": "05 BMS Protection and Performance",
+     "printed": "MOSFET over-temperature protection"
+    },
+    "behavior": "MOSFET over-temperature protection"
+   }
+  ],
+  "balancing": {
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 6,
+    "section": "05 BMS Protection and Performance",
+    "printed": "Integrated; cell-unbalance alarm"
+   }
+  },
+  "alarmCodes": [
+   {
+    "code": "WARNING2 / 4",
+    "meaning": "Cell / pack low voltage (not shown while charging)",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes",
+     "printed": "WARNING2 / 4 Cell / pack low voltage"
+    }
+   },
+   {
+    "code": "WARNING5",
+    "meaning": "Large cell-voltage difference",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes",
+     "printed": "WARNING5 Large cell-voltage difference"
+    }
+   },
+   {
+    "code": "WARNING6",
+    "meaning": "Over-discharge",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes",
+     "printed": "WARNING6 Over-discharge"
+    }
+   },
+   {
+    "code": "WARNING7",
+    "meaning": "Charging over-current (not shown while charging)",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes",
+     "printed": "WARNING7 Charging over-current"
+    }
+   },
+   {
+    "code": "WARNING8 / 9",
+    "meaning": "Over-temperature / low temperature (not shown while charging)",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes",
+     "printed": "WARNING8 / 9 Over-temperature / low temperature"
+    }
+   },
+   {
+    "code": "WARNING10",
+    "meaning": "Large temperature difference",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes",
+     "printed": "WARNING10 Large temperature difference"
+    }
+   },
+   {
+    "code": "WARNING11",
+    "meaning": "Low SOC; 11–20% alarm; 0–10% protection (not shown while charging)",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes",
+     "printed": "WARNING11 Low SOC: 11–20% alarm; 0–10% protection"
+    }
+   },
+   {
+    "code": "WARNING14",
+    "meaning": "External communication failure",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes",
+     "printed": "WARNING14 External communication failure"
+    }
+   },
+   {
+    "code": "No display",
+    "meaning": "Cell or pack over-voltage (no buzzer)",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 8,
+     "section": "07 Warnings and Alarm Codes",
+     "printed": "No display Cell or pack over-voltage"
+    }
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": 0,
+   "max": 55,
+   "unit": "°C",
+   "alt": "32 °F to 131 °F",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Charge temperature 0 °C to 55 °C"
+   }
+  },
+  "discharge": {
+   "min": -10,
+   "max": 55,
+   "unit": "°C",
+   "alt": "14 °F to 131 °F",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Discharge temperature −10 °C to 55 °C"
+   }
+  },
+  "storage": [
+   {
+    "min": -20,
+    "max": 55,
+    "unit": "°C",
+    "conditions": {
+     "text": "up to 1 month"
+    },
+    "alt": "−4 °F to 131 °F",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "Storage temperature (up to 1 month)"
+    }
+   },
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended; up to 12 months"
+    },
+    "alt": "32 °F to 95 °F",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 3,
+     "section": "02 Electrical Specifications",
+     "printed": "0 °C to 35 °C (32 °F to 95 °F); up to 12 months"
+    }
+   }
+  ],
+  "heating": {
+   "present": false,
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 5,
+    "section": "04 Charging",
+    "printed": "no internal heater"
+   }
+  }
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 2,
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Max 2 batteries (210 Ah)"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Use only matched BB51105A_MINI-kit-1 batteries of similar age, condition and firmware",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 7,
+     "section": "06 System Configuration",
+     "printed": "Use only matched BB51105A_MINI-kit-1 batteries"
+    }
+   }
+  ],
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Bluetooth Yes — Epoch Li-Ion app (iOS and Android)"
+   },
+   "apps": [
+    "Epoch Li-Ion"
+   ]
+  },
+  "firmwareUpdate": "ota-app",
+  "ports": [
+   {
+    "bus": "CAN",
+    "role": "Yes — CAN connector on the harness, for manufacturer or dealer service",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 2,
+     "section": "01 Product Overview",
+     "printed": "CAN communication Yes — CAN connector on the harness"
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "weight": {
+   "value": 99,
+   "unit": "lb",
+   "alt": "45 kg",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Weight 99 lb (45 kg)"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 15.8,
+    "unit": "in",
+    "alt": "401 mm",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "15.8 × 11.1 × 10.9 in (401 × 282 × 277 mm)"
+    }
+   },
+   "width": {
+    "value": 11.1,
+    "unit": "in",
+    "alt": "282 mm",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "15.8 × 11.1 × 10.9 in (401 × 282 × 277 mm)"
+    }
+   },
+   "height": {
+    "value": 10.9,
+    "unit": "in",
+    "alt": "277 mm",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 4,
+     "section": "03 Mechanical and Installation",
+     "printed": "15.8 × 11.1 × 10.9 in (401 × 282 × 277 mm)"
+    }
+   }
+  },
+  "caseMaterial": "Stainless steel",
+  "terminals": {
+   "type": "M8 female",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Terminal type M8 female"
+   }
+  },
+  "ipRating": "IP67",
+  "enclosureNote": "dust-tight; protected against temporary immersion (1 m, 30 min); avoid pressure washing",
+  "mountingOrientation": "Install upright unless Epoch documentation for this model allows another orientation"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "min": 60,
+    "max": 90,
+    "unit": "%",
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 9,
+     "section": "08 Safety, Storage and Compliance",
+     "printed": "keep the state of charge between 60% and 90%"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Check the state of charge at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "source": {
+     "doc": "bb51105a_mini-kit-1-ds-v01",
+     "page": 2,
+     "section": "01 Product Overview",
+     "printed": "3,500+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1642",
+   "status": "claimed",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Cell-level certifications UL 1642"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Cell-level certifications UL 1642; IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "CE",
+   "status": "claimed",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Product CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Product CE; RoHS"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UN 38.3",
+   "status": "claimed",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Transport UN 38.3"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "IP67 per IEC 60529",
+   "status": "claimed",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Enclosure IP67 per IEC 60529"
+   },
+   "scope": "battery"
+  }
+ ],
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "golf-cart"
+  ],
+  "notFor": [
+   "Cranking; not a cranking-rated battery"
+  ]
+ },
+ "packageContents": [
+  {
+   "item": "Battery"
+  },
+  {
+   "item": "48V 15A waterproof lithium charger"
+  },
+  {
+   "item": "Dash-mounted battery gauge and wiring harness"
+  },
+  {
+   "item": "48 V to 12 V converter"
+  },
+  {
+   "item": "Cart-specific mounting brackets"
+  }
+ ],
+ "components": [
+  {
+   "name": "48V 15A lithium charger: AC input 85–265 V; no internal heater",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 5,
+    "section": "04 Charging",
+    "printed": "AC input 85–265 V"
+   }
+  },
+  {
+   "name": "48 V to 12 V converter: powers 12 V lights, turn signals, radios and USB outlets from the 48 V battery",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "The included converter powers 12 V lights"
+   }
+  },
+  {
+   "name": "Battery gauge: buzzer and flashing gauge below 20% SOC (low-charge warning)",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 6,
+    "section": "05 BMS Protection and Performance",
+    "printed": "Low-charge warning Buzzer and flashing gauge below 20% SOC"
+   }
+  },
+  {
+   "name": "CAN connector on the harness, for manufacturer or dealer service",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "CAN connector on the harness"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Compact case made for the Club Car DS; also offered for other 48V carts subject to fitment. Kit includes a 48V 15A waterproof charger.",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Tighten M8 terminal hardware to the torque specified by Epoch for this battery; no numeric value printed",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 4,
+    "section": "03 Mechanical and Installation",
+    "printed": "Tighten the M8 terminal hardware to the torque specified"
+   },
+   "topic": "terminal torque"
+  },
+  {
+   "kind": "note",
+   "text": "Parallel only, max 2 batteries (210 Ah); series not recommended",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 3,
+    "section": "02 Electrical Specifications",
+    "printed": "Series connection Not recommended"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "Integrated; cell-unbalance alarm",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 6,
+    "section": "05 BMS Protection and Performance",
+    "printed": "Integrated; cell-unbalance alarm"
+   },
+   "topic": "balancing"
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited manufacturer warranty",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "11-year limited manufacturer"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Excludes storage outside the storage temperature limits and batteries left uncharged for more than three months",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 9,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Warranty excludes storage outside the storage"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Confirm accessory compatibility with Epoch before ordering; no accessory list printed",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Confirm accessory compatibility with Epoch before ordering."
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "Deep-cycle load application",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Deep-cycle load application."
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "note",
+   "text": "48 V golf carts, including the Club Car DS; neighborhood electric and utility vehicles",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 2,
+    "section": "01 Product Overview",
+    "printed": "Designed for 48 V golf carts, including the Club Car DS"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "Short-circuit hazard. Never connect the terminals together or bridge them",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 8,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Short-circuit hazard. Never connect the terminals together"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "The internal BMS does not replace a correctly rated external fuse or DC circuit breaker",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 8,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "does not replace a correctly rated external fuse"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not bypass the BMS, force-charge a protected battery, or defeat a low-temperature lockout",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 8,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Do not bypass the BMS, force-charge a protected battery"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Stop use if the battery is swollen, leaking, smoking, unusually hot or damaged",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 8,
+    "section": "08 Safety, Storage and Compliance",
+    "printed": "Stop use if the battery is swollen, leaking, smoking,"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Use the included charger; lead-acid chargers will not properly charge or balance the battery",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 5,
+    "section": "04 Charging",
+    "printed": "lead-acid chargers will not properly charge or balance"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Club Car carts with an On-Board Computer (OBC) may need an OBC bypass",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 5,
+    "section": "04 Charging",
+    "printed": "Club Car carts with an On-Board Computer (OBC) may need"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge with the included 48V 15A lithium charger, not the cart's original lead-acid charger",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 1,
+    "section": "Cover",
+    "printed": "Charge with the included 48V 15A lithium charger"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Charge after each day's use, or at least once a week with occasional use; avoid falling below 20% SOC",
+   "source": {
+    "doc": "bb51105a_mini-kit-1-ds-v01",
+    "page": 5,
+    "section": "04 Charging",
+    "printed": "Charge after each day's use, or at least once a week"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 2299,
+  "reviews": 5,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "bb51105a_mini-kit-1-ds-v01",
+  "bb51105a_mini-kit-1-manual",
+  "bb51105a_mini-kit-1-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01",
+  "openConflicts": [
+   "I32",
+   "I40"
+  ]
+ }
+}

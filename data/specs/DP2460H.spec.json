@@ -1,0 +1,987 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "DP2460H",
+ "identity": {
+  "name": "24V 60Ah Pro (trolling)",
+  "series": "Pro",
+  "lifecycle": "active",
+  "productPage": "https://www.epochbatteries.com/products/24v-60ah-trolling-motor-lithium-battery"
+ },
+ "chemistry": {
+  "cellConfiguration": "8S2P",
+  "source": {
+   "doc": "dp2460h-ds-v01",
+   "page": 3,
+   "section": "Specifications, Electrical Ratings",
+   "printed": "Cell configuration 8S2P LiFePO4"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 25.6,
+   "unit": "V",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 1,
+    "section": "Cover, Master Ratings",
+    "printed": "25.6V"
+   }
+  },
+  "capacity": {
+   "value": 60,
+   "unit": "Ah",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 1,
+    "section": "Cover, Master Ratings",
+    "printed": "60Ah"
+   }
+  },
+  "energy": {
+   "value": 1.54,
+   "unit": "kWh",
+   "alt": "1,536 Wh",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 3,
+    "section": "Specifications, Electrical Ratings",
+    "printed": "Stored energy 1.54 kWh (1,536 Wh)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 20.0,
+   "max": 29.2,
+   "unit": "V",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 3,
+    "section": "Specifications, Electrical Ratings",
+    "printed": "Operating voltage range 20.0–29.2 V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 29.2,
+   "unit": "V",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 3,
+    "section": "Specifications, Electrical Ratings",
+    "printed": "Maximum charge voltage 29.2 V"
+   }
+  },
+  "minimumVoltage": {
+   "min": 22.0,
+   "max": 23.2,
+   "unit": "V",
+   "conditions": {
+    "text": "End of discharge"
+   },
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 3,
+    "section": "Specifications, Electrical Ratings",
+    "printed": "End of discharge 22.0–23.2 V"
+   }
+  },
+  "selfDischarge": {
+   "value": 3,
+   "unit": "%/month",
+   "qualifier": "max",
+   "conditions": {
+    "text": "sleep or off"
+   },
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 3,
+    "section": "Specifications, Electrical Ratings",
+    "printed": "Self-discharge ≤ 3% per month"
+   }
+  },
+  "continuousPower": {
+   "value": 2048,
+   "unit": "W",
+   "qualifier": "approx",
+   "conditions": {
+    "text": "80 A continuous load"
+   },
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 3,
+    "section": "Specifications, Electrical Ratings",
+    "printed": "80 A ≈ 2,048 W"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 80,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 1,
+    "section": "Cover, Master Ratings",
+    "printed": "80 A continuous limit"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 30,
+   "unit": "A",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 3,
+    "section": "Specifications, Electrical Ratings",
+    "printed": "30 A recommended for daily"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 200,
+    "unit": "A",
+    "conditions": {
+     "durationS": 3,
+     "text": "short-duration peak; any load over 3 s must stay at or below 80 A"
+    },
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 3,
+     "section": "Specifications, Electrical Ratings",
+     "printed": "Peak discharge 200 A for up to 3 seconds"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 1,
+    "section": "Cover, Master Ratings",
+    "printed": "is not a cranking battery"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 60,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 3,
+    "section": "Specifications, Electrical Ratings",
+    "printed": "Maximum continuous charge"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 30,
+   "unit": "A",
+   "qualifier": "max",
+   "conditions": {
+    "text": "up to 50% of capacity"
+   },
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 3,
+    "section": "Specifications, Electrical Ratings",
+    "printed": "30 A (up to 50% of capacity)"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "qualifier": "max",
+     "conditions": {
+      "text": "alternative printed: ≤ C/20 (3 A)"
+     },
+     "source": {
+      "doc": "dp2460h-ds-v01",
+      "page": 5,
+      "section": "Charging, Charger Settings & Temperature Protection",
+      "printed": "Absorption time ≤ C/20 (3 A) or 15 min"
+     }
+    },
+    "rule": "Until ≤ C/20 (3 A) or 15 min"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "range",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 5,
+     "section": "Charging, Charger Settings & Temperature Protection",
+     "printed": "Bulk / absorption 28.4–28.8 V"
+    },
+    "min": 28.4,
+    "max": 28.8,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "disabled-preferred",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 5,
+     "section": "Charging, Charger Settings & Temperature Protection",
+     "printed": "Float 26.6–27.2 V; off preferred"
+    },
+    "min": 26.6,
+    "max": 27.2,
+    "unit": "V"
+   },
+   "rebulkVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 5,
+     "section": "Charging, Charger Settings & Temperature Protection",
+     "printed": "Re-bulk 26.4 V"
+    },
+    "value": 26.4,
+    "unit": "V"
+   },
+   "maxVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 3,
+     "section": "Specifications, Electrical Ratings",
+     "printed": "BMS high-voltage cutoff 29.2 V"
+    },
+    "value": 29.2,
+    "unit": "V",
+    "text": "BMS cutoff"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 5,
+     "section": "Charging, Charger Settings & Temperature Protection",
+     "printed": "0 mV/°C (disabled)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 5,
+     "section": "Charging, Charger Settings & Temperature Protection",
+     "printed": "Equalization Disabled"
+    }
+   }
+  },
+  "chargerType": "24V LiFePO4-compatible charging equipment; includes Epoch 24V 15A Lithium Battery Charger as an example"
+ },
+ "bms": {
+  "protections": [
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 6,
+     "section": "Protection & Planning, BMS, Monitoring & Runtime",
+     "printed": "Cutoff at 800 A within 500 µs"
+    },
+    "trigger": {
+     "value": 800,
+     "unit": "A",
+     "source": {
+      "doc": "dp2460h-ds-v01",
+      "page": 6,
+      "section": "Protection & Planning, BMS, Monitoring & Runtime",
+      "printed": "Cutoff at 800 A within 500 µs"
+     }
+    },
+    "delay": {
+     "value": 0.0005,
+     "unit": "s",
+     "source": {
+      "doc": "dp2460h-ds-v01",
+      "page": 6,
+      "section": "Protection & Planning, BMS, Monitoring & Runtime",
+      "printed": "Cutoff at 800 A within 500 µs"
+     }
+    }
+   },
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 6,
+     "section": "Protection & Planning, BMS, Monitoring & Runtime",
+     "printed": "Disconnects or limits operation to protect"
+    },
+    "behavior": "Overcharge: disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 6,
+     "section": "Protection & Planning, BMS, Monitoring & Runtime",
+     "printed": "Disconnects or limits operation to protect"
+    },
+    "behavior": "Over-discharge: disconnects or limits operation to protect the cells"
+   },
+   {
+    "kind": "discharge-overcurrent",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 6,
+     "section": "Protection & Planning, BMS, Monitoring & Runtime",
+     "printed": "Protects against sustained loads above the"
+    },
+    "behavior": "Over-current: protects against sustained loads above the ratings"
+   },
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 6,
+     "section": "Protection & Planning, BMS, Monitoring & Runtime",
+     "printed": "Heater warms the battery to 10 °C before"
+    },
+    "behavior": "Heater warms the battery to 10 °C before charging; heater runs with charger connected below 0 °C"
+   },
+   {
+    "kind": "discharge-low-temp",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 6,
+     "section": "Protection & Planning, BMS, Monitoring & Runtime",
+     "printed": "Disconnects when outside the operating"
+    },
+    "behavior": "Disconnects when outside the operating range (high/low temperature)"
+   },
+   {
+    "kind": "discharge-high-temp",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 6,
+     "section": "Protection & Planning, BMS, Monitoring & Runtime",
+     "printed": "Disconnects when outside the operating"
+    },
+    "behavior": "Disconnects when outside the operating range (high/low temperature)"
+   }
+  ],
+  "balancing": {
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 6,
+    "section": "Protection & Planning, BMS, Monitoring & Runtime",
+    "printed": "Passive balancing near full charge"
+   },
+   "method": "passive"
+  }
+ },
+ "thermal": {
+  "charge": {
+   "min": -20,
+   "max": 55,
+   "unit": "°C",
+   "alt": "−4 to 131 °F",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 4,
+    "section": "Specifications, Mechanical & Environmental",
+    "printed": "Charge temperature −20 to 55 °C"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 60,
+   "unit": "°C",
+   "alt": "−4 to 140 °F",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 4,
+    "section": "Specifications, Mechanical & Environmental",
+    "printed": "Discharge temperature −20 to 60 °C"
+   }
+  },
+  "heating": {
+   "lowestAmbientForCharging": {
+    "value": -20,
+    "unit": "°C",
+    "conditions": {
+     "text": "with internal heating"
+    },
+    "alt": "−4 °F",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 5,
+     "section": "Charging, Charger Settings & Temperature Protection",
+     "printed": "charges down to −20 °C / −4 °F"
+    }
+   },
+   "chargeResumesAt": {
+    "value": 10,
+    "unit": "°C",
+    "alt": "50 °F",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 5,
+     "section": "Charging, Charger Settings & Temperature Protection",
+     "printed": "heater warms the battery to 10 °C"
+    }
+   },
+   "present": true,
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 4,
+    "section": "Specifications, Mechanical & Environmental",
+    "printed": "Self-heating Yes — internal heating film"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "recommended, max. 12 months"
+    },
+    "alt": "32 to 95 °F",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 4,
+     "section": "Specifications, Mechanical & Environmental",
+     "printed": "Storage temperature 0 to 35 °C"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 16,
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 3,
+    "section": "Specifications, Electrical Ratings",
+    "printed": "Parallel connection Maximum 16 batteries"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Match battery voltages within 0.5 V before connecting a bank; use matched batteries of same age, condition and SOC",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 2,
+     "section": "Overview",
+     "printed": "Match battery voltages within 0.5 V"
+    }
+   }
+  ],
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "dp2460h-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Bluetooth Yes — Epoch Pro app, iOS and Android"
+   },
+   "apps": [
+    "Epoch Pro"
+   ]
+  },
+  "firmwareUpdate": "ota-app",
+  "integrations": [
+   {
+    "platform": "Victron",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 2,
+     "section": "Overview",
+     "printed": "Victron-compatible"
+    }
+   }
+  ],
+  "ports": [
+   {
+    "bus": "CAN",
+    "role": "CAN Link in / Link out ports network a parallel bank",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 6,
+     "section": "Protection & Planning, BMS, Monitoring & Runtime",
+     "printed": "CAN Link in / Link out ports network a parallel"
+    }
+   },
+   {
+    "bus": "RS485",
+    "role": "CAN/RS485 communication with compatible hardware (RS485 not separately detailed)",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 2,
+     "section": "Overview",
+     "printed": "CAN/RS485, Victron-compatible."
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "weight": {
+   "value": 30,
+   "unit": "lb",
+   "alt": "13.7 kg",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 4,
+    "section": "Specifications, Mechanical & Environmental",
+    "printed": "Weight 30 lb / 13.7 kg"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "min": 8,
+    "max": 10,
+    "unit": "N·m",
+    "alt": "71–89 in-lb",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 4,
+     "section": "Specifications, Mechanical & Environmental",
+     "printed": "Terminal torque 8–10 Nm (71–89 in-lb)"
+    }
+   },
+   "type": "M8",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 4,
+    "section": "Specifications, Mechanical & Environmental",
+    "printed": "Terminals M8"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 12.25,
+    "unit": "in",
+    "alt": "311 mm",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 4,
+     "section": "Specifications, Mechanical & Environmental",
+     "printed": "12.25 × 6.75 × 9 in (311 × 171 × 229 mm)"
+    }
+   },
+   "width": {
+    "value": 6.75,
+    "unit": "in",
+    "alt": "171 mm",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 4,
+     "section": "Specifications, Mechanical & Environmental",
+     "printed": "12.25 × 6.75 × 9 in (311 × 171 × 229 mm)"
+    }
+   },
+   "height": {
+    "value": 9,
+    "unit": "in",
+    "alt": "229 mm",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 4,
+     "section": "Specifications, Mechanical & Environmental",
+     "printed": "12.25 × 6.75 × 9 in (311 × 171 × 229 mm)"
+    }
+   }
+  },
+  "ipRating": "IP67",
+  "enclosureNote": "Dust-tight; temporary immersion to 1 m; not rated for water jets or pressure washing; not submersible",
+  "mountingOrientation": "Upright (face up); never on its side or upside down",
+  "caseGroup": "BCI Group 27"
+ },
+ "life": {
+  "storage": {
+   "recommendedSoc": {
+    "value": 50,
+    "unit": "%",
+    "qualifier": "approx",
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 9,
+     "section": "Safety, Storage, Compliance & Service",
+     "printed": "keep about 50% state of charge"
+    }
+   },
+   "rechargeEveryMonths": 3,
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage, Compliance & Service",
+    "printed": "Check state of charge at least every 3 months"
+   }
+  },
+  "cycleLife": [
+   {
+    "cycles": 6000,
+    "conditions": {
+     "text": "test conditions and end of life not stated"
+    },
+    "source": {
+     "doc": "dp2460h-ds-v01",
+     "page": 3,
+     "section": "Specifications, Electrical Ratings",
+     "printed": "Cycle life 6,000+ cycles"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1642",
+   "status": "claimed",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage, Compliance & Service",
+    "printed": "Cell certification UL 1642 (cells)"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "UL 9540A",
+   "status": "claimed",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage, Compliance & Service",
+    "printed": "Thermal runaway testing UL 9540A (cells)"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "UL 1973",
+   "status": "claimed",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage, Compliance & Service",
+    "printed": "Battery certification UL 1973 (pack)"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage, Compliance & Service",
+    "printed": "IEC 62619:2022"
+   },
+   "scope": "battery"
+  },
+  {
+   "standard": "UN 38.3, Class 9",
+   "status": "claimed",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage, Compliance & Service",
+    "printed": "Transport UN 38.3, Class 9"
+   },
+   "scope": "transport"
+  },
+  {
+   "standard": "IEC 60529 (IP67)",
+   "status": "claimed",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage, Compliance & Service",
+    "printed": "Enclosure IP67 (IEC 60529)"
+   },
+   "scope": "enclosure"
+  },
+  {
+   "standard": "CE, RoHS",
+   "status": "claimed",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage, Compliance & Service",
+    "printed": "Compliance marks CE, RoHS"
+   }
+  }
+ ],
+ "warranty": {
+  "group": "3yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "trolling",
+   "marine-house",
+   "rv-van",
+   "solar-home"
+  ],
+  "notFor": [
+   "Not a cranking battery; not for series wiring (24V, 36V or 48V systems)"
+  ]
+ },
+ "components": [
+  {
+   "name": "BMS: smart BMS with overcharge, over-discharge, overcurrent, short circuit, high/low temperature protection; passive balancing",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage, Compliance & Service",
+    "printed": "Smart BMS: overcharge, over-discharge"
+   }
+  },
+  {
+   "name": "Internal heating film: warms battery to 10 °C before charging in cold weather",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 4,
+    "section": "Specifications, Mechanical & Environmental",
+    "printed": "Self-heating Yes — internal heating film"
+   }
+  },
+  {
+   "name": "Sealed IP67 case with heat-sink fins, pressure-relief valve and mounting bracket; M8 terminals, torque 8–10 Nm",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 4,
+    "section": "Specifications, Mechanical & Environmental",
+    "printed": "Sealed IP67 case with heat-sink fins"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "IP67 but not submersible. CAN / RS485. Heats to 10 °C before charging in the cold. 200 A / 3 s is for start-up surges only; not a cranking battery.",
+   "source": {
+    "doc": "dp2460h-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "Victron-compatible CAN/RS485 communication with compatible hardware; no Victron-specific settings printed",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "Victron-compatible"
+   },
+   "topic": "victron"
+  },
+  {
+   "kind": "note",
+   "text": "Parallel only (up to 16P); series connection not approved for this model",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 3,
+    "section": "Specifications, Electrical Ratings",
+    "printed": "Series connection Not approved for this model"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "Passive balancing near full charge",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 6,
+    "section": "Protection & Planning, BMS, Monitoring & Runtime",
+    "printed": "Passive balancing near full charge"
+   },
+   "topic": "balancing"
+  },
+  {
+   "kind": "note",
+   "text": "11-year manufacturer warranty; register within 90 days of purchase",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage, Compliance & Service",
+    "printed": "register within 90 days of purchase"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "24V trolling motors, marine house power, RV, solar and off-grid 24V systems within the 80 A continuous rating",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 2,
+    "section": "Overview",
+    "printed": "24V trolling motors, marine house power, and RV,"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "200 A is a short-duration peak of up to 3 seconds only; do not design continuous loads above 80 A (30 A recommended)",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 1,
+    "section": "Cover, Master Ratings",
+    "printed": "The 200 A rating is a short-duration peak"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "No series wiring; series connection is not approved for DP2460H",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 7,
+    "section": "Wiring, System Configurations & 24V System & Bank Tables",
+    "printed": "No series wiring. Series connection is not"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not wire DP2460H batteries in series to build 24V, 36V or 48V systems unless Epoch provides written approval",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 8,
+    "section": "Wiring, Parallel Banks & Dual-Purpose Layout",
+    "printed": "Do not wire DP2460H batteries in series to build"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not hot-connect batteries; confirm charger settings and overcurrent protection before energizing",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 8,
+    "section": "Wiring, Parallel Banks & Dual-Purpose Layout",
+    "printed": "Do not hot-connect batteries"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never reverse polarity or connect the positive and negative terminals together with a conductor",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage, Compliance & Service",
+    "printed": "Never reverse polarity or connect the positive"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Stop use and disconnect if the battery emits odor, becomes abnormally hot, is damaged, deformed or submerged",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage, Compliance & Service",
+    "printed": "Stop use and disconnect if the battery emits odor"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never open the case; cells and BMS are not user-serviceable",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage, Compliance & Service",
+    "printed": "Never open the case: cells and BMS are not"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Do not submerge, pressure wash, short-circuit, disassemble, crush or incinerate",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 9,
+    "section": "Safety, Storage, Compliance & Service",
+    "printed": "Do not submerge, pressure wash, short-circuit"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not use lead-acid equalization, desulfation or repair modes",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 5,
+    "section": "Charging, Charger Settings & Temperature Protection",
+    "printed": "Do not use lead-acid equalization, desulfation"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Combined current from all sources must not exceed 60 A per battery",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 5,
+    "section": "Charging, Charger Settings & Temperature Protection",
+    "printed": "Combined current from all sources must not"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "A BMS disconnect is a protective event: find and correct the cause before reconnecting",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 6,
+    "section": "Protection & Planning, BMS, Monitoring & Runtime",
+    "printed": "A BMS disconnect is a protective event"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Program every charging source for 24V LiFePO4 operation; disable equalization and temperature compensation",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 5,
+    "section": "Charging, Charger Settings & Temperature Protection",
+    "printed": "Disable equalization and temperature compensation."
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Place the main fuse as close as practical to the battery positive terminal; fuse each load branch",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 7,
+    "section": "Wiring, System Configurations & 24V System & Bank Tables",
+    "printed": "Place the main fuse as close as practical"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Fully charge each battery before connecting it into a bank; use only matched batteries of same age, condition and SOC",
+   "source": {
+    "doc": "dp2460h-ds-v01",
+    "page": 7,
+    "section": "Wiring, System Configurations & 24V System & Bank Tables",
+    "printed": "Fully charge each battery before connecting it"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 699,
+  "reviews": 1,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "dp2460h-ds-v01",
+  "dp2460h-manual-v01",
+  "dp2460h-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01"
+ }
+}

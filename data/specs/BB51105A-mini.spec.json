@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "BB51105A-mini",
+ "identity": {
+  "name": "48V 105Ah MINI Golf Battery (battery only)",
+  "series": "Golf",
+  "lifecycle": "active",
+  "family": "Big Box",
+  "productPage": "https://www.epochbatteries.com/products/36v-105ah-lithium-lifepo4-golf-cart-battery-battery-only-copy"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 51.2,
+   "unit": "V",
+   "source": {
+    "doc": "bb51105a-mini-pp-2026-11-30"
+   }
+  },
+  "capacity": {
+   "value": 105,
+   "unit": "Ah",
+   "source": {
+    "doc": "bb51105a-mini-pp-2026-11-30"
+   }
+  }
+ },
+ "discharge": {
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "bb51105a-mini-pp-2026-11-30"
+   }
+  }
+ },
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "Page shows only the name, SKU and price; its web address says 36V but the product is 48V. Specs presumably match the MINI kit's battery, but the page doesn't say so.",
+   "source": {
+    "doc": "bb51105a-mini-pp-2026-11-30"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 1999,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "bb51105a-mini-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "Product page values (no datasheet published), 2026-11-30",
+  "notes": "No datasheet is published for this model. Values come from the product page and carry no page numbers."
+ }
+}

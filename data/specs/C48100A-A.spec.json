@@ -1,0 +1,824 @@
+{
+ "schemaVersion": "0.1.0",
+ "sku": "C48100A-A",
+ "identity": {
+  "name": "48V 100Ah V2-T Elite",
+  "series": "Elite",
+  "lifecycle": "active",
+  "family": "V2",
+  "productPage": "https://www.epochbatteries.com/products/48v-100ah-victron-marine-lithium"
+ },
+ "chemistry": {
+  "cellConfiguration": "16S1P",
+  "source": {
+   "doc": "c48100a-a-ds-v03",
+   "page": 2,
+   "section": "GENERAL",
+   "printed": "Cell configuration 16S1P"
+  },
+  "type": "LiFePO4"
+ },
+ "electrical": {
+  "nominalVoltage": {
+   "value": 51.2,
+   "unit": "V",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 2,
+    "section": "VOLTAGE AND CAPACITY",
+    "printed": "Nominal voltage 51.2V"
+   }
+  },
+  "capacity": {
+   "value": 100,
+   "unit": "Ah",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 2,
+    "section": "VOLTAGE AND CAPACITY",
+    "printed": "Nominal capacity 100Ah"
+   }
+  },
+  "energy": {
+   "value": 5120,
+   "unit": "Wh",
+   "qualifier": "nominal",
+   "alt": "5.12kWh",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 2,
+    "section": "VOLTAGE AND CAPACITY",
+    "printed": "Stored energy 5,120Wh / 5.12kWh (nominal)"
+   }
+  },
+  "operatingVoltage": {
+   "min": 41.6,
+   "max": 58.0,
+   "unit": "V",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 2,
+    "section": "VOLTAGE AND CAPACITY",
+    "printed": "Operating voltage range 41.6V"
+   }
+  },
+  "maxChargeVoltage": {
+   "value": 58.0,
+   "unit": "V",
+   "qualifier": "max",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 2,
+    "section": "VOLTAGE AND CAPACITY",
+    "printed": "Maximum charge voltage 58.0V: never exceed it"
+   }
+  },
+  "continuousPower": {
+   "value": 4096,
+   "unit": "W",
+   "qualifier": "approx",
+   "conditions": {
+    "text": "80A at 51.2V, before inverter losses"
+   },
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 2,
+    "section": "CURRENT RATINGS",
+    "printed": "Max continuous power About 4,096W DC"
+   }
+  }
+ },
+ "discharge": {
+  "continuousCurrent": {
+   "value": 80,
+   "unit": "A",
+   "qualifier": "max",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 2,
+    "section": "CURRENT RATINGS",
+    "printed": "Max continuous discharge 80A"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 250,
+    "unit": "A",
+    "conditions": {
+     "durationS": 10
+    },
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 2,
+     "section": "CURRENT RATINGS",
+     "printed": "Peak discharge 250A for up to 10 seconds"
+    }
+   }
+  ],
+  "cranking": {
+   "rated": false,
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 1,
+    "section": "Key features",
+    "printed": "is not an engine-starting battery"
+   }
+  }
+ },
+ "charge": {
+  "maxCurrent": {
+   "value": 80,
+   "unit": "A",
+   "qualifier": "max",
+   "conditions": {
+    "text": "all charging sources combined"
+   },
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 2,
+    "section": "CURRENT RATINGS",
+    "printed": "Max continuous charge 80A, all charging sources"
+   }
+  },
+  "recommendedCurrent": {
+   "value": 80,
+   "unit": "A",
+   "conditions": {
+    "text": "per battery maximum continuous, all sources combined"
+   },
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 4,
+    "section": "RECOMMENDED CHARGING SETTINGS",
+    "printed": "Charge current 80A per battery maximum continuous"
+   }
+  },
+  "profile": {
+   "absorption": {
+    "maxTime": {
+     "value": 15,
+     "unit": "min",
+     "qualifier": "at-least",
+     "conditions": {
+      "per": "battery",
+      "text": "60 minutes for four batteries in the bank"
+     },
+     "source": {
+      "doc": "c48100a-a-ds-v03",
+      "page": 3,
+      "section": "RECOMMENDED CHARGING SETTINGS",
+      "printed": "Absorption time At least 15 minutes per battery"
+     }
+    },
+    "rule": "At least 15 min per battery (60 min for four)"
+   },
+   "bulkAbsorbVoltage": {
+    "mode": "value",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 3,
+     "section": "RECOMMENDED CHARGING SETTINGS",
+     "printed": "Bulk / absorption voltage 56.8V"
+    },
+    "value": 56.8,
+    "unit": "V"
+   },
+   "float": {
+    "mode": "value",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 4,
+     "section": "RECOMMENDED CHARGING SETTINGS",
+     "printed": "Float voltage 54.0V"
+    },
+    "value": 54.0,
+    "unit": "V"
+   },
+   "temperatureCompensation": {
+    "mode": "disabled",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 4,
+     "section": "RECOMMENDED CHARGING SETTINGS",
+     "printed": "Temperature compensation Disabled (0 mV/°C)"
+    },
+    "unit": "mV/°C",
+    "value": 0
+   },
+   "equalization": {
+    "mode": "disabled",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 4,
+     "section": "RECOMMENDED CHARGING SETTINGS",
+     "printed": "Equalization Disabled: do not use lead-acid"
+    }
+   },
+   "rebulkVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "c48100a-a-pp-2026-11-30"
+    },
+    "text": "Not stated"
+   },
+   "maxVoltage": {
+    "mode": "instruction",
+    "source": {
+     "doc": "c48100a-a-pp-2026-11-30"
+    },
+    "text": "Never above 58.0 V"
+   }
+  },
+  "peakCurrents": [
+   {
+    "value": 90,
+    "unit": "A",
+    "conditions": {
+     "durationS": 5
+    },
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 2,
+     "section": "CURRENT RATINGS",
+     "printed": "Max short-duration charge 90A for up to 5 seconds"
+    }
+   }
+  ],
+  "chargerType": "Lithium (LiFePO4) compatible, CC/CV"
+ },
+ "bms": {
+  "fuse": {
+   "rating": {
+    "value": 250,
+    "unit": "A",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 2,
+     "section": "CURRENT RATINGS",
+     "printed": "Internal fuse 250A Eaton Class T"
+    }
+   }
+  },
+  "protections": [
+   {
+    "kind": "cell-overvoltage",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 4,
+     "section": "PROTECTION AND COMPLIANCE",
+     "printed": "Overcharge, over-discharge, over-current, short circuit"
+    },
+    "behavior": "Overcharge protection (listed; no threshold given)"
+   },
+   {
+    "kind": "cell-undervoltage",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 4,
+     "section": "PROTECTION AND COMPLIANCE",
+     "printed": "Overcharge, over-discharge, over-current, short circuit"
+    },
+    "behavior": "Over-discharge protection (listed; no threshold given)"
+   },
+   {
+    "kind": "charge-overcurrent",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 4,
+     "section": "PROTECTION AND COMPLIANCE",
+     "printed": "Overcharge, over-discharge, over-current, short circuit"
+    },
+    "behavior": "Over-current protection (listed; no threshold given)"
+   },
+   {
+    "kind": "short-circuit",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 4,
+     "section": "PROTECTION AND COMPLIANCE",
+     "printed": "Overcharge, over-discharge, over-current, short circuit"
+    },
+    "behavior": "Short circuit protection (listed; no threshold given)"
+   },
+   {
+    "kind": "charge-high-temp",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 4,
+     "section": "PROTECTION AND COMPLIANCE",
+     "printed": "and high- and low-temperature protection"
+    },
+    "behavior": "High-temperature protection (listed; no threshold given)"
+   },
+   {
+    "kind": "charge-low-temp",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 4,
+     "section": "PROTECTION AND COMPLIANCE",
+     "printed": "and high- and low-temperature protection"
+    },
+    "behavior": "Low-temperature protection (listed; no threshold given)"
+   }
+  ]
+ },
+ "thermal": {
+  "charge": {
+   "min": 0,
+   "max": 55,
+   "unit": "°C",
+   "conditions": {
+    "basis": "cell"
+   },
+   "alt": "32°F to 131°F",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 3,
+    "section": "MECHANICAL AND ENVIRONMENTAL",
+    "printed": "Charge temperature 0°C to 55°C"
+   }
+  },
+  "discharge": {
+   "min": -20,
+   "max": 55,
+   "unit": "°C",
+   "alt": "-4°F to 131°F",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 3,
+    "section": "MECHANICAL AND ENVIRONMENTAL",
+    "printed": "Discharge temperature -20°C to 55°C"
+   }
+  },
+  "heating": {
+   "lowestAmbientForCharging": {
+    "value": -30,
+    "unit": "°C",
+    "conditions": {
+     "text": "when charge current is available"
+    },
+    "alt": "-22°F",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 3,
+     "section": "MECHANICAL AND ENVIRONMENTAL",
+     "printed": "From -30°C (-22°F) ambient when charge current"
+    }
+   },
+   "present": true,
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 2,
+    "section": "GENERAL",
+    "printed": "Internal heating Yes: self-heating from incoming"
+   }
+  },
+  "storage": [
+   {
+    "min": 0,
+    "max": 35,
+    "unit": "°C",
+    "conditions": {
+     "text": "for up to 1 year"
+    },
+    "alt": "32°F to 95°F",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 3,
+     "section": "MECHANICAL AND ENVIRONMENTAL",
+     "printed": "Storage temperature 0°C to 35°C"
+    }
+   },
+   {
+    "min": -20,
+    "max": 45,
+    "unit": "°C",
+    "conditions": {
+     "text": "for up to 1 month"
+    },
+    "alt": "-4°F to 113°F",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 3,
+     "section": "MECHANICAL AND ENVIRONMENTAL",
+     "printed": "-20°C to 45°C (-4°F to 113°F)"
+    }
+   }
+  ]
+ },
+ "configuration": {
+  "parallel": {
+   "allowed": "yes",
+   "max": 16,
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 3,
+    "section": "SERIES AND PARALLEL CONFIGURATION",
+    "printed": "Parallel Up to 16 batteries (1,600Ah, 81.92kWh"
+   }
+  },
+  "matchingRules": [
+   {
+    "kind": "instruction",
+    "text": "Matched C48100A-A batteries of the same age, capacity and state of charge, with DIP switches set for the bank",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 3,
+     "section": "SERIES AND PARALLEL CONFIGURATION",
+     "printed": "Matched C48100A-A batteries of the same age, capacity"
+    }
+   }
+  ],
+  "series": {
+   "allowed": "no",
+   "source": {
+    "doc": "c48100a-a-pp-2026-11-30"
+   }
+  }
+ },
+ "communication": {
+  "bluetooth": {
+   "present": true,
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 2,
+    "section": "GENERAL",
+    "printed": "Bluetooth Through the included battery gauge"
+   },
+   "via": "gauge",
+   "apps": [
+    "Epoch Cloud"
+   ]
+  },
+  "integrations": [
+   {
+    "platform": "Victron",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 5,
+     "section": "Victron communication",
+     "printed": "The battery talks to a compatible Victron GX device"
+    }
+   }
+  ],
+  "ports": [
+   {
+    "bus": "CAN",
+    "role": "CAN bus at 500 kbit/s, with DVCC support (Cerbo GX, Ekrano GX, Cerbo GX Mk2)",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 2,
+     "section": "GENERAL",
+     "printed": "Victron communication CAN bus at 500 kbit/s"
+    }
+   }
+  ]
+ },
+ "mechanical": {
+  "weight": {
+   "value": 97,
+   "unit": "lb",
+   "alt": "44 kg",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 3,
+    "section": "DIMENSIONS AND WEIGHT",
+    "printed": "Weight 97 lb (44 kg)"
+   }
+  },
+  "terminals": {
+   "torque": {
+    "value": 12,
+    "unit": "N·m",
+    "conditions": {
+     "text": "M8 bolts, per the product label"
+    },
+    "alt": "8.85 lb-ft",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 3,
+     "section": "DIMENSIONS AND WEIGHT",
+     "printed": "Terminals M8 bolts; 12 N·m (8.85 lb-ft)"
+    }
+   },
+   "type": "M8 bolts",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 3,
+    "section": "DIMENSIONS AND WEIGHT",
+    "printed": "Terminals M8 bolts; 12 N·m (8.85 lb-ft)"
+   }
+  },
+  "dimensions": {
+   "length": {
+    "value": 20.86,
+    "unit": "in",
+    "alt": "529.8 mm",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 3,
+     "section": "DIMENSIONS AND WEIGHT",
+     "printed": "Length 20.86 in (529.8 mm)"
+    }
+   },
+   "width": {
+    "value": 8.65,
+    "unit": "in",
+    "alt": "219.8 mm",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 3,
+     "section": "DIMENSIONS AND WEIGHT",
+     "printed": "Width 8.65 in (219.8 mm)"
+    }
+   },
+   "height": {
+    "value": 12.06,
+    "unit": "in",
+    "conditions": {
+     "text": "includes the terminal posts"
+    },
+    "alt": "306.3 mm",
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 3,
+     "section": "DIMENSIONS AND WEIGHT",
+     "printed": "Height 12.06 in (306.3 mm)"
+    }
+   }
+  },
+  "caseMaterial": "PC ABS, UL94 V-0 (slash apparently lost in extraction)",
+  "flammabilityRating": "UL94 V-0 (case material)",
+  "ipRating": "IP67",
+  "enclosureNote": "Dust-tight; temporary immersion to 1 m for 30 minutes with all seals and glands installed. Not rated for water jets, pressure washing or continuous submersion.",
+  "mountingOrientation": "Upright"
+ },
+ "life": {
+  "cycleLife": [
+   {
+    "cycles": 3500,
+    "endOfLifeCapacityPct": 70,
+    "conditions": {
+     "text": "to 70% capacity"
+    },
+    "source": {
+     "doc": "c48100a-a-ds-v03",
+     "page": 2,
+     "section": "GENERAL",
+     "printed": "Cycle life 3,500 cycles (to 70% capacity)"
+    }
+   }
+  ]
+ },
+ "compliance": [
+  {
+   "standard": "UL 1642, UL 9540A, IEC 62619:2022",
+   "status": "claimed",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 4,
+    "section": "PROTECTION AND COMPLIANCE",
+    "printed": "Cells UL 1642, UL 9540A, IEC 62619:2022"
+   },
+   "scope": "cell"
+  },
+  {
+   "standard": "UL 60691",
+   "status": "claimed",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 4,
+    "section": "PROTECTION AND COMPLIANCE",
+    "printed": "Internal fuse UL 60691"
+   },
+   "scope": "fuse"
+  },
+  {
+   "standard": "UN 38.3",
+   "status": "claimed",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 4,
+    "section": "PROTECTION AND COMPLIANCE",
+    "printed": "Transport UN 38.3"
+   },
+   "scope": "transport"
+  }
+ ],
+ "warranty": {
+  "group": "5yr",
+  "source": {
+   "doc": "warranty-2026-10-17"
+  }
+ },
+ "applications": {
+  "uses": [
+   "solar-home",
+   "backup"
+  ],
+  "notFor": [
+   "Engine starting"
+  ]
+ },
+ "packageContents": [
+  {
+   "item": "Battery gauge"
+  },
+  {
+   "item": "Mountable external power button"
+  },
+  {
+   "item": "Victron communication harness"
+  }
+ ],
+ "components": [
+  {
+   "name": "Internal fuse: 250A Eaton Class T, user-serviceable, behind sealed top service panel",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 2,
+    "section": "GENERAL",
+    "printed": "Integrated fuse 250A Eaton Class T, user-serviceable"
+   }
+  },
+  {
+   "name": "Victron communication harness: fit waterproof-bunged plug to Master blue port; grey RJ45 plug to GX BMS-CAN port",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 5,
+    "section": "Victron communication",
+    "printed": "Fit the harness plug with the waterproof bung"
+   }
+  },
+  {
+   "name": "Bank communication cable: RJ45 daisy chain, black port to next battery's blue port; no branch or tee connections",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 5,
+    "section": "Victron communication",
+    "printed": "Daisy-chain only: never use branch or tee"
+   }
+  }
+ ],
+ "guidance": [
+  {
+   "kind": "note",
+   "topic": "support note",
+   "text": "250 A Eaton Class T, user-serviceable. Charges from −30 °C ambient using charger current for the heating pads. 90 A allowed for 5 s. No series.",
+   "source": {
+    "doc": "c48100a-a-pp-2026-11-30"
+   }
+  },
+  {
+   "kind": "note",
+   "text": "CAN bus at 500 kbit/s to a Cerbo GX, Ekrano GX or Cerbo GX Mk2; with DVCC on, the battery sets charger voltage and current limits",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 5,
+    "section": "Victron communication",
+    "printed": "The battery talks to a compatible Victron GX device"
+   },
+   "topic": "victron"
+  },
+  {
+   "kind": "instruction",
+   "text": "Set with every battery off, per the V2-T Elite Series DIP Switch Guide (guide not part of this document)",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 5,
+    "section": "Victron communication",
+    "printed": "With every battery off, set each battery's DIP switches"
+   },
+   "topic": "dip switches"
+  },
+  {
+   "kind": "note",
+   "text": "Parallel only: series and series-parallel connections not supported",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 3,
+    "section": "SERIES AND PARALLEL CONFIGURATION",
+    "printed": "Series Not supported: never connect the battery in series"
+   },
+   "topic": "series and parallel"
+  },
+  {
+   "kind": "note",
+   "text": "11-year limited warranty: 5 years of free repair or replacement, then 40% off MSRP on a replacement battery through Year 11. Register within 90 days or keep proof of purchase.",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 2,
+    "section": "GENERAL",
+    "printed": "11-year limited warranty: 5 years of free repair"
+   },
+   "topic": "warranty"
+  },
+  {
+   "kind": "note",
+   "text": "Epoch V2 & V2-T mounting bracket (8D, sold separately); fastens to threaded inserts on the case",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 3,
+    "section": "DIMENSIONS AND WEIGHT",
+    "printed": "The optional Epoch V2 & V2-T mounting bracket (8D,"
+   },
+   "topic": "optional accessories"
+  },
+  {
+   "kind": "note",
+   "text": "48V off-grid solar battery banks and home backup energy storage",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 1,
+    "section": "Key features",
+    "printed": "48V off-grid solar battery banks and home backup"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "note",
+   "text": "Victron inverter/charger systems with Cerbo GX, Ekrano GX or Cerbo GX Mk2 and DVCC",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 1,
+    "section": "Key features",
+    "printed": "Victron inverter/charger systems with a Cerbo GX"
+   },
+   "topic": "applications"
+  },
+  {
+   "kind": "warning",
+   "text": "Never connect the battery in series",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 3,
+    "section": "SERIES AND PARALLEL CONFIGURATION",
+    "printed": "Series Not supported: never connect the battery in series"
+   }
+  },
+  {
+   "kind": "warning",
+   "text": "Never charge above 58.0V",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 4,
+    "section": "RECOMMENDED CHARGING SETTINGS",
+    "printed": "Maximum voltage Never charge above 58.0V"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Do not use lead-acid equalization, desulfation or repair modes",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 4,
+    "section": "RECOMMENDED CHARGING SETTINGS",
+    "printed": "do not use lead-acid equalization, desulfation or repair"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Not rated for water jets, pressure washing or continuous submersion",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 3,
+    "section": "MECHANICAL AND ENVIRONMENTAL",
+    "printed": "Not rated for Water jets, pressure washing"
+   }
+  },
+  {
+   "kind": "caution",
+   "text": "Keep every charge source programmed to these settings in case CAN communication is lost",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 4,
+    "section": "RECOMMENDED CHARGING SETTINGS",
+    "printed": "keep every source programmed to these settings"
+   }
+  },
+  {
+   "kind": "instruction",
+   "text": "Program the MultiPlus, Quattro and every other charge source to the recommended charging settings as a fallback",
+   "source": {
+    "doc": "c48100a-a-ds-v03",
+    "page": 5,
+    "section": "Victron communication",
+    "printed": "Program the MultiPlus, Quattro and every other"
+   }
+  }
+ ],
+ "listing": {
+  "priceUsd": 2599,
+  "reviews": 1,
+  "observedAt": "2026-11-30"
+ },
+ "documents": [
+  "c48100a-a-ds-v03",
+  "c48100a-a-manual-v03",
+  "c48100a-a-pp-2026-11-30"
+ ],
+ "review": {
+  "status": "extracted",
+  "extractedBy": "AI-assisted extraction from public Epoch documents, 2026-12-01"
+ }
+}

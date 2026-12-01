@@ -94,6 +94,8 @@ table.spec th{font-size:10.5px;text-transform:uppercase;letter-spacing:.1em;colo
 table.spec td:first-child{color:var(--ink-2);width:38%}
 table.spec td.val{font-weight:600}
 .pending{color:var(--ink-3);font-style:italic;font-weight:400;display:inline-flex;align-items:center;gap:6px}
+.cite{display:inline-block;margin-left:6px;padding:0 6px;border-radius:6px;font-size:11px;font-weight:600;line-height:18px;color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent);text-decoration:none;vertical-align:1px;white-space:nowrap}
+.cite:hover{text-decoration:underline}
 .pending::before{content:"";width:7px;height:7px;border-radius:50%;border:1.5px dashed var(--ink-3)}
 
 .back{all:unset;cursor:pointer;color:var(--ink-2);font-size:14px;font-weight:500;margin-bottom:14px;display:inline-flex;gap:6px;padding:4px 10px 4px 6px;border-radius:var(--r-pill);transition:all var(--t-fast)}
